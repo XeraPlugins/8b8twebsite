@@ -18,7 +18,8 @@ cargo build --release
 ## Run
 
 ```bash
-# Folder of the Minecraft server that contains 0b0t/ (default: ../../server, relative to where you run it)
+# Folder of the Minecraft server that contains 0b0t/
+# (default: /home/nate/SSDraid/volumes/164d1f8b-d2c5-4f99-84ab-7d3ccf914353)
 export SERVER_PATH=/path/to/server
 cargo run --release
 ```

@@ -770,7 +770,9 @@ async fn health() -> Json<serde_json::Value> {
 
 #[tokio::main]
 async fn main() {
-    let server_path = std::env::var("SERVER_PATH").unwrap_or_else(|_| "../../server".to_string());
+    // The 8b8t server folder (contains 0b0t/). SERVER_PATH overrides it.
+    let server_path = std::env::var("SERVER_PATH")
+        .unwrap_or_else(|_| "/home/nate/SSDraid/volumes/164d1f8b-d2c5-4f99-84ab-7d3ccf914353".to_string());
 
     let cwd = std::env::current_dir().expect("Failed to get current directory");
     let db_path = cwd.join("tensor.db");
