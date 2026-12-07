@@ -808,6 +808,23 @@ async fn main() {
     .await
     .unwrap();
 
+    // Player stats are read from $SERVER_PATH/0b0t/players/stats/. Say exactly where, and what to set if it's
+    // missing, instead of failing with a bare "No such file or directory".
+    let stats_dir = format!("{}/0b0t/players/stats/", server_path);
+    let stats_dir_shown = std::path::Path::new(&stats_dir)
+        .canonicalize()
+        .map(|p| p.display().to_string())
+        .unwrap_or_else(|_| cwd.join(&stats_dir).display().to_string());
+    println!("Reading player stats from {}", stats_dir_shown);
+    if !std::path::Path::new(&stats_dir).is_dir() {
+        eprintln!(
+            "Player stats folder not found: {}\n\
+             Set SERVER_PATH to the Minecraft server folder that contains 0b0t/ (currently \"{}\").\n\
+             The API keeps running and starts syncing as soon as the folder exists.",
+            stats_dir_shown, server_path
+        );
+    }
+
     let state = AppState {
         db,
         cache: Arc::new(RwLock::new(HashMap::new())),
@@ -823,13 +840,23 @@ async fn main() {
     });
 
     let state_clone = state.clone();
+    let watch_dir = stats_dir.clone();
     std::thread::spawn(move || {
+        // Wait for the stats folder instead of crashing when it doesn't exist (yet).
+        let mut waited = false;
+        while !std::path::Path::new(&watch_dir).is_dir() {
+            waited = true;
+            std::thread::sleep(Duration::from_secs(30));
+        }
         let rt = tokio::runtime::Runtime::new().unwrap();
         rt.block_on(async {
-            let stats_dir = format!("{}/0b0t/players/stats/", server_path);
+            if waited {
+                let result = sync_blocks_on_startup(&state_clone).await;
+                println!("Player stats folder found, sync complete: {}", result);
+            }
             let (tx, mut rx) = tokio::sync::mpsc::channel(100);
 
-            let mut watcher = RecommendedWatcher::new(
+            let watcher = RecommendedWatcher::new(
                 move |res: Result<Event, notify::Error>| {
                     if let Ok(event) = res {
                         if event.kind.is_modify() || event.kind.is_create() {
@@ -842,9 +869,19 @@ async fn main() {
                     }
                 },
                 notify::Config::default(),
-            ).unwrap();
-
-            watcher.watch(std::path::Path::new(&stats_dir), RecursiveMode::NonRecursive).unwrap();
+            );
+            let mut watcher = match watcher {
+                Ok(watcher) => watcher,
+                Err(e) => {
+                    eprintln!("Could not start the player stats watcher: {}", e);
+                    return;
+                }
+            };
+            if let Err(e) = watcher.watch(std::path::Path::new(&watch_dir), RecursiveMode::NonRecursive) {
+                eprintln!("Could not watch {}: {}", watch_dir, e);
+                return;
+            }
+            println!("Watching {} for stat changes", watch_dir);
 
             while let Some(uuid) = rx.recv().await {
                 sync_single_player(&state_clone, &uuid).await;

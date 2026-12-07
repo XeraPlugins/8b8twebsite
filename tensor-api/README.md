@@ -18,10 +18,14 @@ cargo build --release
 ## Run
 
 ```bash
-# Set server path if not using default ../../server
+# Folder of the Minecraft server that contains 0b0t/ (default: ../../server, relative to where you run it)
 export SERVER_PATH=/path/to/server
 cargo run --release
 ```
+
+Player stats are read from `$SERVER_PATH/0b0t/players/stats/`. On start-up the API prints the full
+path it is using. If that folder doesn't exist it prints what to set, keeps serving the API, and starts
+syncing as soon as the folder appears (checked every 30 seconds).
 
 ## Endpoints
 
