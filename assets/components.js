@@ -337,8 +337,11 @@ const footerHTML = `
             </div>
 
             <div class="footer-language">
-                <label for="footer-language-select"><i class="fa-solid fa-globe" aria-hidden="true"></i> ${footer.language}</label>
-                <select id="footer-language-select" onchange="chooseLanguage(this.value)">${languageOptions}</select>
+                <label for="footer-language-select"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>${footer.language}</label>
+                <span class="language-select-wrap">
+                    <select id="footer-language-select" onchange="chooseLanguage(this.value)">${languageOptions}</select>
+                    <svg class="language-select-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+                </span>
             </div>
 
             <div class="gh-powered-by" style="margin-top: 20px; text-align: left;">
