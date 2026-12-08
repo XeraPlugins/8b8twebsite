@@ -79,7 +79,9 @@ try {
     preferredLanguage = null;
 }
 
-switch (preferredLanguage) {
+// The menu follows the language of the page being shown, so it never mixes with the page content
+// (e.g. pages without a Spanish version stay fully English).
+switch (window.location.pathname.includes("/es/") ? "es" : "en") {
     case "es":
         header = {
             home: "Inicio",

@@ -1598,15 +1598,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (preffedLanguage === "en" || preffedLanguage === "es") {
     if (window.location.protocol !== "file:") {
-      const onSpanishPage = path.includes("/es/");
-      const page = path.split("/").pop() || "index.html";
-      const spanishPages = ["about.html", "commands.html", "index.html", "lce.html", "privacy.html", "stats.html", "terms.html", "vote.html"];
-
-      if (preffedLanguage === "es" && !onSpanishPage && spanishPages.includes(page)) {
-        window.location.href = "/es/" + page;
-      } else if (preffedLanguage === "en" && onSpanishPage) {
-        window.location.href = "/" + page;
-      }
+      const target = languagePageUrl(preffedLanguage);
+      if (target) window.location.replace(target);
     }
   } else if (preffedLanguage) {
     localStorage.removeItem("preferredLanguage");
@@ -1622,11 +1615,32 @@ document.addEventListener("DOMContentLoaded", () => {
 const preffedLanguage = localStorage.getItem("preferredLanguage");
 var path = window.location.pathname;
 
+const SPANISH_PAGES = ["about", "commands", "index", "lce", "privacy", "stats", "terms", "vote"];
+
+/**
+ * The URL of this page in the given language, or null if we're already on it (or there is no Spanish version).
+ * Works for both URL styles the site is served with: /about.html and /about (and / or /es/ for the home page).
+ */
+function languagePageUrl(language) {
+  const onSpanishPage = path.includes("/es/");
+  const lastPart = path.split("/").pop() || "";
+  const pageName = lastPart.replace(/\.html$/, "") || "index";
+  const fileName = lastPart === "" ? "" : pageName + (lastPart.endsWith(".html") ? ".html" : "");
+  const rest = window.location.search + window.location.hash;
+
+  if (language === "es" && !onSpanishPage && SPANISH_PAGES.includes(pageName)) return "/es/" + fileName + rest;
+  if (language === "en" && onSpanishPage) return "/" + fileName + rest;
+  return null;
+}
+
 function switchLanguage() {
-  if (localStorage.getItem("preferredLanguage") === "es") {
-    localStorage.setItem("preferredLanguage", "en");
-  } else {
-    localStorage.setItem("preferredLanguage", "es");
+  const next = path.includes("/es/") ? "en" : "es";
+  try {
+    localStorage.setItem("preferredLanguage", next);
+  } catch (error) {
+    // Storage blocked: still switch this page.
   }
-  location.reload();
+  const target = languagePageUrl(next);
+  if (target) window.location.href = target;
+  else location.reload();
 }
