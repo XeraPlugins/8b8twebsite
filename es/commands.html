@@ -5,20 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Comandos - 8b8t Anarquía</title>
-    <meta name="description" content="Lista completa de comandos disponibles en el servidor de anarquía 8b8t Minecraft.">
+    <meta name="description" content="Lista completa de los comandos disponibles en el servidor de anarquía de Minecraft 8b8t.">
     <meta name="keywords" content="Minecraft, anarchy server, 8b8t, anarchy Minecraft, survival multiplayer, no reset, 2016">
     <meta name="author" content="8b8t Network">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Comandos - 8b8t Anarquía">
-    <meta property="og:description" content="Lista completa de comandos disponibles en el servidor de anarquía 8b8t Minecraft.">
+    <meta property="og:description" content="Lista completa de los comandos disponibles en el servidor de anarquía de Minecraft 8b8t.">
     <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
     <meta property="og:url" content="https://8b8t.com/es/commands.html">
     <meta property="og:site_name" content="8b8t Anarchy">
     <meta property="og:locale" content="es_ES">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Comandos - 8b8t Anarquía">
-    <meta name="twitter:description" content="Lista completa de comandos disponibles en el servidor de anarquía 8b8t Minecraft.">
+    <meta name="twitter:description" content="Lista completa de los comandos disponibles en el servidor de anarquía de Minecraft 8b8t.">
     <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
     <meta name="twitter:site" content="@8b8t">
     <link rel="canonical" href="https://8b8t.com/es/commands.html">
@@ -26,35 +26,46 @@
 
     <link rel="stylesheet" href="../assets/font_awesome.css">
     <link rel="stylesheet" href="../assets/style.css?v=20260712">
+    <link rel="stylesheet" href="../assets/info-pages.css?v=20261207">
 </head>
 
 <body>
     <div id="header-placeholder"></div>
 
-    <main class="commands-section outer">
-        <div class="inner">
-            <div class="section-header">
-                <h1 class="section-title">Comandos del Servidor</h1>
-                <p class="section-subtitle">Todos los comandos actuales disponibles en 8b8t. Nota que algunos comandos pueden requerir un rango específico que puede ser comprado en nuestra <a href="https://shop.8b8t.me">tienda</a> o votando dependiendo del comando.
-                </p>
+    <main class="info-page commands-page">
+        <section class="info-hero">
+            <div class="info-hero-bg">
+                <picture>
+                    <source srcset="../assets/renders/2025-12-29_03.27.19.avif" type="image/avif">
+                    <img src="../assets/renders/2025-12-29_03.27.19.png" alt="Paisaje de 8b8t">
+                </picture>
+                <div class="info-hero-overlay"></div>
             </div>
+            <div class="info-container info-hero-content">
+                <span class="info-kicker">Referencia para jugadores</span>
+                <h1>Comandos del servidor</h1>
+                <p>Todos los comandos disponibles actualmente en 8b8t. Algunos requieren un rango de la <a href="https://shop.8b8t.me">tienda</a> o acceso obtenido votando.</p>
+            </div>
+        </section>
 
+        <section class="info-body commands-body" id="commands">
+            <div class="info-container">
             <div class="commands-container">
                 <table class="commands-table">
                     <thead>
                         <tr>
                             <th>Comando</th>
                             <th>Descripción</th>
-                            <th>Rango Requerido</th>
+                            <th>Rango requerido</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td class="cmd-name">/tpa</td>
                             <td>
-                                Teletransportate a otro jugador
+                                Teletranspórtate a otro jugador
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -62,9 +73,9 @@
                         <tr>
                             <td class="cmd-name">/tpahere</td>
                             <td>
-                                Teletransportar a un jugador a tu ubicación
+                                Teletransporta a un jugador a tu ubicación
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -72,9 +83,9 @@
                         <tr>
                             <td class="cmd-name">/tpayes</td>
                             <td>
-                                Aceptar una solicitud de teletransportación
+                                Acepta una solicitud de teletransporte
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -82,9 +93,9 @@
                         <tr>
                             <td class="cmd-name">/tpano</td>
                             <td>
-                                Denegar una solicitud de teletransportación
+                                Rechaza una solicitud de teletransporte
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -92,9 +103,9 @@
                         <tr>
                             <td class="cmd-name">/tpacancel</td>
                             <td>
-                                Cancelar una solicitud de teletransportación pendiente
+                                Cancela una solicitud de teletransporte pendiente
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -102,9 +113,9 @@
                         <tr>
                             <td class="cmd-name">/back</td>
                             <td>
-                                Regresar a tu última ubicación
+                                Vuelve a tu última ubicación
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -112,9 +123,9 @@
                         <tr>
                             <td class="cmd-name">/hotspot</td>
                             <td>
-                                Teletransportarse a un hotspot
+                                Teletranspórtate a un hotspot
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
@@ -122,36 +133,36 @@
                         <tr>
                             <td class="cmd-name">/home</td>
                             <td>
-                                Teletransportarse a un home configurado
+                                Teletranspórtate a un home guardado
                                 <span class="info-icon"
-                                    data-tooltip="Los jugadores que no tengan 100 horas de juego o un rango no podrán usar esto en el spawn."><i
+                                    data-tooltip="Los jugadores sin 100 horas de juego o sin rango no podrán usar esto en el spawn."><i
                                         class="fa-solid fa-info"></i></span>
                             </td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/delhome</td>
-                            <td>Eliminar un home que has guardado</td>
+                            <td>Borra un home que hayas guardado</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/sethome</td>
-                            <td>Configurar un home</td>
+                            <td>Guarda un home</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/skin</td>
-                            <td>Cambia tu skin a cualquier usuario de Minecraft</td>
+                            <td>Cambia tu skin por la de cualquier usuario de Minecraft</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/vote</td>
-                            <td>Enlace a la página web para votar (comando legacy)</td>
+                            <td>Enlace a la página para votar (comando antiguo)</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/discord</td>
-                            <td>Obtener la info del discord (comando legacy)</td>
+                            <td>Muestra la información de Discord (comando antiguo)</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
@@ -166,7 +177,7 @@
                         </tr>
                         <tr>
                             <td class="cmd-name">/unignore</td>
-                            <td>Dejar de ignorar a un jugador</td>
+                            <td>Deja de ignorar a un jugador</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
@@ -176,67 +187,77 @@
                         </tr>
                         <tr>
                             <td class="cmd-name">/msg</td>
-                            <td>Enviar un mensaje privado a un jugador</td>
+                            <td>Envía un mensaje a un jugador</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/changepass</td>
-                            <td>Cambia tu contraseña (Solo jugadores crackeados/no-premium)</td>
+                            <td>Cambia tu contraseña (solo jugadores no premium)</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/worldstats</td>
-                            <td>Muestra el tamaño del mundo y total de jugadores unidos</td>
+                            <td>Muestra el tamaño del mundo y el total de jugadores que han entrado</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/tpsinfo</td>
-                            <td>Para mostrar la información de TPS en tu región</td>
+                            <td>Muestra la información de TPS de tu región</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/dps</td>
-                            <td>Alternar generación de Fanstasmas (Phantoms) en el End</td>
+                            <td>Activa o desactiva la aparición de Phantoms en el End</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/achievements</td>
-                            <td>Alternar logros de otros jugadores en el chat</td>
+                            <td>Activa o desactiva los logros de otros jugadores en el chat</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/deathmessage</td>
-                            <td>Alternar mensajes de muerte de jugadores</td>
+                            <td>Activa o desactiva los mensajes de muerte</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/joindate</td>
-                            <td>Muestra la fecha de unión de un jugador</td>
+                            <td>Muestra la fecha en que un jugador entró por primera vez</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/lastseen</td>
-                            <td>Muestra cuando un jugador se conectó por última vez</td>
+                            <td>Muestra cuándo entró un jugador por última vez</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/toggleleaderboard</td>
-                            <td>Cambia entre el leaderboard vanilla y el personalizado de 8b8t</td>
+                            <td>Cambia entre la tabla de clasificación vanilla y la personalizada de 8b8t</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/togglejoinmessage</td>
-                            <td>Alternar mensajes de unión de jugadores</td>
+                            <td>Activa o desactiva los mensajes de entrada de jugadores</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/togglechat</td>
-                            <td>Activar/desactivar el chat</td>
+                            <td>Activa o desactiva el chat</td>
                             <td><span class="cmd-rank rank-free">Gratis</span></td>
                         </tr>
                         <tr>
+                            <td class="cmd-name">/chatbridge</td>
+                            <td>Crea el enlace para configurar tu cuenta del chat de la web</td>
+                            <td><span class="cmd-rank rank-premium">Rango</span></td>
+                        </tr>
+                        <tr>
+                            <td class="cmd-name">/chatbridge reset</td>
+                            <td>Crea un enlace para restablecer la contraseña de tu cuenta del chat de la web</td>
+                            <td><span class="cmd-rank rank-premium">Rango</span></td>
+                        </tr>
+                        <tr>
                             <td class="cmd-name">/announcements</td>
-                            <td>Alternar anuncios</td>
+                            <td>Activa o desactiva los anuncios</td>
                             <td><span class="cmd-rank rank-voter">Votante/Rango</span></td>
                         </tr>
                         <tr>
@@ -246,22 +267,22 @@
                         </tr>
                         <tr>
                             <td class="cmd-name">/cosmetics item</td>
-                            <td>Cambia el color del ítem</td>
+                            <td>Cambia el color de un objeto</td>
                             <td><span class="cmd-rank rank-voter">Votante/Rango</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/toggleprefix</td>
-                            <td>Alterna tu etiqueta [rango]</td>
+                            <td>Muestra u oculta tu etiqueta [rango]</td>
                             <td><span class="cmd-rank rank-premium">Rango</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/rename</td>
-                            <td>Renombra un ítem</td>
+                            <td>Renombra un objeto</td>
                             <td><span class="cmd-rank rank-premium">Rango</span></td>
                         </tr>
                         <tr>
                             <td class="cmd-name">/echest</td>
-                            <td>Abre tu Cofre del End</td>
+                            <td>Abre tu Ender Chest</td>
                             <td><span class="cmd-rank rank-premium">Rango</span></td>
                         </tr>
                         <tr>
@@ -272,18 +293,19 @@
                         <tr>
                             <td class="cmd-name">/cosmetics title</td>
                             <td>Cambia el color de tu título</td>
-                            <td><span class="cmd-rank rank-premium">Rango Personalizado</span></td>
+                            <td><span class="cmd-rank rank-premium">Rango Custom</span></td>
                         </tr>
                     </tbody>
                 </table>
             </div>
-        </div>
+            </div>
+        </section>
     </main>
 
     <div id="footer-placeholder"></div>
 
-    <script src="../assets/components.js?v=20261207-language3"></script>
-    <script src="../assets/script.js?v=20261207-language3"></script>
+    <script src="../assets/components.js?v=20261207-match1"></script>
+    <script src="../assets/script.js?v=20261207-match1"></script>
 </body>
 
 </html>

@@ -4,27 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estadísticas - 8b8t</title>
-    <meta name="description" content="Estadísticas en vivo del servidor de anarquía 8b8t Minecraft.">
+    <meta name="description" content="Estadísticas en vivo del servidor de anarquía de Minecraft 8b8t. Jugadores, tamaño del mapa y rendimiento.">
     <meta name="keywords" content="Minecraft, anarchy server, 8b8t, anarchy Minecraft, survival multiplayer, no reset, 2016">
     <meta name="author" content="8b8t Network">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Estadísticas - 8b8t">
-    <meta property="og:description" content="Estadísticas en vivo del servidor de anarquía 8b8t Minecraft.">
+    <meta property="og:description" content="Estadísticas en vivo del servidor de anarquía de Minecraft 8b8t. Jugadores, tamaño del mapa y rendimiento.">
     <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
     <meta property="og:url" content="https://8b8t.com/es/stats.html">
     <meta property="og:site_name" content="8b8t Anarchy">
     <meta property="og:locale" content="es_ES">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Estadísticas - 8b8t">
-    <meta name="twitter:description" content="Estadísticas en vivo del servidor de anarquía 8b8t Minecraft.">
+    <meta name="twitter:description" content="Estadísticas en vivo del servidor de anarquía de Minecraft 8b8t. Jugadores, tamaño del mapa y rendimiento.">
     <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
     <meta name="twitter:site" content="@8b8t">
     <link rel="canonical" href="https://8b8t.com/es/stats.html">
     <meta name="theme-color" content="#000000">
 
     <link rel="stylesheet" href="../assets/font_awesome.css">
-<link rel="stylesheet" href="../assets/style.css?v=20260712">
+    <link rel="stylesheet" href="../assets/style.css?v=20260712">
     <link rel="stylesheet" href="../assets/stats.css?v=4">
 </head>
 <body>
@@ -36,22 +36,39 @@
         <div class="inner">
             <div class="stats-hero-row">
                 <div class="stats-hero-text">
-                    <h1 class="stats-page-title">Estadísticas de Jugadores</h1>
-                    <p class="stats-page-sub">Busca cualquier jugador en 8b8t</p>
+                    <span class="stats-kicker">8b8t / índice del servidor</span>
+                    <h1 class="stats-page-title">Estadísticas de jugadores</h1>
+                    <p class="stats-page-sub">Un registro continuo de quienes dejan huella.</p>
                 </div>
-                <form class="stats-search-form" id="search-form">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="player-search" placeholder="Ingresa un nombre de usuario..." autocomplete="off">
-                    <button type="submit">Buscar</button>
-                </form>
+                <div class="stats-hero-actions">
+                    <div class="server-online-card" id="server-online-card">
+                        <span class="server-online-dot" id="server-online-dot"></span>
+                        <div>
+                            <span class="server-online-count" id="server-online-count">—</span>
+                            <span class="server-online-label" id="server-online-label">jugadores en línea</span>
+                        </div>
+                    </div>
+                    <form class="stats-search-form" id="search-form">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="player-search" placeholder="Nombre de usuario..." autocomplete="off">
+                        <button type="submit">Buscar</button>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
 
     <section class="stats-body outer" id="leaderboard-section">
         <div class="inner">
-            <p class="stats-section-label"><i class="fa-solid fa-trophy"></i> Clasificación</p>
+            <div class="stats-section-heading">
+                <div>
+                    <p class="stats-section-label">Líderes actuales</p>
+                    <h2>En cifras.</h2>
+                </div>
+                <p>Los cinco mejores jugadores de cada categoría, actualizados desde el registro en vivo del servidor.</p>
+            </div>
             <div class="lb-cards-grid" id="leaderboard-cards">
+                <!-- Cards injected by JS -->
             </div>
         </div>
     </section>
@@ -79,7 +96,7 @@
                         <div class="player-meta-row">
                             <div class="player-meta-item join">
                                 <i class="fa-solid fa-calendar-plus"></i>
-                                <span>Se unió <span id="join-date"></span></span>
+                                <span>Se unió el <span id="join-date"></span></span>
                             </div>
                             <div class="player-meta-item seen">
                                 <i class="fa-solid fa-clock"></i>
@@ -91,7 +108,7 @@
                             </div>
                         </div>
                         <div class="player-badges" style="margin-top: 14px;">
-                            <span class="player-badge kills"><i class="fa-solid fa-khanda"></i> <span id="badge-kills">0</span> kills</span>
+                            <span class="player-badge kills"><i class="fa-solid fa-khanda"></i> <span id="badge-kills">0</span> asesinatos</span>
                             <span class="player-badge deaths"><i class="fa-solid fa-skull"></i> <span id="badge-deaths">0</span> muertes</span>
                             <span class="player-badge ratio"><i class="fa-solid fa-arrow-trend-up"></i> <span id="badge-ratio">0.00</span></span>
                         </div>
@@ -103,7 +120,7 @@
                         <div class="pstat-icon"><i class="fa-solid fa-khanda"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-kills">—</span>
-                            <span class="pstat-label">Kills</span>
+                            <span class="pstat-label">Asesinatos</span>
                         </div>
                     </div>
                     <div class="pstat deaths">
@@ -117,70 +134,70 @@
                         <div class="pstat-icon"><i class="fa-solid fa-ghost"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-mobs">—</span>
-                            <span class="pstat-label">Criaturas Matadas</span>
+                            <span class="pstat-label">Mobs eliminados</span>
                         </div>
                     </div>
                     <div class="pstat time">
                         <div class="pstat-icon"><i class="fa-solid fa-hourglass-half"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-time">—</span>
-                            <span class="pstat-label">Tiempo Jugado</span>
+                            <span class="pstat-label">Tiempo jugado</span>
                         </div>
                     </div>
                     <div class="pstat blocks">
                         <div class="pstat-icon"><i class="fa-solid fa-hammer"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-blocks-broken">—</span>
-                            <span class="pstat-label">Bloques Rotos</span>
+                            <span class="pstat-label">Bloques rotos</span>
                         </div>
                     </div>
                     <div class="pstat tnt">
                         <div class="pstat-icon"><i class="fa-solid fa-bomb"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-tnt">—</span>
-                            <span class="pstat-label">TNT Usado</span>
+                            <span class="pstat-label">TNT usada</span>
                         </div>
                     </div>
                     <div class="pstat obsidian">
                         <div class="pstat-icon"><i class="fa-solid fa-gem"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-obsidian-mined">—</span>
-                            <span class="pstat-label">Obsidiana Minada</span>
+                            <span class="pstat-label">Obsidiana minada</span>
                         </div>
                     </div>
                     <div class="pstat netherite">
                         <div class="pstat-icon"><i class="fa-solid fa-dragon"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-netherite">—</span>
-                            <span class="pstat-label">Bloques de Netherita Minados</span>
+                            <span class="pstat-label">Bloques de netherita minados</span>
                         </div>
                     </div>
                     <div class="pstat elytra">
                         <div class="pstat-icon"><i class="fa-solid fa-paper-plane"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-elytra">—</span>
-                            <span class="pstat-label">Elytras Usadas</span>
+                            <span class="pstat-label">Elytras usadas</span>
                         </div>
                     </div>
                     <div class="pstat totems">
                         <div class="pstat-icon"><i class="fa-solid fa-heart"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-totems">—</span>
-                            <span class="pstat-label">Totems Usados</span>
+                            <span class="pstat-label">Tótems usados</span>
                         </div>
                     </div>
                     <div class="pstat arrows">
                         <div class="pstat-icon"><i class="fa-solid fa-crosshairs"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-arrows">—</span>
-                            <span class="pstat-label">Flechas Disparadas</span>
+                            <span class="pstat-label">Flechas disparadas</span>
                         </div>
                     </div>
                     <div class="pstat time">
                         <div class="pstat-icon"><i class="fa-solid fa-shoe-prints"></i></div>
                         <div class="pstat-body">
                             <span class="pstat-val" id="stat-distance">—</span>
-                            <span class="pstat-label">Distancia Recorrida</span>
+                            <span class="pstat-label">Distancia recorrida</span>
                         </div>
                     </div>
                 </div>
@@ -204,7 +221,7 @@
                 <h3 id="error-title">Error</h3>
                 <p id="error-message">Algo salió mal.</p>
                 <button class="stats-back-btn" onclick="showLeaderboard()" style="margin-top:20px;">
-                    <i class="fa-solid fa-arrow-left"></i> Volver a la Clasificación
+                    <i class="fa-solid fa-arrow-left"></i> Volver a la clasificación
                 </button>
             </div>
         </div>
@@ -214,22 +231,24 @@
 
 <div id="footer-placeholder"></div>
 
-<script src="../assets/components.js?v=20261207-language3"></script>
+<script src="../assets/components.js?v=20261207-match1"></script>
 <script>
     const API_URL = 'https://api.xera.ca';
+    const SERVER_STATUS_URL = 'https://api.mcstatus.io/v2/status/java/8b8t.me';
 
     const STAT_CATEGORIES = [
-        { key: 'kills', label: 'Kills', icon: 'fa-khanda', color: '#ff9f0a', format: formatNumber },
+        { key: 'kills', label: 'Asesinatos', icon: 'fa-khanda', color: '#ff9f0a', format: formatNumber },
         { key: 'deaths', label: 'Muertes', icon: 'fa-skull', color: '#ff453a', format: formatNumber },
-        { key: 'mobs_killed', label: 'Criaturas Matadas', icon: 'fa-ghost', color: '#a2845e', format: formatNumber },
-        { key: 'time_played', label: 'Tiempo Jugado', icon: 'fa-clock', color: '#2997ff', format: formatTime },
-        { key: 'blocks_broken', label: 'Bloques Rotos', icon: 'fa-hammer', color: '#bf5af2', format: formatNumber },
-        { key: 'tnt_used', label: 'TNT Usado', icon: 'fa-bomb', color: '#ff5c37', format: formatNumber },
-        { key: 'obsidian_mined', label: 'Obsidiana Minada', icon: 'fa-gem', color: '#5865f2', format: formatNumber },
-        { key: 'netherite_mined', label: 'Bloques de Netherita Minados', icon: 'fa-dragon', color: '#ff0055', format: formatNumber },
+        { key: 'mobs_killed', label: 'Mobs eliminados', icon: 'fa-ghost', color: '#a2845e', format: formatNumber },
+        { key: 'time_played', label: 'Tiempo jugado', icon: 'fa-clock', color: '#2997ff', format: formatTime },
+        { key: 'blocks_broken', label: 'Bloques rotos', icon: 'fa-hammer', color: '#bf5af2', format: formatNumber },
+        { key: 'tnt_used', label: 'TNT usada', icon: 'fa-bomb', color: '#ff5c37', format: formatNumber },
+        { key: 'obsidian_mined', label: 'Obsidiana minada', icon: 'fa-gem', color: '#5865f2', format: formatNumber },
+        { key: 'netherite_mined', label: 'Bloques de netherita minados', icon: 'fa-dragon', color: '#ff0055', format: formatNumber },
     ];
 
     document.addEventListener('DOMContentLoaded', () => {
+        loadServerStatus();
         loadAllLeaderboards();
 
         document.getElementById('search-form').addEventListener('submit', async (e) => {
@@ -243,13 +262,36 @@
                 if (data.success && data.data) {
                     showPlayer(data.data);
                 } else {
-                    showError('Jugador No Encontrado', 'Este jugador no tiene estadísticas registradas o nunca se ha unido a 8b8t.');
+                    showError('Jugador no encontrado', 'Este jugador no tiene estadísticas registradas o nunca ha entrado a 8b8t.');
                 }
             } catch (err) {
-                showError('Error de Conexión', 'No se puede conectar al servidor de estadísticas. Intenta de nuevo en un momento.');
+                showError('Error de conexión', 'No se pudo conectar con el servidor de estadísticas. Inténtalo de nuevo en un momento.');
             }
         });
     });
+
+    async function loadServerStatus() {
+        const count = document.getElementById('server-online-count');
+        const label = document.getElementById('server-online-label');
+        const dot = document.getElementById('server-online-dot');
+
+        try {
+            const res = await fetch(SERVER_STATUS_URL);
+            const data = await res.json();
+            const online = data.online === true;
+            const players = data.players?.online ?? 0;
+            const max = data.players?.max;
+
+            count.textContent = online ? formatNumber(players) : '0';
+            label.textContent = online && max ? `/ ${formatNumber(max)} jugadores` : 'jugadores en línea';
+            dot.classList.toggle('online', online);
+            dot.classList.toggle('offline', !online);
+        } catch (err) {
+            count.textContent = '—';
+            label.textContent = 'estado no disponible';
+            dot.classList.add('offline');
+        }
+    }
 
     async function loadAllLeaderboards() {
         const container = document.getElementById('leaderboard-cards');
@@ -292,7 +334,7 @@
                     return `
                         <div class="lb-card-row" onclick="searchPlayer('${p.name}')">
                             <span class="lb-card-rank ${rankClass}">#${j + 1}</span>
-                            <img class="lb-card-avatar" src="${p.skin_url}" alt="${p.name}" onerror="this.src='assets/img/default-skin.png'">
+                            <img class="lb-card-avatar" src="${p.skin_url}" alt="${p.name}" onerror="this.src='../assets/img/default-skin.png'">
                             <span class="lb-card-player">
                                 <span class="lb-card-name">${p.name}</span>
                             </span>
@@ -324,7 +366,7 @@
         document.getElementById('loading-section').style.display = 'none';
         document.getElementById('player-result').style.display = 'block';
 
-        document.getElementById('player-skin').src = p.skin_url || 'assets/img/default-skin.png';
+        document.getElementById('player-skin').src = p.skin_url || '../assets/img/default-skin.png';
         document.getElementById('player-name').textContent = p.name;
         document.getElementById('player-uuid').textContent = p.uuid;
         document.getElementById('join-date').textContent = formatDate(p.join_date);

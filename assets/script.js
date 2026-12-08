@@ -1536,7 +1536,7 @@ function loadBlogPosts() {
       console.error("Unable to load 8b8t news:", error);
 
       container.innerHTML =
-        '<p class="news-feed-message">Unable to load the latest news.</p>';
+        '<p class="news-feed-message">' + t("Unable to load the latest news.", "No se pudieron cargar las últimas noticias.") + '</p>';
     });
 }
 
