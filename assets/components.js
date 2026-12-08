@@ -71,12 +71,65 @@ function setMetaTags(page) {
     document.head.insertAdjacentHTML('beforeend', metaTags);
 }
 
-let preferredLanguage = null;
+// ---- Language (English / Spanish) ----------------------------------------------------------
+// Every page loads this file, so switching and the automatic redirect work everywhere, on desktop
+// and mobile, for both URL styles the site is served with (/about and /about.html, / and /es/).
+const SPANISH_PAGES = ["about", "commands", "index", "lce", "privacy", "stats", "terms", "vote"];
 
-try {
-    preferredLanguage = localStorage.getItem("preferredLanguage");
-} catch (error) {
-    preferredLanguage = null;
+function currentPageLanguage() {
+    return window.location.pathname.includes("/es/") ? "es" : "en";
+}
+
+function storedLanguage() {
+    try {
+        return localStorage.getItem("preferredLanguage");
+    } catch (error) {
+        return null;
+    }
+}
+
+function storeLanguage(language) {
+    try {
+        localStorage.setItem("preferredLanguage", language);
+    } catch (error) {
+        // Storage blocked (private mode): switching still works for the current page.
+    }
+}
+
+/** This page in the given language, or null if already on it or there is no Spanish version. */
+function languagePageUrl(language) {
+    const path = window.location.pathname;
+    const onSpanishPage = path.includes("/es/");
+    const lastPart = path.split("/").pop() || "";
+    const pageName = lastPart.replace(/\.html$/, "") || "index";
+    const fileName = lastPart === "" ? "" : pageName + (lastPart.endsWith(".html") ? ".html" : "");
+    const rest = window.location.search + window.location.hash;
+
+    if (language === "es" && !onSpanishPage && SPANISH_PAGES.includes(pageName)) return "/es/" + fileName + rest;
+    if (language === "en" && onSpanishPage) return "/" + fileName + rest;
+    return null;
+}
+
+// Send returning visitors to their saved language. First-time visitors keep the language of the page
+// they arrived on (so following a link to a Spanish page doesn't bounce them to English).
+(function applyPreferredLanguage() {
+    if (window.location.protocol === "file:") return;
+    const preferred = storedLanguage();
+    if (preferred !== "en" && preferred !== "es") {
+        storeLanguage(currentPageLanguage());
+        return;
+    }
+    const target = languagePageUrl(preferred);
+    if (target) window.location.replace(target);
+})();
+
+function switchLanguage() {
+    const next = currentPageLanguage() === "es" ? "en" : "es";
+    storeLanguage(next);
+    const target = languagePageUrl(next);
+    if (target) window.location.href = target;
+    else if (next === "es") window.location.href = "/es/"; // this page has no Spanish version
+    else location.reload();
 }
 
 // The menu follows the language of the page being shown, so it never mixes with the page content
@@ -85,6 +138,7 @@ switch (window.location.pathname.includes("/es/") ? "es" : "en") {
     case "es":
         header = {
             home: "Inicio",
+            chat: "Chat",
             about: "Acerca de",
             stats: "Estadísticas",
             commands: "Comandos",
@@ -101,7 +155,9 @@ switch (window.location.pathname.includes("/es/") ? "es" : "en") {
             videos: "Videos",
             voteForServer: "Votar por el servidor",
             server: "Servidor",
+            blog: "Blog",
             track: "Sitio de Seguimiento",
+            status: "Estado del Servidor",
             shop: "Tienda",
             legalSupport: "Legal y Soporte",
             termsOfService: "Términos de servicio",
@@ -114,6 +170,7 @@ switch (window.location.pathname.includes("/es/") ? "es" : "en") {
     default:
         header = {
             home: "Home",
+            chat: "Chat",
             about: "About",
             stats: "Stats",
             commands: "Commands",
@@ -161,6 +218,7 @@ const headerHTML = `
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
+                <li><a href="/chat">${header.chat}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                  <li><a href="https://www.8b8t.me/vote">${header.vote}</a></li>
                  <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
@@ -185,16 +243,16 @@ const headerHTML = `
         <div class="mobile-menu">
         
             <ul class="mobile-nav-links">
-            <button class="language-switcher" onclick="switchLanguage()">${header.switchLanguage}</button>
-                <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                 <li><a href="index.html">${header.home}</a></li>
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
-                <li><a href="chat">${header.chat}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
-                 <li><a href="https://www.8b8t.me/vote">${header.vote}</a></li>
-                 <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
-                 <li><a href="terms.html">${header.terms}</a></li>
+                <li><a href="/chat">${header.chat}</a></li>
+                <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
+                <li><a href="https://www.8b8t.me/vote">${header.vote}</a></li>
+                <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
+                <li><a href="terms.html">${header.terms}</a></li>
+                <li><button class="language-switcher" onclick="switchLanguage()">${header.switchLanguage}</button></li>
              </ul>
          </div>
      </nav>
@@ -209,7 +267,7 @@ const footerHTML = `
                     <ul class="footer-links">
                         <li><a href="https://telegram.8b8t.me">${footer.telegram}</a></li>
                         <li><a href="https://videos.8b8t.me/">${footer.videos}</a></li>
-                        <li><a href="https://votefor.8b8t.me/">${footer.voteForServer}</a></li>
+                        <li><a href="https://www.8b8t.me/vote">${footer.voteForServer}</a></li>
                         <li><a href="https://blog.8b8t.me/">${footer.blog}</a></li>
                     </ul>
                 </div>
@@ -219,7 +277,7 @@ const footerHTML = `
                     <ul class="footer-links">
                         <li><a href="https://track.8b8t.me/">${footer.track}</a></li>
                         <li><a href="https://status.xera.ca">${footer.status}</a></li>
-                        <li><a href="shop.html">${footer.shop}</a></li>
+                        <li><a href="/shop.html">${footer.shop}</a></li>
                      </ul>
                  </div>
  
@@ -263,11 +321,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (headerElement) {
         headerElement.innerHTML = headerHTML;
 
-        const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+        // Highlight the current page for both URL styles (/about and /about.html).
+        const pageKey = (value) => (value.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
+        const currentPage = pageKey(window.location.pathname);
         const navLinks = headerElement.querySelectorAll('.nav-links a, .mobile-nav-links a');
         navLinks.forEach(link => {
-            const linkPath = link.getAttribute('href');
-            if (linkPath === currentPath) {
+            const href = link.getAttribute('href') || '';
+            if (!href.startsWith('http') && pageKey(href) === currentPage) {
                 link.classList.add('nav-current');
             }
         });

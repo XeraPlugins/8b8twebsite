@@ -1633,52 +1633,10 @@ function initSmoothScroll() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-
-  if (preffedLanguage === "en" || preffedLanguage === "es") {
-    if (window.location.protocol !== "file:") {
-      const target = languagePageUrl(preffedLanguage);
-      if (target) window.location.replace(target);
-    }
-  } else if (preffedLanguage) {
-    localStorage.removeItem("preferredLanguage");
-  } else {
-    localStorage.setItem("preferredLanguage", "en");
-  }
+  // Language redirect and switching live in components.js, which every page loads.
   initCommunitySwitcher();
   initFAQV3();
   initSmoothScroll();
   loadBlogPosts();
 });
 
-const preffedLanguage = localStorage.getItem("preferredLanguage");
-var path = window.location.pathname;
-
-const SPANISH_PAGES = ["about", "commands", "index", "lce", "privacy", "stats", "terms", "vote"];
-
-/**
- * The URL of this page in the given language, or null if we're already on it (or there is no Spanish version).
- * Works for both URL styles the site is served with: /about.html and /about (and / or /es/ for the home page).
- */
-function languagePageUrl(language) {
-  const onSpanishPage = path.includes("/es/");
-  const lastPart = path.split("/").pop() || "";
-  const pageName = lastPart.replace(/\.html$/, "") || "index";
-  const fileName = lastPart === "" ? "" : pageName + (lastPart.endsWith(".html") ? ".html" : "");
-  const rest = window.location.search + window.location.hash;
-
-  if (language === "es" && !onSpanishPage && SPANISH_PAGES.includes(pageName)) return "/es/" + fileName + rest;
-  if (language === "en" && onSpanishPage) return "/" + fileName + rest;
-  return null;
-}
-
-function switchLanguage() {
-  const next = path.includes("/es/") ? "en" : "es";
-  try {
-    localStorage.setItem("preferredLanguage", next);
-  } catch (error) {
-    // Storage blocked: still switch this page.
-  }
-  const target = languagePageUrl(next);
-  if (target) window.location.href = target;
-  else location.reload();
-}
