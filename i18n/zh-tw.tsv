@@ -1,6 +1,7 @@
 # Traditional Chinese (zh-tw). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - 始於2016年的無政府伺服器
-820653d9	8b8t 是一個創立於2016年的永久性 Minecraft 無政府伺服器。不重置、無規則，純粹的多人生存。今天就加入最古老的非原版無政府伺服器。
+33438e97	8b8t - 始於2016年的"Survival"伺服器
+2c91c243	8b8t - 始於2016年的"Survival"伺服器
+a6766067	8b8t 是一個創立於2016年的永久性 Minecraft "Survival"伺服器。不重置、無規則，純粹的多人生存。今天就加入最古老的非原版"Survival"伺服器。
 b74076c6	8b8t 風景
 9bbbff03	8b8t 標誌
 11f432af	最古老的非原版生存伺服器
@@ -49,8 +50,9 @@ eaa9cc95	怎麼複製物品（dupe）？
 a29316c1	8b8t 是課金就能贏（P2W）嗎？
 3ad63cce	雖然我們為支持者提供福利，但核心玩法是平衡的。你一毛錢不花也完全可以發展和競爭。
 30d41c45	相簿圖片
-70e2c63f	關於 - 8b8t 無政府伺服器
-5abc5d5c	認識 8b8t，最古老的非原版 Minecraft 無政府生存伺服器。創立於2016年，從不重置，規模龐大。
+cc94f8dd	關於 - 8b8t "Survival"伺服器
+717c3647	關於 - 8b8t "Survival"伺服器
+1b4d907f	認識 8b8t，最古老的非原版 Minecraft "Survival"生存伺服器。創立於2016年，從不重置，規模龐大。
 059083ac	永久生存伺服器 · 始於2016年
 d6f6f6a3	關於 8b8t
 10567e6f	最古老的非原版生存伺服器。一個完全由玩家書寫的世界。
@@ -95,8 +97,9 @@ b7b2e6db	可以，我們支援 Bedrock 版，IP 與 Java 相同，為 <strong>8b
 2f7d5fc3	8b8t 歸誰所有？
 1dbd38c8	8b8t 由 <strong>XERA INC</strong> 旗下的一個小團隊擁有並營運。請透過 <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> 聯絡我們。
 00ff3ef1	伺服器由 XERA INC 營運並擁有。請透過 <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> 聯絡我們，或加入我們的 <a href="http://telegram.8b8t.me/">Telegram 伺服器</a>。
-a2b594aa	指令 - 8b8t 無政府伺服器
-3349d0f1	8b8t Minecraft 無政府伺服器上可用指令的完整清單。
+059fa88f	指令 - 8b8t "Survival"伺服器
+53d0bf40	指令 - 8b8t "Survival"伺服器
+c1b45d5d	8b8t Minecraft "Survival"伺服器上可用指令的完整清單。
 21efbfe8	玩家速查表
 d7f388ce	伺服器指令
 9f248415	目前 8b8t 上可用的所有指令。部分指令需要<a href="https://shop.8b8t.me">商店</a>的等級，或透過投票取得的權限。
@@ -148,14 +151,15 @@ a1df01d3	變更物品的顏色
 cdf79215	Ultra 等級
 d8f71af7	變更你的稱號顏色
 41406c3d	自訂等級
-cc46153e	投票 - 8b8t 無政府伺服器
-bc73836b	在伺服器列表上為 8b8t Minecraft 無政府伺服器投票，贏得獎勵。
+bb3df19c	投票 - 8b8t "Survival"伺服器
+4363330a	投票 - 8b8t "Survival"伺服器
+94060b8d	在伺服器列表上為 8b8t Minecraft "Survival"伺服器投票，贏得獎勵。
 3d781545	支持伺服器
 dec9a1bd	為 8b8t 投票
 e1b10ccb	幫助更多玩家發現這個世界以及背後的社群。
 04ebc48e	選擇一個平台。
 50ebe44e	服務條款 - 8b8t
-028a1b1d	8b8t Minecraft 無政府伺服器的服務條款。
+16f68683	8b8t Minecraft "Survival"伺服器的服務條款。
 902c91d9	法律資訊
 0c8a9a95	服務條款
 acb04f9e	使用 8b8t 服務時適用的規則與法律條件。
@@ -237,15 +241,16 @@ b6624a35	服務範圍
 0f2c4cda	我們可能會不時更新本條款。除非註明較晚的日期，更新後的版本自發布之時起生效。更新後繼續使用服務即表示你接受修訂後的條款。
 c8fee8ea	接受
 700c08a3	存取或使用任何 XERA INC 服務，即表示你確認已閱讀並同意本條款。如果你不同意，必須停止使用服務。違規可能導致內容被刪除、失去等級或福利、存取受限、帳號被終止、相關紀錄被保存或被移交有關當局。
-61728574	隱私權政策 - 8b8t 無政府伺服器
-eaa476de	8b8t Minecraft 無政府伺服器的隱私權政策。
+d450d932	隱私權政策 - 8b8t "Survival"伺服器
+e6f7cc09	隱私權政策 - 8b8t "Survival"伺服器
+443c8d03	8b8t Minecraft "Survival"伺服器的隱私權政策。
 9db108ba	隱私權政策
 ae8d6b44	當你使用 8b8t 服務時，XERA INC 如何處理你的資料。
 aaa14bba	生效日期：2026年2月21日 &nbsp;·&nbsp; 營運者：XERA INC &nbsp;·&nbsp; 加拿大亞伯達省艾德蒙頓
-7501d73b	8b8t 是由 XERA INC 營運並擁有的 Minecraft 無政府伺服器，XERA INC 是一家在加拿大亞伯達省艾德蒙頓註冊並設立總部的公司。
+f4e4d350	8b8t 是由 XERA INC 營運並擁有的 Minecraft "Survival"伺服器，XERA INC 是一家在加拿大亞伯達省艾德蒙頓註冊並設立總部的公司。
 956faba3	本隱私權政策說明當你連線或使用我們的服務時我們如何處理資訊，這些服務包括 8b8t Minecraft 伺服器（位於 <strong>8b8t.me</strong> 的 Java 和 Bedrock 版）、我們的網站，以及帳號註冊、購買和遊戲內驗證等相關功能。
 99e7df1c	我們的理念
-7f485fc7	我們秉持無政府主義理念保護你的隱私——最少干預，最大自由——並保護我們蒐集的少量資料。我們不會在任何日誌或資料庫中記錄或儲存玩家的 IP 位址。
+7aa92e90	我們秉持"Survival"主義理念保護你的隱私——最少干預，最大自由——並保護我們蒐集的少量資料。我們不會在任何日誌或資料庫中記錄或儲存玩家的 IP 位址。
 6370b2ff	我們蒐集的資訊
 e1c396ed	我們只蒐集營運伺服器所需的最少資料：
 8c7cff08	<span><strong>Minecraft 使用者名稱 &amp; 密碼</strong>——我們儲存你的使用者名稱和經過雜湊/加密的密碼，僅用於在伺服器上驗證你的身分。</span>
@@ -279,7 +284,7 @@ d2c26cda	我們只回應來自<strong style="color: #d4d4d8;">美國或加拿大
 f25ce1b8	安全
 76ef9ae1	我們採取合理措施保護所儲存的少量資料，包括密碼加密和雜湊、安全的資料庫做法以及持續的弱點監控。
 c4aa1d20	不作保證
-bbb2a366	沒有系統是100%安全的——尤其是在攻擊司空見慣的無政府環境中。我們持續改善防護，包括 DDoS 防護和網路強化。
+664ad436	沒有系統是100%安全的——尤其是在攻擊司空見慣的"Survival"環境中。我們持續改善防護，包括 DDoS 防護和網路強化。
 9ad0ccff	聯絡方式
 1d43a49b	如果你對本隱私權政策或我們的資料處理方式有疑問：
 5c0777d0	8b8t 伺服器問題
@@ -287,7 +292,7 @@ e505b277	法律 &amp; 執法事務
 2309ca53	XERA INC 公司事務
 f0b135e8	使用 8b8t 即表示你確認已閱讀並理解本隱私權政策。
 7bc83d70	統計 - 8b8t
-36b0c709	8b8t Minecraft 無政府伺服器的即時統計。玩家人數、地圖大小與效能。
+634854ba	8b8t Minecraft "Survival"伺服器的即時統計。玩家人數、地圖大小與效能。
 7fe93575	8b8t / 伺服器索引
 7c76dbd8	玩家統計
 01821525	留下印記之人的即時紀錄。
@@ -319,10 +324,11 @@ d9dd45ad	移動距離
 7f2f6a15	錯誤
 bee54c9c	發生了一些問題。
 7c2c63c4	返回排行榜
-0c110c6b	Legacy Console Edition - 8b8t 無政府伺服器
+e00cc52f	Legacy Console Edition - 8b8t "Survival"伺服器
+e9075aa9	Legacy Console Edition - 8b8t "Survival"伺服器
 f9dfa748	關於 8b8t Legacy Console Edition 支援的資訊。
 dedc5add	8b8t LCE 風景
-391596a8	執行在外流的 Legacy Console Edition 上的純原版無政府伺服器。按原本設計運作的原汁原味體驗。
+6e42dd6a	執行在外流的 Legacy Console Edition 上的純原版"Survival"伺服器。按原本設計運作的原汁原味體驗。
 3c9f0f6f	8b8t Legacy Console Edition（LCE）執行在外流的 Minecraft Legacy Console Edition 原始碼上。原版，未經修改。而且真的零規則。
 123a7f2f	平台
 2da600bf	版本
@@ -336,7 +342,7 @@ c3ba2e52	始於2026年（Minecraft 最古老的 LCE）
 fc338f87	特色
 a8e77c8f	4J Studios 引擎
 20d3c13b	執行在主機所使用的同一個 4J Studios 引擎上。這是有史以來最原汁原味、最好的 Minecraft。
-bef0ad97	沒有插件，沒有便利修補。這就是完全原版生存無政府的 LCE。
+7251d176	沒有插件，沒有便利修補。這就是完全原版生存"Survival"的 LCE。
 bfd58ee3	社群
 8b1dc6ac	我們是第一個 LCE 伺服器，也是 Minecraft 中最古老的 Legacy Console Edition 伺服器。
 5b035734	沒有規則
@@ -384,7 +390,7 @@ f956c385	閱讀最新更新。
 f0fd45f9	無法載入最新消息。
 1015609a	已複製 IP：
 87f91aab	公平遊戲
-6317149c	我們有專為無政府玩法打造的自研反作弊。沒有 NCP 或 Grim 那種破壞體驗的通用爛反作弊。
+b52d28c2	我們有專為"Survival"玩法打造的自研反作弊。沒有 NCP 或 Grim 那種破壞體驗的通用爛反作弊。
 e07d002f	戰鬥進化
 b9325bb8	我們有多工操作和長矛 PvP 玩法。水晶 PvP 是原版的，但長矛搭配鞘翅飛行能讓你在空中佔上風。
 e04c712a	玩法

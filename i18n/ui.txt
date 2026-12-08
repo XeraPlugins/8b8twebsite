@@ -35,7 +35,7 @@ Secure Seed Technology
 The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.
 Fair Play
 Custom Anti-Cheat
-We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.
+We have our own anti-cheat designed specifically for "Survival" gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.
 Combat Evolved
 Spear PvP Meta
 We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.

@@ -1,6 +1,7 @@
 # Filipino (fil). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - Anarkiya mula pa noong 2016
-820653d9	Ang 8b8t ay isang permanenteng Minecraft anarchy server na itinatag noong 2016. Walang reset, walang patakaran, purong survival multiplayer. Sumali na ngayon sa pinakamatandang non-vanilla anarchy server.
+33438e97	8b8t - "Survival" mula pa noong 2016
+2c91c243	8b8t - "Survival" mula pa noong 2016
+a6766067	Ang 8b8t ay isang permanenteng Minecraft "Survival" server na itinatag noong 2016. Walang reset, walang patakaran, purong survival multiplayer. Sumali na ngayon sa pinakamatandang non-vanilla "Survival" server.
 b74076c6	Tanawin ng 8b8t
 9bbbff03	Logo ng 8b8t
 11f432af	PINAKAMATANDANG NON-VANILLA SURVIVAL SERVER
@@ -49,8 +50,9 @@ eaa9cc95	Paano mag-dupe?
 a29316c1	Pay-to-win (P2W) ba ang 8b8t?
 3ad63cce	Kahit may mga perk kami para sa mga supporter, balanse ang pangunahing gameplay. Kaya mong umasenso at makipagkumpitensya nang maayos nang hindi gumagastos ng kahit isang sentimo.
 30d41c45	Larawan sa gallery
-70e2c63f	Tungkol - 8b8t Anarchy
-5abc5d5c	Kilalanin ang 8b8t, ang pinakamatandang non-vanilla Minecraft anarchy survival server. Itinatag noong 2016, walang reset at napakalaki ng saklaw.
+cc94f8dd	Tungkol - 8b8t "Survival"
+717c3647	Tungkol - 8b8t "Survival"
+1b4d907f	Kilalanin ang 8b8t, ang pinakamatandang non-vanilla Minecraft "Survival" survival server. Itinatag noong 2016, walang reset at napakalaki ng saklaw.
 059083ac	Permanenteng survival server · Mula 2016
 d6f6f6a3	Tungkol sa 8b8t
 10567e6f	Ang pinakamatandang non-vanilla survival server. Isang mundong isinulat ng mga manlalaro lamang.
@@ -95,8 +97,9 @@ b7b2e6db	Oo, sinusuportahan namin ang Bedrock Edition gamit ang parehong IP ng J
 2f7d5fc3	Sino ang may-ari ng 8b8t?
 1dbd38c8	Pagmamay-ari at pinapatakbo ang 8b8t ng isang maliit na team sa <strong>XERA INC</strong>. Makipag-ugnayan sa amin sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
 00ff3ef1	Pinapatakbo at pagmamay-ari ng XERA INC ang server. Makipag-ugnayan sa amin sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> o sumali sa <a href="http://telegram.8b8t.me/">Telegram server</a>.
-a2b594aa	Mga command - 8b8t Anarchy
-3349d0f1	Buong listahan ng mga command na magagamit sa 8b8t Minecraft anarchy server.
+059fa88f	Mga command - 8b8t "Survival"
+53d0bf40	Mga command - 8b8t "Survival"
+c1b45d5d	Buong listahan ng mga command na magagamit sa 8b8t Minecraft "Survival" server.
 21efbfe8	Gabay para sa manlalaro
 d7f388ce	Mga command ng server
 9f248415	Lahat ng command na kasalukuyang magagamit sa 8b8t. May mga command na nangangailangan ng rank mula sa <a href="https://shop.8b8t.me">tindahan</a> o access na nakukuha sa pagboto.
@@ -148,14 +151,15 @@ a1df01d3	Palitan ang kulay ng item
 cdf79215	Ultra rank
 d8f71af7	Palitan ang kulay ng iyong titulo
 41406c3d	Custom rank
-cc46153e	Bumoto - 8b8t Anarchy
-bc73836b	Bumoto para sa 8b8t Minecraft anarchy server sa mga server list at makakuha ng gantimpala.
+bb3df19c	Bumoto - 8b8t "Survival"
+4363330a	Bumoto - 8b8t "Survival"
+94060b8d	Bumoto para sa 8b8t Minecraft "Survival" server sa mga server list at makakuha ng gantimpala.
 3d781545	Suportahan ang server
 dec9a1bd	Bumoto para sa 8b8t
 e1b10ccb	Tulungan ang mas maraming manlalaro na matuklasan ang mundong ito at ang komunidad sa likod nito.
 04ebc48e	Pumili ng platform.
 50ebe44e	Mga Tuntunin ng Serbisyo - 8b8t
-028a1b1d	Mga Tuntunin ng Serbisyo ng 8b8t Minecraft anarchy server.
+16f68683	Mga Tuntunin ng Serbisyo ng 8b8t Minecraft "Survival" server.
 902c91d9	Legal
 0c8a9a95	Mga Tuntunin ng Serbisyo
 acb04f9e	Ang mga patakaran at legal na kondisyon na umiiral kapag ginagamit ang mga serbisyo ng 8b8t.
@@ -237,15 +241,16 @@ b6624a35	Saklaw ng mga serbisyo
 0f2c4cda	Maaari naming i-update ang mga Tuntuning ito paminsan-minsan. Magkakabisa ang na-update na bersyon sa paglathala nito maliban kung may nakasaad na mas huling petsa. Ang patuloy na paggamit ng mga serbisyo pagkatapos ng update ay nangangahulugang tinatanggap mo ang binagong Tuntunin.
 c8fee8ea	Pagtanggap
 700c08a3	Sa pag-access o paggamit ng anumang serbisyo ng XERA INC, kinukumpirma mong nabasa mo at sumasang-ayon ka sa mga Tuntuning ito. Kung hindi ka sumasang-ayon, dapat mong itigil ang paggamit ng mga serbisyo. Ang mga paglabag ay maaaring magresulta sa pag-alis ng content, pagkawala ng rank o perk, paghihigpit ng access, pagsasara ng account, pagtatago ng kaugnay na record, o pagdulog sa naaangkop na awtoridad.
-61728574	Patakaran sa Privacy - 8b8t Anarchy
-eaa476de	Patakaran sa privacy ng 8b8t Minecraft anarchy server.
+d450d932	Patakaran sa Privacy - 8b8t "Survival"
+e6f7cc09	Patakaran sa Privacy - 8b8t "Survival"
+443c8d03	Patakaran sa privacy ng 8b8t Minecraft "Survival" server.
 9db108ba	Patakaran sa Privacy
 ae8d6b44	Paano hinahawakan ng XERA INC ang iyong data kapag ginagamit mo ang mga serbisyo ng 8b8t.
 aaa14bba	Petsa ng bisa: Pebrero 21, 2026 &nbsp;·&nbsp; Operator: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Canada
-7501d73b	Ang 8b8t ay isang Minecraft anarchy server na pinapatakbo at pagmamay-ari ng XERA INC, isang kumpanyang rehistrado at nakabase sa Edmonton, Alberta, Canada.
+f4e4d350	Ang 8b8t ay isang Minecraft "Survival" server na pinapatakbo at pagmamay-ari ng XERA INC, isang kumpanyang rehistrado at nakabase sa Edmonton, Alberta, Canada.
 956faba3	Ipinapaliwanag ng Patakaran sa Privacy na ito kung paano namin hinahawakan ang impormasyon kapag kumokonekta ka o gumagamit ng aming mga serbisyo, kabilang ang 8b8t Minecraft server (Java at Bedrock sa <strong>8b8t.me</strong>), ang aming website, at mga kaugnay na feature gaya ng pagrehistro ng account, pagbili, at in-game na authentication.
 99e7df1c	Ang aming pananaw
-7f485fc7	Pinoprotektahan namin ang iyong privacy ayon sa aming pilosopiyang anarkiya — minimal na pakikialam, maximum na kalayaan — at sinisiguro namin ang kaunting data na aming kinokolekta. Hindi namin itinatala o iniimbak ang IP address ng mga manlalaro sa anumang log o database.
+7aa92e90	Pinoprotektahan namin ang iyong privacy ayon sa aming pilosopiyang "Survival" — minimal na pakikialam, maximum na kalayaan — at sinisiguro namin ang kaunting data na aming kinokolekta. Hindi namin itinatala o iniimbak ang IP address ng mga manlalaro sa anumang log o database.
 6370b2ff	Impormasyong kinokolekta namin
 e1c396ed	Kinokolekta lang namin ang pinakamaliit na data na kailangan para patakbuhin ang server:
 8c7cff08	<span><strong>Minecraft username &amp; password</strong> — iniimbak namin ang iyong username at ang naka-hash/naka-encrypt na bersyon ng iyong password, na ginagamit lamang para i-authenticate ka sa server.</span>
@@ -279,7 +284,7 @@ d2c26cda	Tumutugon lamang kami sa mga balidong legal na kahilingan mula sa <stro
 f25ce1b8	Seguridad
 76ef9ae1	Gumagawa kami ng makatwirang hakbang para protektahan ang kaunting data na aming iniimbak, kabilang ang encryption at hashing ng password, ligtas na database practice, at tuloy-tuloy na pagbabantay sa mga vulnerability.
 c4aa1d20	Walang garantiya
-bbb2a366	Walang sistemang 100% ligtas — lalo na sa isang anarchy environment kung saan karaniwan ang mga pag-atake. Patuloy naming pinapabuti ang proteksyon, kabilang ang DDoS mitigation at pagpapatibay ng network.
+664ad436	Walang sistemang 100% ligtas — lalo na sa isang "Survival" environment kung saan karaniwan ang mga pag-atake. Patuloy naming pinapabuti ang proteksyon, kabilang ang DDoS mitigation at pagpapatibay ng network.
 9ad0ccff	Makipag-ugnayan
 1d43a49b	Kung may tanong ka tungkol sa Patakaran sa Privacy na ito o sa aming mga gawi sa data:
 5c0777d0	Mga tanong tungkol sa 8b8t server
@@ -287,7 +292,7 @@ e505b277	Mga usaping legal &amp; awtoridad
 2309ca53	Mga usaping pang-kumpanya ng XERA INC
 f0b135e8	Sa paggamit ng 8b8t, kinikilala mong nabasa at naunawaan mo ang Patakaran sa Privacy na ito.
 7bc83d70	Stats - 8b8t
-36b0c709	Live na stats ng 8b8t Minecraft anarchy server. Bilang ng manlalaro, laki ng mapa, at performance.
+634854ba	Live na stats ng 8b8t Minecraft "Survival" server. Bilang ng manlalaro, laki ng mapa, at performance.
 7fe93575	8b8t / index ng server
 7c76dbd8	Stats ng manlalaro
 01821525	Isang live na talaan ng mga nag-iiwan ng marka.
@@ -319,10 +324,11 @@ d9dd45ad	Distansyang nalakbay
 7f2f6a15	Error
 bee54c9c	May nangyaring mali.
 7c2c63c4	Bumalik sa leaderboard
-0c110c6b	Legacy Console Edition - 8b8t Anarchy
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
 f9dfa748	Impormasyon tungkol sa suporta para sa 8b8t Legacy Console Edition.
 dedc5add	Tanawin ng 8b8t LCE
-391596a8	Purong vanilla na anarkiya sa na-leak na Legacy Console Edition. Ang orihinal na karanasan, tumatakbo gaya ng nararapat.
+6e42dd6a	Purong vanilla na "Survival" sa na-leak na Legacy Console Edition. Ang orihinal na karanasan, tumatakbo gaya ng nararapat.
 3c9f0f6f	Tumatakbo ang 8b8t Legacy Console Edition (LCE) sa na-leak na source code ng Minecraft Legacy Console Edition. Vanilla, walang binago. At talagang walang kahit isang patakaran.
 123a7f2f	Platform
 2da600bf	Bersyon
@@ -336,7 +342,7 @@ c3ba2e52	Mula 2026 (pinakamatandang LCE sa Minecraft)
 fc338f87	Mga katangian
 a8e77c8f	4J Studios engine
 20d3c13b	Tumatakbo sa parehong 4J Studios engine na ginamit ng mga console. Ito ang orihinal at pinakamahusay na Minecraft na nagawa kailanman.
-bef0ad97	Walang plugin, walang convenience patch. Ito ang LCE bilang ganap na vanilla na survival anarchy.
+7251d176	Walang plugin, walang convenience patch. Ito ang LCE bilang ganap na vanilla na survival "Survival".
 bfd58ee3	Komunidad
 8b1dc6ac	Kami ang kauna-unahang LCE server. Kami ang pinakamatandang Legacy Console Edition server sa Minecraft.
 5b035734	Walang patakaran
@@ -384,7 +390,7 @@ f956c385	Basahin ang pinakabagong update.
 f0fd45f9	Hindi ma-load ang pinakabagong balita.
 1015609a	Nakopya ang IP:
 87f91aab	Patas na laro
-6317149c	May sarili kaming anti-cheat na idinisenyo para sa anarchy gameplay. Walang generic at pangit na AC gaya ng NCP o Grim na sumisira sa karanasan.
+b52d28c2	May sarili kaming anti-cheat na idinisenyo para sa "Survival" gameplay. Walang generic at pangit na AC gaya ng NCP o Grim na sumisira sa karanasan.
 e07d002f	Ebolusyon ng labanan
 b9325bb8	Mayroon kaming multitasking at spear PvP meta. Vanilla ang crystal PvP, pero ang sibat na pinagsama sa elytrafly ay nagbibigay ng bentahe sa ere.
 e04c712a	Gameplay

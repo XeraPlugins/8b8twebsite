@@ -186,7 +186,7 @@ const features = [
   {
     tag: "Fair Play",
     title: "Custom Anti-Cheat",
-    desc: "We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.",
+    desc: "We have our own anti-cheat designed specifically for \"Survival\" gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.",
     img: "https://www.8b8t.me/assets/img/custom_ac.avif",
   },
   {

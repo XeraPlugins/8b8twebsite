@@ -1,6 +1,7 @@
 # Czech (cs). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - Anarchie od roku 2016
-820653d9	8b8t je trvalý anarchický server Minecraftu založený v roce 2016. Žádné resety, žádná pravidla, čisté survival multiplayer. Připoj se ještě dnes k nejstaršímu non-vanilla anarchickému serveru.
+33438e97	8b8t - "Survival" od roku 2016
+2c91c243	8b8t - "Survival" od roku 2016
+a6766067	8b8t je trvalý "Survival" server Minecraftu založený v roce 2016. Žádné resety, žádná pravidla, čisté survival multiplayer. Připoj se ještě dnes k nejstaršímu non-vanilla "Survival" serveru.
 b74076c6	Krajina 8b8t
 9bbbff03	Logo 8b8t
 11f432af	NEJSTARŠÍ NON-VANILLA SURVIVAL SERVER
@@ -49,8 +50,9 @@ eaa9cc95	Jak se dupuje?
 a29316c1	Je 8b8t pay-to-win (P2W)?
 3ad63cce	I když podporovatelům nabízíme výhody, základní hra je vyvážená. Můžeš se v klidu prosadit a soupeřit, aniž bys utratil jedinou korunu.
 30d41c45	Obrázek z galerie
-70e2c63f	O serveru - 8b8t Anarchie
-5abc5d5c	Poznej 8b8t, nejstarší non-vanilla anarchický survival server Minecraftu. Založen v roce 2016, bez resetů a v obrovském měřítku.
+cc94f8dd	O serveru - 8b8t "Survival"
+717c3647	O serveru - 8b8t "Survival"
+1b4d907f	Poznej 8b8t, nejstarší non-vanilla "Survival" survival server Minecraftu. Založen v roce 2016, bez resetů a v obrovském měřítku.
 059083ac	Trvalý survival server · Od roku 2016
 d6f6f6a3	O 8b8t
 10567e6f	Nejstarší non-vanilla survival server. Svět napsaný výhradně jeho hráči.
@@ -95,8 +97,9 @@ b7b2e6db	Ano, podporujeme Bedrock Edition se stejnou IP adresou jako Java, <stro
 2f7d5fc3	Komu patří 8b8t?
 1dbd38c8	8b8t patří malému týmu ve společnosti <strong>XERA INC</strong>, který ho i provozuje. Napiš nám na <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
 00ff3ef1	Server provozuje a vlastní XERA INC. Napiš nám na <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> nebo se připoj na <a href="http://telegram.8b8t.me/">server na Telegramu</a>.
-a2b594aa	Příkazy - 8b8t Anarchie
-3349d0f1	Úplný seznam dostupných příkazů na anarchickém serveru Minecraftu 8b8t.
+059fa88f	Příkazy - 8b8t "Survival"
+53d0bf40	Příkazy - 8b8t "Survival"
+c1b45d5d	Úplný seznam dostupných příkazů na "Survival" serveru Minecraftu 8b8t.
 21efbfe8	Přehled pro hráče
 d7f388ce	Příkazy serveru
 9f248415	Všechny příkazy, které jsou teď na 8b8t dostupné. Některé příkazy vyžadují rank z <a href="https://shop.8b8t.me">obchodu</a> nebo přístup získaný hlasováním.
@@ -148,14 +151,15 @@ a1df01d3	Změní barvu itemu
 cdf79215	Rank Ultra
 d8f71af7	Změní barvu tvého titulu
 41406c3d	Vlastní rank
-cc46153e	Hlasování - 8b8t Anarchie
-bc73836b	Hlasuj pro anarchický server Minecraftu 8b8t na seznamech serverů a získej odměny.
+bb3df19c	Hlasování - 8b8t "Survival"
+4363330a	Hlasování - 8b8t "Survival"
+94060b8d	Hlasuj pro "Survival" server Minecraftu 8b8t na seznamech serverů a získej odměny.
 3d781545	Podpoř server
 dec9a1bd	Hlasuj pro 8b8t
 e1b10ccb	Pomoz dalším hráčům objevit tento svět a komunitu za ním.
 04ebc48e	Vyber platformu.
 50ebe44e	Podmínky služby - 8b8t
-028a1b1d	Podmínky služby anarchického serveru Minecraftu 8b8t.
+16f68683	Podmínky služby "Survival" serveru Minecraftu 8b8t.
 902c91d9	Právní informace
 0c8a9a95	Podmínky služby
 acb04f9e	Pravidla a právní podmínky, které platí při používání služeb 8b8t.
@@ -237,15 +241,16 @@ b6624a35	Rozsah služeb
 0f2c4cda	Tyto Podmínky můžeme čas od času aktualizovat. Aktualizovaná verze nabývá účinnosti zveřejněním, pokud není uvedeno pozdější datum. Pokračováním v používání služeb po aktualizaci vyjadřuješ souhlas s upravenými Podmínkami.
 c8fee8ea	Souhlas
 700c08a3	Přístupem k jakékoli službě XERA INC nebo jejím používáním potvrzuješ, že sis tyto Podmínky přečetl a souhlasíš s nimi. Pokud nesouhlasíš, musíš služby přestat používat. Porušení může vést k odstranění obsahu, ztrátě ranků nebo výhod, omezení přístupu, zrušení účtu, uchování příslušných záznamů nebo předání příslušným orgánům.
-61728574	Zásady ochrany soukromí - 8b8t Anarchie
-eaa476de	Zásady ochrany soukromí anarchického serveru Minecraftu 8b8t.
+d450d932	Zásady ochrany soukromí - 8b8t "Survival"
+e6f7cc09	Zásady ochrany soukromí - 8b8t "Survival"
+443c8d03	Zásady ochrany soukromí "Survival" serveru Minecraftu 8b8t.
 9db108ba	Zásady ochrany soukromí
 ae8d6b44	Jak XERA INC nakládá s tvými údaji, když používáš služby 8b8t.
 aaa14bba	Datum účinnosti: 21. února 2026 &nbsp;·&nbsp; Provozovatel: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Kanada
-7501d73b	8b8t je anarchický server Minecraftu, který provozuje a vlastní XERA INC, společnost registrovaná a sídlící v Edmontonu v provincii Alberta v Kanadě.
+f4e4d350	8b8t je "Survival" server Minecraftu, který provozuje a vlastní XERA INC, společnost registrovaná a sídlící v Edmontonu v provincii Alberta v Kanadě.
 956faba3	Tyto zásady ochrany soukromí vysvětlují, jak nakládáme s údaji, když se připojuješ k našim službám nebo je používáš, včetně serveru Minecraftu 8b8t (Java a Bedrock na <strong>8b8t.me</strong>), našeho webu a souvisejících funkcí, jako je registrace účtu, nákupy a ověřování ve hře.
 99e7df1c	Náš přístup
-7f485fc7	Chráníme tvé soukromí v duchu naší anarchické filozofie — minimální zásahy, maximální svoboda — a zabezpečujeme těch pár údajů, které shromažďujeme. IP adresy hráčů v žádných logech ani databázích nezaznamenáváme ani neukládáme.
+7aa92e90	Chráníme tvé soukromí v duchu naší "Survival" filozofie — minimální zásahy, maximální svoboda — a zabezpečujeme těch pár údajů, které shromažďujeme. IP adresy hráčů v žádných logech ani databázích nezaznamenáváme ani neukládáme.
 6370b2ff	Jaké údaje shromažďujeme
 e1c396ed	Shromažďujeme jen minimum údajů nutných k provozu serveru:
 8c7cff08	<span><strong>Uživatelské jméno Minecraftu &amp; heslo</strong> — ukládáme tvé uživatelské jméno a zahashovanou/zašifrovanou verzi hesla, která slouží jen k tvému ověření na serveru.</span>
@@ -279,7 +284,7 @@ d2c26cda	Odpovídáme pouze na platné právní žádosti <strong style="color: 
 f25ce1b8	Zabezpečení
 76ef9ae1	Přijímáme přiměřená opatření k zabezpečení těch pár údajů, které uchováváme, včetně šifrování a hashování hesel, bezpečných postupů při práci s databázemi a průběžného sledování zranitelností.
 c4aa1d20	Žádné záruky
-bbb2a366	Žádný systém není 100% bezpečný — zvlášť v anarchickém prostředí, kde jsou útoky běžné. Neustále pracujeme na lepší ochraně, včetně ochrany proti DDoS a zpevňování sítě.
+664ad436	Žádný systém není 100% bezpečný — zvlášť v "Survival" prostředí, kde jsou útoky běžné. Neustále pracujeme na lepší ochraně, včetně ochrany proti DDoS a zpevňování sítě.
 9ad0ccff	Kontakt
 1d43a49b	Pokud máš dotazy k těmto zásadám ochrany soukromí nebo k našemu nakládání s údaji:
 5c0777d0	Dotazy k serveru 8b8t
@@ -287,7 +292,7 @@ e505b277	Právní záležitosti &amp; orgány činné v trestním řízení
 2309ca53	Firemní záležitosti XERA INC
 f0b135e8	Používáním 8b8t potvrzuješ, že sis tyto zásady ochrany soukromí přečetl a porozuměl jim.
 7bc83d70	Statistiky - 8b8t
-36b0c709	Živé statistiky anarchického serveru Minecraftu 8b8t. Počty hráčů, velikost mapy a výkon.
+634854ba	Živé statistiky "Survival" serveru Minecraftu 8b8t. Počty hráčů, velikost mapy a výkon.
 7fe93575	8b8t / index serveru
 7c76dbd8	Statistiky hráčů
 01821525	Průběžný záznam těch, kdo zanechávají stopu.
@@ -319,10 +324,11 @@ d9dd45ad	Uražená vzdálenost
 7f2f6a15	Chyba
 bee54c9c	Něco se pokazilo.
 7c2c63c4	Zpět na žebříček
-0c110c6b	Legacy Console Edition - 8b8t Anarchie
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
 f9dfa748	Informace o podpoře 8b8t Legacy Console Edition.
 dedc5add	Krajina 8b8t LCE
-391596a8	Čistá vanilla anarchie na uniklé Legacy Console Edition. Původní zážitek, který běží tak, jak měl.
+6e42dd6a	Čistá vanilla "Survival" na uniklé Legacy Console Edition. Původní zážitek, který běží tak, jak měl.
 3c9f0f6f	8b8t Legacy Console Edition (LCE) běží na uniklém zdrojovém kódu Minecraft Legacy Console Edition. Vanilla, bez úprav. A opravdu nula pravidel.
 123a7f2f	Platforma
 2da600bf	Verze
@@ -336,7 +342,7 @@ c3ba2e52	Od roku 2026 (nejstarší LCE v Minecraftu)
 fc338f87	Vlastnosti
 a8e77c8f	Engine od 4J Studios
 20d3c13b	Běží na stejném enginu od 4J Studios, který používají konzole. Tohle je původní a nejlepší Minecraft, jaký kdy vznikl.
-bef0ad97	Žádné pluginy, žádné vylepšující patche. Tohle je LCE jako plně vanilla survival anarchie.
+7251d176	Žádné pluginy, žádné vylepšující patche. Tohle je LCE jako plně vanilla survival "Survival".
 bfd58ee3	Komunita
 8b1dc6ac	Jsme úplně první LCE server. Jsme nejstarší server Legacy Console Edition v Minecraftu.
 5b035734	Žádná pravidla
@@ -384,7 +390,7 @@ f956c385	Přečti si nejnovější aktualizaci.
 f0fd45f9	Nejnovější zprávy se nepodařilo načíst.
 1015609a	IP zkopírována:
 87f91aab	Férová hra
-6317149c	Máme vlastní anti-cheat navržený speciálně pro anarchii. Žádné obecné, mizerné AC jako NCP nebo Grim, které kazí zážitek.
+b52d28c2	Máme vlastní anti-cheat navržený speciálně pro "Survival". Žádné obecné, mizerné AC jako NCP nebo Grim, které kazí zážitek.
 e07d002f	Evoluce boje
 b9325bb8	Máme multitasking a PvP metu s kopím. Crystal PvP je vanilla, ale kopí v kombinaci s elytrafly dává převahu ve vzduchu.
 e04c712a	Hratelnost

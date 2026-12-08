@@ -1,6 +1,7 @@
 # Turkish (tr). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - 2016'dan beri Anarşi
-820653d9	8b8t, 2016'da kurulmuş kalıcı bir Minecraft anarşi sunucusudur. Sıfırlama yok, kural yok, saf survival multiplayer. En eski non-vanilla anarşi sunucusuna bugün katıl.
+33438e97	8b8t - 2016'dan beri "Survival"
+2c91c243	8b8t - 2016'dan beri "Survival"
+a6766067	8b8t, 2016'da kurulmuş kalıcı bir Minecraft "Survival" sunucusudur. Sıfırlama yok, kural yok, saf survival multiplayer. En eski non-vanilla "Survival" sunucusuna bugün katıl.
 b74076c6	8b8t manzarası
 9bbbff03	8b8t logosu
 11f432af	EN ESKİ NON-VANILLA SURVIVAL SUNUCUSU
@@ -49,8 +50,9 @@ eaa9cc95	Nasıl dupe yapılır?
 a29316c1	8b8t pay-to-win (P2W) mi?
 3ad63cce	Destekçilere ayrıcalıklar sunsak da temel oynanış dengelidir. Tek kuruş harcamadan rahatça ilerleyebilir ve rekabet edebilirsin.
 30d41c45	Galeri görseli
-70e2c63f	Hakkında - 8b8t Anarşi
-5abc5d5c	8b8t'yi tanı: en eski non-vanilla Minecraft anarşi survival sunucusu. 2016'da kuruldu, sıfırlama yok ve devasa ölçekte.
+cc94f8dd	Hakkında - 8b8t "Survival"
+717c3647	Hakkında - 8b8t "Survival"
+1b4d907f	8b8t'yi tanı: en eski non-vanilla Minecraft "Survival" survival sunucusu. 2016'da kuruldu, sıfırlama yok ve devasa ölçekte.
 059083ac	Kalıcı survival sunucusu · 2016'dan beri
 d6f6f6a3	8b8t hakkında
 10567e6f	En eski non-vanilla survival sunucusu. Tamamen oyuncuları tarafından yazılmış bir dünya.
@@ -95,8 +97,9 @@ b7b2e6db	Evet, Bedrock Edition'ı Java ile aynı IP olan <strong>8b8t.me</strong
 2f7d5fc3	8b8t'nin sahibi kim?
 1dbd38c8	8b8t, <strong>XERA INC</strong> bünyesindeki küçük bir ekibin sahipliğinde ve yönetimindedir. Bize <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresinden ulaş.
 00ff3ef1	Sunucu XERA INC tarafından işletilmekte ve ona aittir. Bize <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresinden ulaş ya da <a href="http://telegram.8b8t.me/">Telegram sunucumuza</a> katıl.
-a2b594aa	Komutlar - 8b8t Anarşi
-3349d0f1	8b8t Minecraft anarşi sunucusundaki tüm komutların listesi.
+059fa88f	Komutlar - 8b8t "Survival"
+53d0bf40	Komutlar - 8b8t "Survival"
+c1b45d5d	8b8t Minecraft "Survival" sunucusundaki tüm komutların listesi.
 21efbfe8	Oyuncu başvuru kartı
 d7f388ce	Sunucu komutları
 9f248415	8b8t'de şu anda kullanılabilen tüm komutlar. Bazı komutlar <a href="https://shop.8b8t.me">mağazadan</a> bir rütbe veya oy vererek kazanılan erişim gerektirir.
@@ -148,14 +151,15 @@ a1df01d3	Bir eşyanın rengini değiştirir
 cdf79215	Ultra rütbe
 d8f71af7	Unvanının rengini değiştirir
 41406c3d	Özel rütbe
-cc46153e	Oy ver - 8b8t Anarşi
-bc73836b	8b8t Minecraft anarşi sunucusuna sunucu listelerinde oy ver ve ödüller kazan.
+bb3df19c	Oy ver - 8b8t "Survival"
+4363330a	Oy ver - 8b8t "Survival"
+94060b8d	8b8t Minecraft "Survival" sunucusuna sunucu listelerinde oy ver ve ödüller kazan.
 3d781545	Sunucuyu destekle
 dec9a1bd	8b8t'ye oy ver
 e1b10ccb	Daha fazla oyuncunun bu dünyayı ve arkasındaki topluluğu keşfetmesine yardım et.
 04ebc48e	Bir platform seç.
 50ebe44e	Hizmet Şartları - 8b8t
-028a1b1d	8b8t Minecraft anarşi sunucusunun Hizmet Şartları.
+16f68683	8b8t Minecraft "Survival" sunucusunun Hizmet Şartları.
 902c91d9	Yasal
 0c8a9a95	Hizmet Şartları
 acb04f9e	8b8t hizmetlerini kullanırken geçerli olan kurallar ve yasal koşullar.
@@ -237,15 +241,16 @@ b6624a35	Hizmetlerin kapsamı
 0f2c4cda	Bu Şartları zaman zaman güncelleyebiliriz. Daha sonraki bir tarih belirtilmedikçe güncellenen sürüm yayımlandığı anda yürürlüğe girer. Güncellemeden sonra hizmetleri kullanmaya devam etmen, değiştirilmiş Şartları kabul ettiğin anlamına gelir.
 c8fee8ea	Kabul
 700c08a3	Herhangi bir XERA INC hizmetine erişerek veya onu kullanarak bu Şartları okuduğunu ve kabul ettiğini onaylarsın. Kabul etmiyorsan hizmetleri kullanmayı bırakmalısın. İhlaller içeriğin kaldırılmasına, rütbe veya ayrıcalıkların kaybına, erişimin kısıtlanmasına, hesabın kapatılmasına, ilgili kayıtların saklanmasına veya yetkili makamlara yönlendirilmeye yol açabilir.
-61728574	Gizlilik Politikası - 8b8t Anarşi
-eaa476de	8b8t Minecraft anarşi sunucusunun gizlilik politikası.
+d450d932	Gizlilik Politikası - 8b8t "Survival"
+e6f7cc09	Gizlilik Politikası - 8b8t "Survival"
+443c8d03	8b8t Minecraft "Survival" sunucusunun gizlilik politikası.
 9db108ba	Gizlilik Politikası
 ae8d6b44	8b8t hizmetlerini kullandığında XERA INC'in verilerini nasıl işlediği.
 aaa14bba	Yürürlük tarihi: 21 Şubat 2026 &nbsp;·&nbsp; İşletmeci: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Kanada
-7501d73b	8b8t, Edmonton, Alberta, Kanada'da kayıtlı ve merkezli bir şirket olan XERA INC tarafından işletilen ve ona ait olan bir Minecraft anarşi sunucusudur.
+f4e4d350	8b8t, Edmonton, Alberta, Kanada'da kayıtlı ve merkezli bir şirket olan XERA INC tarafından işletilen ve ona ait olan bir Minecraft "Survival" sunucusudur.
 956faba3	Bu Gizlilik Politikası, 8b8t Minecraft sunucusu (<strong>8b8t.me</strong> adresindeki Java ve Bedrock), web sitemiz ve hesap kaydı, satın alımlar ve oyun içi kimlik doğrulama gibi ilgili özellikler dahil olmak üzere hizmetlerimize bağlandığında veya onları kullandığında bilgileri nasıl işlediğimizi açıklar.
 99e7df1c	Yaklaşımımız
-7f485fc7	Anarşi felsefemize uygun olarak gizliliğini koruyoruz — minimum müdahale, maksimum özgürlük — ve topladığımız az miktardaki veriyi güvence altına alıyoruz. Oyuncu IP adreslerini hiçbir log veya veritabanında kaydetmiyor ya da saklamıyoruz.
+7aa92e90	"Survival" felsefemize uygun olarak gizliliğini koruyoruz — minimum müdahale, maksimum özgürlük — ve topladığımız az miktardaki veriyi güvence altına alıyoruz. Oyuncu IP adreslerini hiçbir log veya veritabanında kaydetmiyor ya da saklamıyoruz.
 6370b2ff	Topladığımız bilgiler
 e1c396ed	Sunucuyu çalıştırmak için gereken minimum veriyi topluyoruz:
 8c7cff08	<span><strong>Minecraft kullanıcı adı &amp; şifre</strong> — kullanıcı adını ve şifrenin hash'lenmiş/şifrelenmiş halini saklıyoruz; yalnızca seni sunucuda doğrulamak için kullanılır.</span>
@@ -279,7 +284,7 @@ d2c26cda	Yalnızca <strong style="color: #d4d4d8;">Amerika Birleşik Devletleri 
 f25ce1b8	Güvenlik
 76ef9ae1	Sakladığımız az miktardaki veriyi korumak için şifre şifreleme ve hash'leme, güvenli veritabanı uygulamaları ve sürekli güvenlik açığı izlemesi dahil makul önlemler alıyoruz.
 c4aa1d20	Garanti yok
-bbb2a366	Hiçbir sistem %100 güvenli değildir — özellikle saldırıların yaygın olduğu bir anarşi ortamında. DDoS koruması ve ağ güçlendirme dahil korumayı sürekli iyileştiriyoruz.
+664ad436	Hiçbir sistem %100 güvenli değildir — özellikle saldırıların yaygın olduğu bir "Survival" ortamında. DDoS koruması ve ağ güçlendirme dahil korumayı sürekli iyileştiriyoruz.
 9ad0ccff	İletişim
 1d43a49b	Bu Gizlilik Politikası veya veri uygulamalarımızla ilgili soruların varsa:
 5c0777d0	8b8t sunucusu soruları
@@ -287,7 +292,7 @@ e505b277	Yasal &amp; kolluk konuları
 2309ca53	XERA INC şirket konuları
 f0b135e8	8b8t'yi kullanarak bu Gizlilik Politikası'nı okuduğunu ve anladığını kabul edersin.
 7bc83d70	İstatistikler - 8b8t
-36b0c709	8b8t Minecraft anarşi sunucusunun canlı istatistikleri. Oyuncu sayıları, harita boyutu ve performans.
+634854ba	8b8t Minecraft "Survival" sunucusunun canlı istatistikleri. Oyuncu sayıları, harita boyutu ve performans.
 7fe93575	8b8t / sunucu dizini
 7c76dbd8	Oyuncu istatistikleri
 01821525	İz bırakanların canlı kaydı.
@@ -319,10 +324,11 @@ d9dd45ad	Kat edilen mesafe
 7f2f6a15	Hata
 bee54c9c	Bir şeyler ters gitti.
 7c2c63c4	Sıralamaya dön
-0c110c6b	Legacy Console Edition - 8b8t Anarşi
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
 f9dfa748	8b8t Legacy Console Edition desteği hakkında bilgi.
 dedc5add	8b8t LCE manzarası
-391596a8	Sızdırılmış Legacy Console Edition üzerinde saf vanilla anarşi. Olması gerektiği gibi çalışan orijinal deneyim.
+6e42dd6a	Sızdırılmış Legacy Console Edition üzerinde saf vanilla "Survival". Olması gerektiği gibi çalışan orijinal deneyim.
 3c9f0f6f	8b8t Legacy Console Edition (LCE), sızdırılmış Minecraft Legacy Console Edition kaynak kodu üzerinde çalışır. Vanilla, değişiklik yok. Ve gerçekten sıfır kural.
 123a7f2f	Platform
 2da600bf	Sürüm
@@ -336,7 +342,7 @@ c3ba2e52	2026'dan beri (Minecraft'taki en eski LCE)
 fc338f87	Özellikler
 a8e77c8f	4J Studios motoru
 20d3c13b	Konsolların kullandığı 4J Studios motorunun aynısıyla çalışır. Bu, şimdiye kadar yapılmış orijinal ve en iyi Minecraft.
-bef0ad97	Eklenti yok, kolaylık yamaları yok. Bu, tamamen vanilla bir survival anarşisi olarak LCE.
+7251d176	Eklenti yok, kolaylık yamaları yok. Bu, tamamen vanilla bir survival "Survival"'si olarak LCE.
 bfd58ee3	Topluluk
 8b1dc6ac	İlk LCE sunucusu biziz. Minecraft'taki en eski Legacy Console Edition sunucusu biziz.
 5b035734	Kural yok
@@ -384,7 +390,7 @@ f956c385	Son güncellemeyi oku.
 f0fd45f9	Son haberler yüklenemedi.
 1015609a	IP kopyalandı:
 87f91aab	Adil oyun
-6317149c	Anarşi oynanışı için özel olarak tasarlanmış kendi anti-cheat'imiz var. Deneyimi bozan NCP veya Grim gibi genel amaçlı kötü AC'ler yok.
+b52d28c2	"Survival" oynanışı için özel olarak tasarlanmış kendi anti-cheat'imiz var. Deneyimi bozan NCP veya Grim gibi genel amaçlı kötü AC'ler yok.
 e07d002f	Dövüşün evrimi
 b9325bb8	Multitasking ve mızrak PvP metamız var. Crystal PvP vanilla, ama mızrakların elytrafly ile birleşimi havada üstünlük sağlıyor.
 e04c712a	Oynanış

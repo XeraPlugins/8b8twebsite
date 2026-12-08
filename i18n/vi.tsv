@@ -1,6 +1,7 @@
 # Vietnamese (vi). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - Vô chính phủ từ năm 2016
-820653d9	8b8t là máy chủ Minecraft vô chính phủ vĩnh viễn được thành lập năm 2016. Không reset, không luật lệ, sinh tồn nhiều người chơi thuần túy. Hãy tham gia máy chủ vô chính phủ non-vanilla lâu đời nhất ngay hôm nay.
+33438e97	8b8t - "Survival" từ năm 2016
+2c91c243	8b8t - "Survival" từ năm 2016
+a6766067	8b8t là máy chủ Minecraft "Survival" vĩnh viễn được thành lập năm 2016. Không reset, không luật lệ, sinh tồn nhiều người chơi thuần túy. Hãy tham gia máy chủ "Survival" non-vanilla lâu đời nhất ngay hôm nay.
 b74076c6	Phong cảnh 8b8t
 9bbbff03	Logo 8b8t
 11f432af	MÁY CHỦ SINH TỒN NON-VANILLA LÂU ĐỜI NHẤT
@@ -49,8 +50,9 @@ eaa9cc95	Làm sao để dupe?
 a29316c1	8b8t có phải pay-to-win (P2W) không?
 3ad63cce	Dù chúng tôi có đặc quyền cho người ủng hộ, lối chơi cốt lõi vẫn cân bằng. Bạn hoàn toàn có thể phát triển và cạnh tranh mà không cần tiêu một đồng nào.
 30d41c45	Ảnh thư viện
-70e2c63f	Giới thiệu - 8b8t Vô chính phủ
-5abc5d5c	Tìm hiểu về 8b8t, máy chủ sinh tồn vô chính phủ Minecraft non-vanilla lâu đời nhất. Thành lập năm 2016, không reset và quy mô khổng lồ.
+cc94f8dd	Giới thiệu - 8b8t "Survival"
+717c3647	Giới thiệu - 8b8t "Survival"
+1b4d907f	Tìm hiểu về 8b8t, máy chủ sinh tồn "Survival" Minecraft non-vanilla lâu đời nhất. Thành lập năm 2016, không reset và quy mô khổng lồ.
 059083ac	Máy chủ sinh tồn vĩnh viễn · Từ năm 2016
 d6f6f6a3	Về 8b8t
 10567e6f	Máy chủ sinh tồn non-vanilla lâu đời nhất. Một thế giới được viết hoàn toàn bởi người chơi.
@@ -95,8 +97,9 @@ b7b2e6db	Có, chúng tôi hỗ trợ Bedrock Edition với cùng IP như Java, <
 2f7d5fc3	Ai sở hữu 8b8t?
 1dbd38c8	8b8t do một nhóm nhỏ tại <strong>XERA INC</strong> sở hữu và vận hành. Liên hệ chúng tôi qua <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
 00ff3ef1	Máy chủ do XERA INC vận hành và sở hữu. Liên hệ chúng tôi qua <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> hoặc tham gia <a href="http://telegram.8b8t.me/">máy chủ Telegram</a>.
-a2b594aa	Lệnh - 8b8t Vô chính phủ
-3349d0f1	Danh sách đầy đủ các lệnh có trên máy chủ Minecraft vô chính phủ 8b8t.
+059fa88f	Lệnh - 8b8t "Survival"
+53d0bf40	Lệnh - 8b8t "Survival"
+c1b45d5d	Danh sách đầy đủ các lệnh có trên máy chủ Minecraft "Survival" 8b8t.
 21efbfe8	Tra cứu cho người chơi
 d7f388ce	Lệnh máy chủ
 9f248415	Tất cả các lệnh hiện có trên 8b8t. Một số lệnh cần cấp bậc từ <a href="https://shop.8b8t.me">cửa hàng</a> hoặc quyền truy cập có được nhờ bình chọn.
@@ -148,14 +151,15 @@ a1df01d3	Đổi màu vật phẩm
 cdf79215	Cấp Ultra
 d8f71af7	Đổi màu danh hiệu của bạn
 41406c3d	Cấp bậc tùy chỉnh
-cc46153e	Bình chọn - 8b8t Vô chính phủ
-bc73836b	Bình chọn cho máy chủ Minecraft vô chính phủ 8b8t trên các danh sách máy chủ và nhận phần thưởng.
+bb3df19c	Bình chọn - 8b8t "Survival"
+4363330a	Bình chọn - 8b8t "Survival"
+94060b8d	Bình chọn cho máy chủ Minecraft "Survival" 8b8t trên các danh sách máy chủ và nhận phần thưởng.
 3d781545	Ủng hộ máy chủ
 dec9a1bd	Bình chọn cho 8b8t
 e1b10ccb	Giúp nhiều người chơi hơn khám phá thế giới này và cộng đồng đứng sau nó.
 04ebc48e	Chọn một nền tảng.
 50ebe44e	Điều khoản dịch vụ - 8b8t
-028a1b1d	Điều khoản dịch vụ của máy chủ Minecraft vô chính phủ 8b8t.
+16f68683	Điều khoản dịch vụ của máy chủ Minecraft "Survival" 8b8t.
 902c91d9	Pháp lý
 0c8a9a95	Điều khoản dịch vụ
 acb04f9e	Các quy tắc và điều kiện pháp lý áp dụng khi sử dụng dịch vụ của 8b8t.
@@ -237,15 +241,16 @@ b6624a35	Phạm vi dịch vụ
 0f2c4cda	Chúng tôi có thể cập nhật các Điều khoản này theo thời gian. Phiên bản cập nhật có hiệu lực khi được đăng, trừ khi có ghi ngày muộn hơn. Việc tiếp tục sử dụng dịch vụ sau khi cập nhật đồng nghĩa với việc chấp nhận các Điều khoản đã sửa đổi.
 c8fee8ea	Chấp nhận
 700c08a3	Khi truy cập hoặc sử dụng bất kỳ dịch vụ nào của XERA INC, bạn xác nhận đã đọc và đồng ý với các Điều khoản này. Nếu không đồng ý, bạn phải ngừng sử dụng dịch vụ. Vi phạm có thể dẫn đến gỡ bỏ nội dung, mất cấp bậc hoặc đặc quyền, hạn chế truy cập, chấm dứt tài khoản, lưu giữ hồ sơ liên quan hoặc chuyển cho cơ quan có thẩm quyền.
-61728574	Chính sách quyền riêng tư - 8b8t Vô chính phủ
-eaa476de	Chính sách quyền riêng tư của máy chủ Minecraft vô chính phủ 8b8t.
+d450d932	Chính sách quyền riêng tư - 8b8t "Survival"
+e6f7cc09	Chính sách quyền riêng tư - 8b8t "Survival"
+443c8d03	Chính sách quyền riêng tư của máy chủ Minecraft "Survival" 8b8t.
 9db108ba	Chính sách quyền riêng tư
 ae8d6b44	Cách XERA INC xử lý dữ liệu của bạn khi bạn sử dụng dịch vụ của 8b8t.
 aaa14bba	Ngày hiệu lực: 21 tháng 2, 2026 &nbsp;·&nbsp; Đơn vị vận hành: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Canada
-7501d73b	8b8t là máy chủ Minecraft vô chính phủ do XERA INC vận hành và sở hữu, một công ty đăng ký và đặt trụ sở tại Edmonton, Alberta, Canada.
+f4e4d350	8b8t là máy chủ Minecraft "Survival" do XERA INC vận hành và sở hữu, một công ty đăng ký và đặt trụ sở tại Edmonton, Alberta, Canada.
 956faba3	Chính sách quyền riêng tư này giải thích cách chúng tôi xử lý thông tin khi bạn kết nối hoặc sử dụng dịch vụ của chúng tôi, bao gồm máy chủ Minecraft 8b8t (Java và Bedrock tại <strong>8b8t.me</strong>), trang web và các tính năng liên quan như đăng ký tài khoản, mua hàng và xác thực trong game.
 99e7df1c	Cách tiếp cận của chúng tôi
-7f485fc7	Chúng tôi bảo vệ quyền riêng tư của bạn theo triết lý vô chính phủ — can thiệp tối thiểu, tự do tối đa — và bảo vệ phần dữ liệu ít ỏi mà chúng tôi thu thập. Chúng tôi không ghi lại hay lưu trữ địa chỉ IP của người chơi trong bất kỳ nhật ký hay cơ sở dữ liệu nào.
+7aa92e90	Chúng tôi bảo vệ quyền riêng tư của bạn theo triết lý "Survival" — can thiệp tối thiểu, tự do tối đa — và bảo vệ phần dữ liệu ít ỏi mà chúng tôi thu thập. Chúng tôi không ghi lại hay lưu trữ địa chỉ IP của người chơi trong bất kỳ nhật ký hay cơ sở dữ liệu nào.
 6370b2ff	Thông tin chúng tôi thu thập
 e1c396ed	Chúng tôi chỉ thu thập lượng dữ liệu tối thiểu cần thiết để vận hành máy chủ:
 8c7cff08	<span><strong>Tên người dùng Minecraft &amp; mật khẩu</strong> — chúng tôi lưu tên người dùng và mật khẩu ở dạng đã băm/mã hóa, chỉ dùng để xác thực bạn trên máy chủ.</span>
@@ -279,7 +284,7 @@ d2c26cda	Chúng tôi chỉ phản hồi các yêu cầu pháp lý hợp lệ t�
 f25ce1b8	Bảo mật
 76ef9ae1	Chúng tôi áp dụng các biện pháp hợp lý để bảo vệ phần dữ liệu ít ỏi mà chúng tôi lưu giữ, bao gồm mã hóa và băm mật khẩu, thực hành cơ sở dữ liệu an toàn và giám sát lỗ hổng liên tục.
 c4aa1d20	Không có bảo đảm
-bbb2a366	Không hệ thống nào an toàn 100% — nhất là trong môi trường vô chính phủ, nơi các cuộc tấn công diễn ra thường xuyên. Chúng tôi liên tục cải thiện khả năng bảo vệ, bao gồm chống DDoS và gia cố mạng.
+664ad436	Không hệ thống nào an toàn 100% — nhất là trong môi trường "Survival", nơi các cuộc tấn công diễn ra thường xuyên. Chúng tôi liên tục cải thiện khả năng bảo vệ, bao gồm chống DDoS và gia cố mạng.
 9ad0ccff	Liên hệ
 1d43a49b	Nếu bạn có câu hỏi về chính sách quyền riêng tư này hoặc cách chúng tôi xử lý dữ liệu:
 5c0777d0	Câu hỏi về máy chủ 8b8t
@@ -287,7 +292,7 @@ e505b277	Vấn đề pháp lý &amp; thực thi pháp luật
 2309ca53	Vấn đề doanh nghiệp của XERA INC
 f0b135e8	Khi sử dụng 8b8t, bạn xác nhận đã đọc và hiểu chính sách quyền riêng tư này.
 7bc83d70	Thống kê - 8b8t
-36b0c709	Thống kê trực tiếp của máy chủ Minecraft vô chính phủ 8b8t. Số người chơi, kích thước bản đồ và hiệu năng.
+634854ba	Thống kê trực tiếp của máy chủ Minecraft "Survival" 8b8t. Số người chơi, kích thước bản đồ và hiệu năng.
 7fe93575	8b8t / chỉ mục máy chủ
 7c76dbd8	Thống kê người chơi
 01821525	Bản ghi trực tiếp về những người để lại dấu ấn.
@@ -319,10 +324,11 @@ d9dd45ad	Quãng đường đã đi
 7f2f6a15	Lỗi
 bee54c9c	Đã xảy ra lỗi.
 7c2c63c4	Quay lại bảng xếp hạng
-0c110c6b	Legacy Console Edition - 8b8t Vô chính phủ
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
 f9dfa748	Thông tin về việc hỗ trợ 8b8t Legacy Console Edition.
 dedc5add	Phong cảnh 8b8t LCE
-391596a8	Vô chính phủ vanilla thuần túy trên Legacy Console Edition bị rò rỉ. Trải nghiệm nguyên bản, chạy đúng như thiết kế ban đầu.
+6e42dd6a	"Survival" vanilla thuần túy trên Legacy Console Edition bị rò rỉ. Trải nghiệm nguyên bản, chạy đúng như thiết kế ban đầu.
 3c9f0f6f	8b8t Legacy Console Edition (LCE) chạy trên mã nguồn Minecraft Legacy Console Edition bị rò rỉ. Vanilla, không chỉnh sửa. Và thật sự không có luật nào.
 123a7f2f	Nền tảng
 2da600bf	Phiên bản
@@ -336,7 +342,7 @@ c3ba2e52	Từ năm 2026 (LCE lâu đời nhất trong Minecraft)
 fc338f87	Đặc điểm
 a8e77c8f	Engine 4J Studios
 20d3c13b	Chạy trên cùng engine 4J Studios mà các máy console sử dụng. Đây là Minecraft nguyên bản và hay nhất từng được tạo ra.
-bef0ad97	Không plugin, không bản vá tiện lợi. Đây là LCE dưới dạng sinh tồn vô chính phủ hoàn toàn vanilla.
+7251d176	Không plugin, không bản vá tiện lợi. Đây là LCE dưới dạng sinh tồn "Survival" hoàn toàn vanilla.
 bfd58ee3	Cộng đồng
 8b1dc6ac	Chúng tôi là máy chủ LCE đầu tiên. Chúng tôi là máy chủ Legacy Console Edition lâu đời nhất trong Minecraft.
 5b035734	Không luật lệ
@@ -384,7 +390,7 @@ f956c385	Đọc bản cập nhật mới nhất.
 f0fd45f9	Không thể tải tin mới nhất.
 1015609a	Đã sao chép IP:
 87f91aab	Chơi công bằng
-6317149c	Chúng tôi có anti-cheat riêng được thiết kế cho lối chơi vô chính phủ. Không có những AC chung chung tệ hại như NCP hay Grim làm hỏng trải nghiệm.
+b52d28c2	Chúng tôi có anti-cheat riêng được thiết kế cho lối chơi "Survival". Không có những AC chung chung tệ hại như NCP hay Grim làm hỏng trải nghiệm.
 e07d002f	Tiến hóa chiến đấu
 b9325bb8	Chúng tôi có multitasking và meta PvP bằng giáo. Crystal PvP là vanilla, nhưng giáo kết hợp với elytrafly mang lại lợi thế trên không.
 e04c712a	Lối chơi

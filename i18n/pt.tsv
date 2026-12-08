@@ -1,6 +1,7 @@
 # Portuguese (pt). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - Anarquia desde 2016
-820653d9	8b8t é um servidor Minecraft de anarquia persistente fundado em 2016. Sem resets, sem regras, sobrevivência multijogador pura. Entre hoje no servidor de anarquia não-vanilla mais antigo.
+33438e97	8b8t - "Survival" desde 2016
+2c91c243	8b8t - "Survival" desde 2016
+a6766067	8b8t é um servidor Minecraft "Survival" persistente fundado em 2016. Sem resets, sem regras, sobrevivência multijogador pura. Entre hoje no servidor "Survival" não-vanilla mais antigo.
 b74076c6	Paisagem do 8b8t
 9bbbff03	Logo do 8b8t
 11f432af	O SERVIDOR DE SOBREVIVÊNCIA NÃO-VANILLA MAIS ANTIGO
@@ -49,8 +50,9 @@ eaa9cc95	Como faço dupe?
 a29316c1	O 8b8t é Pay-to-Win (P2W)?
 3ad63cce	Embora ofereçamos vantagens a quem apoia, o jogo principal é equilibrado. Você pode prosperar e competir tranquilamente sem gastar um centavo.
 30d41c45	Imagem da galeria
-70e2c63f	Sobre - 8b8t Anarquia
-5abc5d5c	Conheça o 8b8t, o servidor Minecraft de sobrevivência anárquica não-vanilla mais antigo. Fundado em 2016, sem resets e em escala gigante.
+cc94f8dd	Sobre - 8b8t "Survival"
+717c3647	Sobre - 8b8t "Survival"
+1b4d907f	Conheça o 8b8t, o servidor Minecraft de sobrevivência "Survival" não-vanilla mais antigo. Fundado em 2016, sem resets e em escala gigante.
 059083ac	Um servidor de sobrevivência persistente · Desde 2016
 d6f6f6a3	Sobre o 8b8t
 10567e6f	O servidor de sobrevivência não-vanilla mais antigo. Um mundo escrito inteiramente pelos seus jogadores.
@@ -95,8 +97,9 @@ b7b2e6db	Sim, temos suporte à Bedrock Edition usando o mesmo endereço IP do Ja
 2f7d5fc3	Quem é o dono do 8b8t?
 1dbd38c8	O 8b8t pertence a uma pequena equipe da <strong>XERA INC</strong>, que também o opera. Fale com a gente em <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
 00ff3ef1	O servidor é operado e pertence à XERA INC. Fale com a gente em <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> ou entre no <a href="http://telegram.8b8t.me/">servidor do Telegram</a>.
-a2b594aa	Comandos - 8b8t Anarquia
-3349d0f1	Lista completa dos comandos disponíveis no servidor Minecraft de anarquia 8b8t.
+059fa88f	Comandos - 8b8t "Survival"
+53d0bf40	Comandos - 8b8t "Survival"
+c1b45d5d	Lista completa dos comandos disponíveis no servidor Minecraft "Survival" 8b8t.
 21efbfe8	Guia do jogador
 d7f388ce	Comandos do servidor
 9f248415	Todos os comandos disponíveis hoje no 8b8t. Alguns comandos exigem um rank da <a href="https://shop.8b8t.me">loja</a> ou acesso conquistado votando.
@@ -148,14 +151,15 @@ a1df01d3	Troca a cor de um item
 cdf79215	Rank Ultra
 d8f71af7	Troca a cor do seu título
 41406c3d	Rank personalizado
-cc46153e	Votar - 8b8t Anarquia
-bc73836b	Vote no servidor Minecraft de anarquia 8b8t nas listas de servidores e ganhe recompensas.
+bb3df19c	Votar - 8b8t "Survival"
+4363330a	Votar - 8b8t "Survival"
+94060b8d	Vote no servidor Minecraft "Survival" 8b8t nas listas de servidores e ganhe recompensas.
 3d781545	Apoie o servidor
 dec9a1bd	Vote no 8b8t
 e1b10ccb	Ajude mais jogadores a descobrir o mundo e a comunidade por trás dele.
 04ebc48e	Escolha uma plataforma.
 50ebe44e	Termos de Serviço - 8b8t
-028a1b1d	Termos de Serviço do servidor Minecraft de anarquia 8b8t.
+16f68683	Termos de Serviço do servidor Minecraft "Survival" 8b8t.
 902c91d9	Jurídico
 0c8a9a95	Termos de Serviço
 acb04f9e	As regras e os termos legais que se aplicam ao usar os serviços do 8b8t.
@@ -237,15 +241,16 @@ b6624a35	Abrangência dos serviços
 0f2c4cda	Podemos atualizar estes Termos de tempos em tempos. A versão atualizada passa a valer quando publicada, a menos que uma data posterior seja indicada. Continuar usando os serviços após uma atualização significa aceitar os Termos revisados.
 c8fee8ea	Aceite
 700c08a3	Ao acessar ou usar qualquer serviço da XERA INC, você confirma que leu e concorda com estes Termos. Se não concordar, deve parar de usar os serviços. Violações podem resultar em remoção de conteúdo, perda de ranks ou vantagens, restrições de acesso, encerramento da conta, preservação dos registros relevantes ou encaminhamento às autoridades competentes.
-61728574	Política de Privacidade - 8b8t Anarquia
-eaa476de	Política de Privacidade do servidor Minecraft de anarquia 8b8t.
+d450d932	Política de Privacidade - 8b8t "Survival"
+e6f7cc09	Política de Privacidade - 8b8t "Survival"
+443c8d03	Política de Privacidade do servidor Minecraft "Survival" 8b8t.
 9db108ba	Política de Privacidade
 ae8d6b44	Como a XERA INC trata suas informações quando você usa os serviços do 8b8t.
 aaa14bba	Data de vigência: 21 de fevereiro de 2026 &nbsp;·&nbsp; Operador: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Canadá
-7501d73b	O 8b8t é um servidor Minecraft de anarquia operado e de propriedade da XERA INC, uma empresa registrada e sediada em Edmonton, Alberta, Canadá.
+f4e4d350	O 8b8t é um servidor Minecraft "Survival" operado e de propriedade da XERA INC, uma empresa registrada e sediada em Edmonton, Alberta, Canadá.
 956faba3	Esta Política de Privacidade explica como tratamos as informações quando você se conecta aos nossos serviços ou os usa, incluindo o servidor Minecraft 8b8t (Java e Bedrock em <strong>8b8t.me</strong>), nosso site e recursos relacionados, como cadastro de conta, compras e autenticação no jogo.
 99e7df1c	Nossa abordagem
-7f485fc7	Temos o compromisso de proteger sua privacidade de acordo com nossa filosofia anárquica — interferência mínima, liberdade máxima — protegendo os poucos dados que coletamos. Não registramos nem armazenamos endereços IP dos jogadores em nenhum dos nossos logs ou bancos de dados.
+7aa92e90	Temos o compromisso de proteger sua privacidade de acordo com nossa filosofia "Survival" — interferência mínima, liberdade máxima — protegendo os poucos dados que coletamos. Não registramos nem armazenamos endereços IP dos jogadores em nenhum dos nossos logs ou bancos de dados.
 6370b2ff	Informações que coletamos
 e1c396ed	Coletamos apenas os dados mínimos necessários para oferecer a experiência do servidor:
 8c7cff08	<span><strong>Nome de usuário do Minecraft &amp; senha</strong> — Armazenamos seu nome de usuário e uma versão com hash/criptografada da sua senha, usada apenas para autenticar você no servidor.</span>
@@ -279,7 +284,7 @@ d2c26cda	Respondemos apenas a pedidos legais válidos de <strong style="color: #
 f25ce1b8	Segurança
 76ef9ae1	Adotamos medidas razoáveis para proteger os poucos dados que mantemos, incluindo criptografia e hash de senhas, práticas seguras de banco de dados e monitoramento contínuo de vulnerabilidades.
 c4aa1d20	Sem garantias
-bbb2a366	Nenhum sistema é 100% seguro — principalmente em um ambiente de anarquia, onde ataques são comuns. Trabalhamos continuamente para melhorar as proteções, incluindo mitigação de DDoS e reforço da rede.
+664ad436	Nenhum sistema é 100% seguro — principalmente em um ambiente "Survival", onde ataques são comuns. Trabalhamos continuamente para melhorar as proteções, incluindo mitigação de DDoS e reforço da rede.
 9ad0ccff	Fale conosco
 1d43a49b	Se tiver dúvidas sobre esta Política de Privacidade ou sobre nossas práticas de dados:
 5c0777d0	Dúvidas sobre o servidor 8b8t
@@ -287,7 +292,7 @@ e505b277	Jurídico &amp; autoridades policiais
 2309ca53	Assuntos da empresa XERA INC
 f0b135e8	Ao usar o 8b8t, você confirma que leu e entendeu esta Política de Privacidade.
 7bc83d70	Estatísticas - 8b8t
-36b0c709	Estatísticas ao vivo do servidor Minecraft de anarquia 8b8t. Número de jogadores, tamanho do mapa e desempenho.
+634854ba	Estatísticas ao vivo do servidor Minecraft "Survival" 8b8t. Número de jogadores, tamanho do mapa e desempenho.
 7fe93575	8b8t / índice do servidor
 7c76dbd8	Estatísticas dos jogadores
 01821525	Um registro contínuo de quem deixa sua marca.
@@ -319,10 +324,11 @@ d9dd45ad	Distância percorrida
 7f2f6a15	Erro
 bee54c9c	Algo deu errado.
 7c2c63c4	Voltar ao ranking
-0c110c6b	Legacy Console Edition - 8b8t Anarquia
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
 f9dfa748	Informações sobre o suporte ao 8b8t Legacy Console Edition.
 dedc5add	Paisagem do 8b8t LCE
-391596a8	Anarquia vanilla pura na Legacy Console Edition vazada. A experiência original, funcionando do jeito que deveria.
+6e42dd6a	"Survival" vanilla pura na Legacy Console Edition vazada. A experiência original, funcionando do jeito que deveria.
 3c9f0f6f	O 8b8t Legacy Console Edition (LCE) roda no código-fonte vazado do Minecraft Legacy Console Edition. Vanilla, sem modificações. E realmente zero regras.
 123a7f2f	Plataforma
 2da600bf	Versão
@@ -336,7 +342,7 @@ c3ba2e52	Desde 2026 (o LCE mais antigo do Minecraft)
 fc338f87	Recursos
 a8e77c8f	Engine da 4J Studios
 20d3c13b	Roda a mesma engine dos consoles, feita pela 4J Studios. Este é o Minecraft original e o melhor já feito.
-bef0ad97	Sem plugins, sem patches de qualidade de vida. Este é o LCE em sobrevivência anárquica totalmente vanilla.
+7251d176	Sem plugins, sem patches de qualidade de vida. Este é o LCE em sobrevivência "Survival" totalmente vanilla.
 bfd58ee3	Comunidade
 8b1dc6ac	Somos o primeiríssimo servidor LCE. Somos o servidor Legacy Console Edition mais antigo do Minecraft.
 5b035734	Sem regras
@@ -384,7 +390,7 @@ f956c385	Leia a atualização mais recente.
 f0fd45f9	Não foi possível carregar as últimas notícias.
 1015609a	IP copiado:
 87f91aab	Jogo limpo
-6317149c	Temos nosso próprio anti-cheat, feito especificamente para o jogo de anarquia. Nada de ACs genéricos e horríveis como NCP ou Grim que estragam a experiência.
+b52d28c2	Temos nosso próprio anti-cheat, feito especificamente para o jogo "Survival". Nada de ACs genéricos e horríveis como NCP ou Grim que estragam a experiência.
 e07d002f	Combate evoluído
 b9325bb8	Temos multitarefa e meta de PvP com lança. Enquanto o Crystal PvP é vanilla, as lanças dão uma vantagem aérea superior quando combinadas com elytrafly.
 e04c712a	Jogabilidade

@@ -1,6 +1,7 @@
 # Indonesian (id). id<TAB>translation, ids from i18n/en.tsv.
-f2aabe5c	8b8t - Anarki sejak 2016
-820653d9	8b8t adalah server anarki Minecraft permanen yang didirikan pada 2016. Tanpa reset, tanpa aturan, murni survival multiplayer. Gabung ke server anarki non-vanilla tertua hari ini.
+33438e97	8b8t - "Survival" sejak 2016
+2c91c243	8b8t - "Survival" sejak 2016
+a6766067	8b8t adalah server "Survival" Minecraft permanen yang didirikan pada 2016. Tanpa reset, tanpa aturan, murni survival multiplayer. Gabung ke server "Survival" non-vanilla tertua hari ini.
 b74076c6	Pemandangan 8b8t
 9bbbff03	Logo 8b8t
 11f432af	SERVER SURVIVAL NON-VANILLA TERTUA
@@ -49,8 +50,9 @@ eaa9cc95	Bagaimana cara dupe?
 a29316c1	Apakah 8b8t pay-to-win (P2W)?
 3ad63cce	Meski kami memberi keuntungan untuk pendukung, permainan intinya seimbang. Kamu bisa berkembang dan bersaing dengan nyaman tanpa mengeluarkan uang sepeser pun.
 30d41c45	Gambar galeri
-70e2c63f	Tentang - 8b8t Anarki
-5abc5d5c	Kenali 8b8t, server survival anarki Minecraft non-vanilla tertua. Didirikan pada 2016, tanpa reset dan berskala raksasa.
+cc94f8dd	Tentang - 8b8t "Survival"
+717c3647	Tentang - 8b8t "Survival"
+1b4d907f	Kenali 8b8t, server survival "Survival" Minecraft non-vanilla tertua. Didirikan pada 2016, tanpa reset dan berskala raksasa.
 059083ac	Server survival permanen · Sejak 2016
 d6f6f6a3	Tentang 8b8t
 10567e6f	Server survival non-vanilla tertua. Dunia yang sepenuhnya ditulis oleh para pemainnya.
@@ -95,8 +97,9 @@ b7b2e6db	Bisa, kami mendukung Bedrock Edition dengan IP yang sama seperti Java, 
 2f7d5fc3	Siapa pemilik 8b8t?
 1dbd38c8	8b8t dimiliki dan dijalankan oleh tim kecil di <strong>XERA INC</strong>. Hubungi kami di <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
 00ff3ef1	Server dijalankan dan dimiliki oleh XERA INC. Hubungi kami di <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> atau gabung ke <a href="http://telegram.8b8t.me/">server Telegram</a>.
-a2b594aa	Perintah - 8b8t Anarki
-3349d0f1	Daftar lengkap perintah yang tersedia di server anarki Minecraft 8b8t.
+059fa88f	Perintah - 8b8t "Survival"
+53d0bf40	Perintah - 8b8t "Survival"
+c1b45d5d	Daftar lengkap perintah yang tersedia di server "Survival" Minecraft 8b8t.
 21efbfe8	Referensi pemain
 d7f388ce	Perintah server
 9f248415	Semua perintah yang saat ini tersedia di 8b8t. Beberapa perintah memerlukan rank dari <a href="https://shop.8b8t.me">toko</a> atau akses yang didapat dengan vote.
@@ -148,14 +151,15 @@ a1df01d3	Ganti warna item
 cdf79215	Rank Ultra
 d8f71af7	Ganti warna gelarmu
 41406c3d	Rank kustom
-cc46153e	Vote - 8b8t Anarki
-bc73836b	Vote untuk server anarki Minecraft 8b8t di daftar server dan dapatkan hadiah.
+bb3df19c	Vote - 8b8t "Survival"
+4363330a	Vote - 8b8t "Survival"
+94060b8d	Vote untuk server "Survival" Minecraft 8b8t di daftar server dan dapatkan hadiah.
 3d781545	Dukung server
 dec9a1bd	Vote untuk 8b8t
 e1b10ccb	Bantu lebih banyak pemain menemukan dunia ini dan komunitas di baliknya.
 04ebc48e	Pilih platform.
 50ebe44e	Ketentuan Layanan - 8b8t
-028a1b1d	Ketentuan Layanan server anarki Minecraft 8b8t.
+16f68683	Ketentuan Layanan server "Survival" Minecraft 8b8t.
 902c91d9	Legal
 0c8a9a95	Ketentuan Layanan
 acb04f9e	Aturan dan ketentuan hukum yang berlaku saat menggunakan layanan 8b8t.
@@ -237,15 +241,16 @@ b6624a35	Cakupan layanan
 0f2c4cda	Kami dapat memperbarui Ketentuan ini dari waktu ke waktu. Versi terbaru berlaku sejak dipublikasikan kecuali disebutkan tanggal yang lebih lambat. Terus menggunakan layanan setelah pembaruan berarti kamu menerima Ketentuan yang telah direvisi.
 c8fee8ea	Penerimaan
 700c08a3	Dengan mengakses atau menggunakan layanan XERA INC mana pun, kamu mengonfirmasi bahwa kamu telah membaca dan menyetujui Ketentuan ini. Jika tidak setuju, kamu harus berhenti menggunakan layanan. Pelanggaran dapat berakibat penghapusan konten, hilangnya rank atau keuntungan, pembatasan akses, penutupan akun, penyimpanan catatan terkait, atau penyerahan kepada otoritas yang berwenang.
-61728574	Kebijakan Privasi - 8b8t Anarki
-eaa476de	Kebijakan privasi server anarki Minecraft 8b8t.
+d450d932	Kebijakan Privasi - 8b8t "Survival"
+e6f7cc09	Kebijakan Privasi - 8b8t "Survival"
+443c8d03	Kebijakan privasi server "Survival" Minecraft 8b8t.
 9db108ba	Kebijakan Privasi
 ae8d6b44	Bagaimana XERA INC menangani datamu saat kamu menggunakan layanan 8b8t.
 aaa14bba	Tanggal berlaku: 21 Februari 2026 &nbsp;·&nbsp; Operator: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Kanada
-7501d73b	8b8t adalah server anarki Minecraft yang dijalankan dan dimiliki oleh XERA INC, perusahaan yang terdaftar dan berkantor pusat di Edmonton, Alberta, Kanada.
+f4e4d350	8b8t adalah server "Survival" Minecraft yang dijalankan dan dimiliki oleh XERA INC, perusahaan yang terdaftar dan berkantor pusat di Edmonton, Alberta, Kanada.
 956faba3	Kebijakan Privasi ini menjelaskan bagaimana kami menangani informasi saat kamu terhubung ke atau menggunakan layanan kami, termasuk server Minecraft 8b8t (Java dan Bedrock di <strong>8b8t.me</strong>), situs web kami, dan fitur terkait seperti pendaftaran akun, pembelian, dan autentikasi dalam game.
 99e7df1c	Pendekatan kami
-7f485fc7	Kami melindungi privasimu sesuai filosofi anarki kami — campur tangan minimal, kebebasan maksimal — dan mengamankan sedikit data yang kami kumpulkan. Kami tidak mencatat atau menyimpan alamat IP pemain di log atau basis data mana pun.
+7aa92e90	Kami melindungi privasimu sesuai filosofi "Survival" kami — campur tangan minimal, kebebasan maksimal — dan mengamankan sedikit data yang kami kumpulkan. Kami tidak mencatat atau menyimpan alamat IP pemain di log atau basis data mana pun.
 6370b2ff	Informasi yang kami kumpulkan
 e1c396ed	Kami hanya mengumpulkan data minimum yang dibutuhkan untuk menjalankan server:
 8c7cff08	<span><strong>Nama pengguna Minecraft &amp; kata sandi</strong> — kami menyimpan nama pengguna dan versi kata sandi yang di-hash/dienkripsi, hanya untuk mengautentikasimu di server.</span>
@@ -279,7 +284,7 @@ d2c26cda	Kami hanya menanggapi permintaan hukum yang sah dari <strong style="col
 f25ce1b8	Keamanan
 76ef9ae1	Kami mengambil langkah wajar untuk mengamankan sedikit data yang kami simpan, termasuk enkripsi dan hashing kata sandi, praktik basis data yang aman, serta pemantauan kerentanan secara berkelanjutan.
 c4aa1d20	Tanpa jaminan
-bbb2a366	Tidak ada sistem yang 100% aman — terutama di lingkungan anarki tempat serangan sering terjadi. Kami terus meningkatkan perlindungan, termasuk mitigasi DDoS dan penguatan jaringan.
+664ad436	Tidak ada sistem yang 100% aman — terutama di lingkungan "Survival" tempat serangan sering terjadi. Kami terus meningkatkan perlindungan, termasuk mitigasi DDoS dan penguatan jaringan.
 9ad0ccff	Kontak
 1d43a49b	Jika kamu punya pertanyaan tentang Kebijakan Privasi ini atau praktik data kami:
 5c0777d0	Pertanyaan tentang server 8b8t
@@ -287,7 +292,7 @@ e505b277	Urusan hukum &amp; penegakan hukum
 2309ca53	Urusan perusahaan XERA INC
 f0b135e8	Dengan menggunakan 8b8t, kamu menyatakan telah membaca dan memahami Kebijakan Privasi ini.
 7bc83d70	Statistik - 8b8t
-36b0c709	Statistik langsung server anarki Minecraft 8b8t. Jumlah pemain, ukuran peta, dan performa.
+634854ba	Statistik langsung server "Survival" Minecraft 8b8t. Jumlah pemain, ukuran peta, dan performa.
 7fe93575	8b8t / indeks server
 7c76dbd8	Statistik pemain
 01821525	Catatan langsung dari mereka yang meninggalkan jejak.
@@ -319,10 +324,11 @@ d9dd45ad	Jarak ditempuh
 7f2f6a15	Kesalahan
 bee54c9c	Terjadi kesalahan.
 7c2c63c4	Kembali ke papan peringkat
-0c110c6b	Legacy Console Edition - 8b8t Anarki
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
 f9dfa748	Informasi tentang dukungan 8b8t Legacy Console Edition.
 dedc5add	Pemandangan 8b8t LCE
-391596a8	Anarki vanilla murni di Legacy Console Edition yang bocor. Pengalaman asli, berjalan sebagaimana mestinya.
+6e42dd6a	"Survival" vanilla murni di Legacy Console Edition yang bocor. Pengalaman asli, berjalan sebagaimana mestinya.
 3c9f0f6f	8b8t Legacy Console Edition (LCE) berjalan di kode sumber Minecraft Legacy Console Edition yang bocor. Vanilla, tanpa modifikasi. Dan benar-benar tanpa aturan.
 123a7f2f	Platform
 2da600bf	Versi
@@ -336,7 +342,7 @@ c3ba2e52	Sejak 2026 (LCE tertua di Minecraft)
 fc338f87	Fitur
 a8e77c8f	Engine 4J Studios
 20d3c13b	Berjalan di engine 4J Studios yang sama dengan yang dipakai konsol. Inilah Minecraft asli dan terbaik yang pernah dibuat.
-bef0ad97	Tanpa plugin, tanpa patch kemudahan. Ini LCE sebagai anarki survival yang sepenuhnya vanilla.
+7251d176	Tanpa plugin, tanpa patch kemudahan. Ini LCE sebagai "Survival" survival yang sepenuhnya vanilla.
 bfd58ee3	Komunitas
 8b1dc6ac	Kami server LCE pertama. Kami server Legacy Console Edition tertua di Minecraft.
 5b035734	Tanpa aturan
@@ -384,7 +390,7 @@ f956c385	Baca pembaruan terbaru.
 f0fd45f9	Tidak dapat memuat berita terbaru.
 1015609a	IP disalin:
 87f91aab	Permainan adil
-6317149c	Kami punya anti-cheat sendiri yang dirancang khusus untuk permainan anarki. Tidak ada AC generik payah seperti NCP atau Grim yang merusak pengalaman.
+b52d28c2	Kami punya anti-cheat sendiri yang dirancang khusus untuk permainan "Survival". Tidak ada AC generik payah seperti NCP atau Grim yang merusak pengalaman.
 e07d002f	Evolusi pertarungan
 b9325bb8	Kami punya multitasking dan meta PvP tombak. Crystal PvP tetap vanilla, tetapi tombak yang dipadukan dengan elytrafly memberi keunggulan di udara.
 e04c712a	Gameplay
