@@ -175,6 +175,40 @@ const galleryData = [
   },
 ];
 
+// Text shown by scripts follows the page language (/es/ pages are Spanish).
+const isSpanishPage = window.location.pathname.includes("/es/");
+function t(english, spanish) {
+  return isSpanishPage ? spanish : english;
+}
+
+const featuresSpanish = [
+  {
+    tag: "Generación de Mundo",
+    title: "Tecnología de Semilla Segura",
+    desc: "El mundo es único y no se puede descifrar. Tenemos generación de mundo personalizada para que la exploración sea justa para todos.",
+  },
+  {
+    tag: "Juego limpio",
+    title: "Anti-Cheat Personalizado",
+    desc: "Tenemos nuestro propio anti-cheat diseñado específicamente para el juego anárquico. Nada de anti-cheats genéricos y malos como NCP o Grim que arruinan la experiencia.",
+  },
+  {
+    tag: "Combate evolucionado",
+    title: "Meta PvP con Lanza",
+    desc: "Tenemos multitarea y meta PvP con lanza. Mientras que el Crystal PvP es vanilla, las lanzas ofrecen una ventaja aérea superior combinadas con elytrafly.",
+  },
+  {
+    tag: "Jugabilidad",
+    title: "20+ Comandos Personalizados",
+    desc: "Tenemos decenas de comandos que mejoran muchísimo la calidad de vida. Diseñados para que el servidor sea menos tedioso.",
+  },
+  {
+    tag: "Actualizaciones",
+    title: "Última Versión de Minecraft",
+    desc: "Siempre estamos actualizados. Se recomienda la versión 26.2 para que disfrutes de los bloques y funciones más nuevos.",
+  },
+];
+
 const features = [
   {
     tag: "World Generation",
@@ -207,6 +241,10 @@ const features = [
     img: "https://www.8b8t.me/assets/img/latest.webp",
   },
 ];
+
+if (isSpanishPage) {
+  features.forEach((feature, i) => Object.assign(feature, featuresSpanish[i]));
+}
 
 let currentIndex = 0;
 let autoCycleInterval;
@@ -1323,7 +1361,7 @@ function loadBlogPosts() {
   installNewsFixStyles();
 
   container.innerHTML =
-    '<p class="news-feed-message">Loading the latest news…</p>';
+    '<p class="news-feed-message">' + t("Loading the latest news…", "Cargando las últimas noticias…") + '</p>';
 
   const rssUrl = encodeURIComponent(
     "https://blog.8b8t.me/rss/"
@@ -1353,14 +1391,14 @@ function loadBlogPosts() {
 
       if (items.length === 0) {
         container.innerHTML =
-          '<p class="news-feed-message">No blog posts are available.</p>';
+          '<p class="news-feed-message">' + t("No blog posts are available.", "No hay publicaciones disponibles.") + '</p>';
         return;
       }
 
       container.innerHTML = items
         .map((item, index) => {
           const title = (
-            blogPlainText(item.title) || "Untitled post"
+            blogPlainText(item.title) || t("Untitled post", "Publicación sin título")
           )
             .replace(/\s*[\u2013\u2014]\s*/g, " — ")
             .replace(/\s+/g, " ")
@@ -1374,7 +1412,7 @@ function loadBlogPosts() {
           const description = blogPlainText(
             item.description ||
             item.content ||
-            "Read the latest update."
+            t("Read the latest update.", "Lee la última actualización.")
           );
 
           const excerpt = truncateBlogText(
@@ -1391,7 +1429,7 @@ function loadBlogPosts() {
             : suppliedDate;
 
           const dateText =
-            publicationDate.toLocaleDateString("en-US", {
+            publicationDate.toLocaleDateString(t("en-US", "es-ES"), {
               year: "numeric",
               month: "short",
               day: "numeric"
@@ -1410,7 +1448,7 @@ function loadBlogPosts() {
                 href="${safeLink}"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Read ${safeTitle}"
+                aria-label="${t("Read", "Leer")} ${safeTitle}"
               >
                 <picture>
                   <img
@@ -1429,7 +1467,7 @@ function loadBlogPosts() {
                 href="${safeLink}"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Read ${safeTitle}"
+                aria-label="${t("Read", "Leer")} ${safeTitle}"
               >
                 <span class="post-card-image-placeholder-label">
                   8b8t News
@@ -1485,7 +1523,7 @@ function loadBlogPosts() {
                   <span aria-hidden="true">•</span>
 
                   <span>
-                    ${readTime} min read
+                    ${readTime} ${t("min read", "min de lectura")}
                   </span>
                 </footer>
               </div>
@@ -1504,7 +1542,7 @@ function loadBlogPosts() {
 
 function copyToClipboard(text) {
   navigator.clipboard.writeText(text);
-  alert("Copied IP: " + text);
+  alert(t("Copied IP: ", "IP copiada: ") + text);
 }
 
 function updatePlayerCount() {
