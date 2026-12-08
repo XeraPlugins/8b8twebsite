@@ -1,0 +1,406 @@
+# Filipino (fil). id<TAB>translation, ids from i18n/en.tsv.
+f2aabe5c	8b8t - Anarkiya mula pa noong 2016
+820653d9	Ang 8b8t ay isang permanenteng Minecraft anarchy server na itinatag noong 2016. Walang reset, walang patakaran, purong survival multiplayer. Sumali na ngayon sa pinakamatandang non-vanilla anarchy server.
+b74076c6	Tanawin ng 8b8t
+9bbbff03	Logo ng 8b8t
+11f432af	PINAKAMATANDANG NON-VANILLA SURVIVAL SERVER
+99c40509	Permanenteng Minecraft survival multiplayer. Mula 2016. Walang reset. Napakalaking saklaw.
+caa91536	IP para sa Java &amp; Bedrock: 8b8t.me
+b1b685b4	manlalaro ang online ngayon
+d3fa4661	Bakit maglaro sa 8b8t?
+a8e60869	Isang dekada ng kasaysayan, isang permanenteng mundo, at imprastrakturang binuo mula sa simula para sa malakihang survival multiplayer.
+b03907e0	Ligtas na seed
+da81f6f1	Custom na world generation na hindi ma-crack.
+999648ba	Sariling anti-cheat
+eae8b179	Ginawa para sa survival, hindi generic na basura.
+5ad68fc6	Spear PvP meta
+3bf4eed0	Natatanging combat mechanics kung saan ang sibat ang naghahari.
+e179b0e1	20+ maginhawang command
+f08e1e54	Malaki ang naitutulong sa survival gameplay.
+2a2e9c3f	Pinakabagong bersyon
+fad913b1	Laging naka-update sa pinakabagong mga bersyon ng Minecraft.
+78474ad8	Larawan ng feature
+a48e4651	World generation
+ad6bbc73	Teknolohiya ng ligtas na seed
+e662a8df	Natatangi ang mundo at hindi ito ma-crack. Tinitiyak ng aming custom na world generation ang patas na paggalugad para sa lahat.
+1fba773e	Mula sa blog ng 8b8t
+4e115e2b	Pinakabagong balita
+84ef0f9f	Mga update sa server, highlight ng komunidad, at mga tala sa development.
+77966641	Lahat ng balita
+9a271849	Nilo-load ang pinakabagong balita…
+5a626736	Gallery ng 8b8t
+a29cb641	Silipin ang wasteland, mga gusali, at kasaysayan ng aming 6 na taong mapa.
+d790b402	Mga madalas itanong
+0abdadc1	Bago ka sa server? Narito ang kailangan mong malaman.
+ddc562c7	Ano ang 8b8t?
+abae26fc	Ang 8b8t ay isang survival multiplayer server kung saan ang mga manlalaro ang nagpapatakbo ng lahat. Hindi tulad ng maraming Minecraft server, halos walang limitasyon ang gameplay at minimal ang pakikialam ng staff. Malayang makakapag-explore, makakapagtayo, makakapag-kumpitensya, at makakapagbago ng mundo ang mga manlalaro sa pamamagitan ng kanilang mga ginagawa.
+e2ffd2cc	Gaano na katanda ang 8b8t?
+14febae1	Halos 10 taon nang umiiral ang 8b8t bilang isang proyekto. Nagmula ito sa 0b0t, na unang ginawa ni 8ut; naging may-ari si Leeewith3Es noong Disyembre 2016 matapos bilhin ang domain. Pinalitan ang pangalan ng server bilang 6b9t noong Marso 2019 at bilang 6b6t noong Hunyo 2019. Naka-archive ang orihinal na 0b0t map mula 2016 pero hindi ito pampubliko. <br> Mga 5 taon na ang kasalukuyang mundo. Ginawa ito noong Agosto 2020 bilang pansamantalang mapa at inilunsad noong Enero 2021, pinalitan ang naunang 6b6t map matapos itong ma-reset dahil sa corruption. Mula noon, 8b8t na ang pangalan ng server. <br> Para hindi na maulit ang ganoong reset, nagba-backup kami ng mundo araw-araw. Kung magkaroon man ng corruption o pagkawala ng data, maibabalik namin ang pinakabagong backup sa halip na mawala ang mapa.
+0922a3d5	Bakit ako dinadala ng 8b8t.org sa ibang server?
+40ca2de3	<b>Hindi</b> namin pagmamay-ari ang domain na 8b8t.org. Binili ito ng mga may-ari ng ibang server para isipin ng mga manlalaro na kumokonekta sila sa totoong 8b8t. Hindi iyon totoo — at na-ban na ng Mojang ang 8b8t.org. Ang totoong IP ng 8b8t ay <b>8b8t.me</b> (o ang aming mga alternatibo na <b>8b8t.ca</b> at <b>8b8t.net</b>). Nandito na kami mula pa noong 2016 at kami ang orihinal na 8b8t. Kung hindi ka gumamit ng isa sa mga address na ito, wala ka sa totoong server.
+d0ac916f	May alternatibong IP ba?
+5bb70829	Oo. Bukod sa <b>8b8t.me</b>, puwede kang sumali gamit ang <b>8b8t.ca</b> o <b>8b8t.net</b>. Iisang server ang pinupuntahan ng tatlo sa Java at Bedrock, kaya gamitin mo kung alin ang pinakamaayos para sa iyo. Ito lang ang aming mga opisyal na address.
+eaa9cc95	Paano mag-dupe?
+74c10eab	Gamitin ang Lava Dupe. Panoorin ang <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">tutorial ng 8b8t Lava Dupe</a>. Tandaan na kailangan mong bumoto para magamit ang mga dupe mechanic.
+66d499ba	Paano mag-report ng bug?
+97550565	Ipadala ang mga bug report o mungkahi sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>. Karaniwan kaming sumasagot sa loob ng 48–72 oras.
+31fb8d1d	Alternatibo ba ito sa 2b2t?
+731de4b3	Hiwalay kaming komunidad. Hindi tulad ng 2b2t o Constantiam ngayon, mahigpit naming sinusunod ang mga prinsipyo ng survival multiplayer at hindi kami naglalagay ng limitasyon sa gameplay.
+a29316c1	Pay-to-win (P2W) ba ang 8b8t?
+3ad63cce	Kahit may mga perk kami para sa mga supporter, balanse ang pangunahing gameplay. Kaya mong umasenso at makipagkumpitensya nang maayos nang hindi gumagastos ng kahit isang sentimo.
+30d41c45	Larawan sa gallery
+70e2c63f	Tungkol - 8b8t Anarchy
+5abc5d5c	Kilalanin ang 8b8t, ang pinakamatandang non-vanilla Minecraft anarchy survival server. Itinatag noong 2016, walang reset at napakalaki ng saklaw.
+059083ac	Permanenteng survival server · Mula 2016
+d6f6f6a3	Tungkol sa 8b8t
+10567e6f	Ang pinakamatandang non-vanilla survival server. Isang mundong isinulat ng mga manlalaro lamang.
+32e9a894	Ginawa para tumagal.
+95cf793c	Tumatakbo ang 8b8t nang may <strong>minimal na pakikialam ng staff</strong>, hinahayaang umunlad ang mundo sa mga ginagawa ng mga manlalaro nito. Gameplay na pinapatakbo ng manlalaro, kaunting limitasyon — isang permanenteng mundong hinuhubog ng komunidad sa paglipas ng panahon.
+dfe5822c	Online mula pa
+ae5b5d0e	Isang dekada ng operasyon
+874a0591	Natatanging manlalaro
+e4284b16	At patuloy na dumarami
+4a260b32	Kasalukuyang mapa
+a6b1f2fe	Hindi nagalaw mula Agosto 18
+85fe1668	Isang mundo.<br>Maraming panahon.
+d429e726	Isang dekada ng survival, tatlong pangalan, isang pagkakakilanlan.
+01a34dc6	Ipinanganak bilang 0b0t
+b142ab90	Ginawa ni Leee bilang non-vanilla survival na alternatibo sa 2b2t at sa walang katapusang pila nito.
+e50fd5cc	Pinalitan ang pangalan bilang 6b6t
+667971a9	Matapos mawala ang orihinal na domain, nagkaroon ng bagong pangalan ang server. Tumakbo ang mapa nito mula Marso 3, 2019 hanggang Abril 2020.
+255196ee	Isang bagong mundo
+69bde71c	Isang hardware failure ang nagpa-offline sa lumang mapa. Ginawa ang kasalukuyang mundo noong Agosto 18, 2020 — at hindi na ito na-reset mula noon.
+debd9fb8	Ang 8b8t ngayon
+d5be6b6d	Muling isinilang bilang 8b8t, ipinagpapatuloy ng server ang iisang mundo — anim na taon ng kasaysayan ng mga manlalaro, at patuloy pa.
+91ba162b	Sa likod ng lahat
+17fb7245	Tumatakbo ang 8b8t sa isang <strong>Folia fork</strong> na lubhang binago, na may multi-threaded na performance na hindi kayang tapatan ng mga karaniwang server. Ang aming pangunahing plugin, ang <strong>8b8tCore</strong>, ang pinakaabanteng anti-illegal system na nagawa kailanman — pinoprotektahan ang server sa antas ng bitstream.
+b74d0d4b	CPU
+89c8a285	Memorya
+9e092dda	Storage
+301aacf9	14.6 TB enterprise SSD sa RAID 0
+d219c681	Lokasyon
+1efc1e8a	Edmonton, Alberta, Canada
+b97a0881	Pinapayagan ba ang hacks sa 8b8t.me?
+7a4e838a	Oo. Pinapayagan ang client-side mods/hacks, pero gumagamit kami ng anti-cheat para manatiling stable ang server at mabawasan ang lag mula sa mga client na nag-e-exploit.
+6acbeab8	Bakit may mga illegal item event?
+44a9017a	Ang mga illegal item event ay paraan para kumita sa server. Hindi kami kumikita sa aming server, at pinapayagan kami ng aming anti-illegal system na ibalik ang mga item pagkatapos ng event.
+14ed0659	Bakit may /homes, /tpa, atbp.?
+42f31cb3	Bilang kauna-unahang non-vanilla survival server, pinadali namin ang karamihan sa nakakapagod na gawain. Mas gusto ng karamihan sa aming mga manlalaro ang mga command na ito dahil mas madaling gumawa ng malalaking gusali kahit kaunti lang ang tao.
+50e69387	Ano ang seed ng 8b8t?
+3b9e02d6	Naka-hash ang seed gamit ang Blake3 Digest algorithm — isang one-way function na pumipigil sa pag-exploit ng terrain ng mundo gaya ng block rotation, bedrock, at terrain. Sikreto namin ang salt.
+92c89dda	Puwede ba akong sumali sa 8b8t gamit ang Bedrock?
+b7b2e6db	Oo, sinusuportahan namin ang Bedrock Edition gamit ang parehong IP ng Java, <strong>8b8t.me</strong>, na may port na <strong>19132</strong>.
+428f7572	Oo. Bukod sa <strong>8b8t.me</strong>, puwede kang sumali gamit ang <strong>8b8t.ca</strong> o <strong>8b8t.net</strong>. Iisang server ang pinupuntahan ng tatlo sa Java at Bedrock, kaya gamitin mo kung alin ang pinakamaayos para sa iyo. Ito lang ang aming mga opisyal na address.
+73e43047	Ang pangunahing paraan ay ang <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe</a>.
+2f7d5fc3	Sino ang may-ari ng 8b8t?
+1dbd38c8	Pagmamay-ari at pinapatakbo ang 8b8t ng isang maliit na team sa <strong>XERA INC</strong>. Makipag-ugnayan sa amin sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
+00ff3ef1	Pinapatakbo at pagmamay-ari ng XERA INC ang server. Makipag-ugnayan sa amin sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> o sumali sa <a href="http://telegram.8b8t.me/">Telegram server</a>.
+a2b594aa	Mga command - 8b8t Anarchy
+3349d0f1	Buong listahan ng mga command na magagamit sa 8b8t Minecraft anarchy server.
+21efbfe8	Gabay para sa manlalaro
+d7f388ce	Mga command ng server
+9f248415	Lahat ng command na kasalukuyang magagamit sa 8b8t. May mga command na nangangailangan ng rank mula sa <a href="https://shop.8b8t.me">tindahan</a> o access na nakukuha sa pagboto.
+8901895f	Command
+55f8ebc8	Paglalarawan
+29814c6e	Kailangang rank
+c86c7ec6	Mag-teleport sa ibang manlalaro
+409fcadf	Hindi ito magagamit sa spawn ng mga manlalarong walang 100 oras na playtime o rank.
+75f52718	Libre
+596fc414	I-teleport ang isang manlalaro sa iyo
+0b686ca2	Tanggapin ang teleport request
+fe33a3e9	Tanggihan ang teleport request
+7a6f8c78	Kanselahin ang nakabinbing teleport request
+0c1bddaf	Bumalik sa huli mong lokasyon
+91100f78	Mag-teleport sa isang hotspot
+827e9949	Mag-teleport sa naka-set na home
+4ee521b5	Burahin ang naka-save na home
+519cf9c5	Mag-set ng home
+9b0a3d85	Palitan ang skin mo ng skin ng kahit sinong Minecraft player
+eef82f27	Link sa vote page (lumang command)
+63552609	Ipakita ang Discord info (lumang command)
+9505aa70	Patayin ang iyong karakter
+5e1eb9cc	I-ignore ang isang manlalaro
+e5918639	Itigil ang pag-ignore sa isang manlalaro
+a59cacd8	Ipakita ang iyong ignore list
+25c856a4	Magpadala ng mensahe sa manlalaro
+7fe54200	Palitan ang iyong password (para sa cracked players lang)
+0a945a29	Ipakita ang laki ng mundo at kabuuang bilang ng mga sumaling manlalaro
+ed78953a	Ipakita ang TPS info sa iyong rehiyon
+2525edb4	I-toggle ang pag-spawn ng phantom sa End
+06fbb86c	I-toggle ang mga achievement ng ibang manlalaro sa chat
+792a8867	I-toggle ang mga death message
+b6e4b56d	Ipakita ang petsa ng pagsali ng manlalaro
+f2b43f3e	Ipakita kung kailan huling sumali ang manlalaro
+992c6796	Magpalit sa pagitan ng vanilla at custom na scoreboard ng 8b8t
+bb09b18b	I-toggle ang mga mensahe ng pagsali ng manlalaro
+574e9a75	I-toggle ang chat
+dbc27a4d	Gumawa ng link para i-set up ang chat account sa website
+dd48a114	Rank
+e2921c2b	Gumawa ng link para i-reset ang password ng chat account sa website
+3d5f7c62	I-toggle ang mga anunsyo
+c36351ce	Botante/Rank
+cbe62d02	Palitan ang iyong nickname
+a1df01d3	Palitan ang kulay ng item
+5abc9835	I-toggle ang iyong [rank] tag
+56128862	Palitan ang pangalan ng item
+4e65c559	Buksan ang iyong ender chest
+0ff3ca0c	Gumawa ng hotspot
+cdf79215	Ultra rank
+d8f71af7	Palitan ang kulay ng iyong titulo
+41406c3d	Custom rank
+cc46153e	Bumoto - 8b8t Anarchy
+bc73836b	Bumoto para sa 8b8t Minecraft anarchy server sa mga server list at makakuha ng gantimpala.
+3d781545	Suportahan ang server
+dec9a1bd	Bumoto para sa 8b8t
+e1b10ccb	Tulungan ang mas maraming manlalaro na matuklasan ang mundong ito at ang komunidad sa likod nito.
+04ebc48e	Pumili ng platform.
+50ebe44e	Mga Tuntunin ng Serbisyo - 8b8t
+028a1b1d	Mga Tuntunin ng Serbisyo ng 8b8t Minecraft anarchy server.
+902c91d9	Legal
+0c8a9a95	Mga Tuntunin ng Serbisyo
+acb04f9e	Ang mga patakaran at legal na kondisyon na umiiral kapag ginagamit ang mga serbisyo ng 8b8t.
+d9a70fda	Huling na-update · Nobyembre 4, 2026
+0efc2e6b	Pangkalahatang-ideya
+4f095a02	Ang 8b8t ay isang permanenteng survival multiplayer server na nakabatay sa gameplay na pinapatakbo ng manlalaro at minimal na pakikialam ng staff. Maaaring mag-explore, magtayo, makipagkumpitensya, makipag-usap, at hubugin ng mga manlalaro ang mundo sa kanilang mga ginagawa, alinsunod sa mga Tuntunin ng Serbisyo na ito at sa umiiral na batas.
+3a42a356	Maaaring may mga aktibidad sa laro sa server gaya ng griefing, alitan ng mga manlalaro, paggamit ng binagong client, at bastos na pananalita. Gayunpaman, ipinagbabawal ang anumang gawaing may kinalaman sa ilegal na content, pinsala sa totoong buhay, pagbabanta, pagsasamantala, pang-aabuso sa imprastraktura, o iba pang paglabag sa mga Tuntuning ito.
+8835666c	Iginagalang ng 8b8t ang legal na pagpapahayag. Walang anuman sa mga Tuntuning ito ang nagpapahintulot sa labag-sa-batas na gawain, nag-aalis sa pananagutan ng mga user sa kanilang ginagawa, o naglilimita sa aming karapatang protektahan ang serbisyo, ang mga user nito, at ang XERA INC.
+d1f25f95	Pagsunod sa batas
+7e2192be	Dapat mong sundin ang lahat ng batas at regulasyong umiiral sa iyo at sa paggamit mo ng mga serbisyo, kabilang ang umiiral na batas ng Canada. Ipinagbabawal ang ilegal na aktibidad sa o sa pamamagitan ng aming mga serbisyo at maaari itong magresulta sa paghihigpit ng access, pagtatago ng mga kaugnay na record, at pag-uulat sa naaangkop na awtoridad kapag hinihingi o pinapayagan ng batas.
+a7ea5220	Zero tolerance sa child sexual abuse material (CSAM)
+f208a9fe	May zero-tolerance na patakaran ang 8b8t laban sa child sexual abuse material (CSAM) at sa anumang content na naglalarawan, nagtataguyod, o nagpapadali ng sekswal na pang-aabuso o pagsasamantala sa mga menor de edad. Kasama rito, ngunit hindi limitado sa:
+f65d83b0	Mga larawan, video, teksto, paglalarawan, link, o pagtukoy sa sekswal na pagsasamantala sa bata sa anumang anyo.
+79243706	Ilegal na mapart, karatula, libro, chat message, laman ng inventory o ender chest, o anumang iba pang medium sa laro na naglalaman o nagtuturo sa ganoong materyal.
+ad6640f3	Grooming, panghihikayat, o anumang paghahandang gawain na may kaugnayan sa pagsasamantala sa bata.
+782d32f9	Mga ipinagbabawal na gawain
+f0273a41	Pag-upload, pag-iimbak, pag-link, paghingi, pagbabahagi, pagpapakalat, o pag-aari ng CSAM sa anumang anyo.
+cdf0868b	Pagpapadala ng link, pribadong mensahe, o iba pang content na naglalaman, nagpapadali ng access sa, o humihingi ng CSAM.
+c995e61b	Pagtatangkang i-report ang pinaghihinalaang CSAM sa pamamagitan ng pagbabahagi, pag-screenshot, pagkopya, pag-forward, o muling pag-upload ng materyal.
+3651f87a	Pag-uulat ng pinaghihinalaang CSAM
+52188763	Kung makakita ka ng pinaghihinalaang CSAM:
+54466fba	Huwag makipag-interact sa content, at huwag itong paulit-ulit na tingnan, i-save, i-screenshot, ibahagi, o i-forward.
+ca38cafc	Huwag ipadala ang materyal sa staff ng 8b8t o i-post ito sa anumang server, Discord, Telegram, support ticket, email, o iba pang channel ng komunikasyon.
+1fe439da	I-report agad ito nang direkta sa naaangkop na awtoridad.
+cc394c63	<strong>Canada:</strong> Canadian Centre for Child Protection — <a href="https://www.cybertip.ca/" target="_blank">cybertip.ca</a>
+fbdade94	Kung nasa labas ka ng Canada, makipag-ugnayan sa lokal na pulisya.
+bdc7b166	Patakaran ng staff tungkol sa CSAM
+a9c67e29	Hindi handa ang staff at mga administrator ng 8b8t na tumanggap, magsuri, mag-imbak, o mag-imbestiga ng pinaghihinalaang CSAM. Huwag ipadala sa staff ang mismong materyal, mga screenshot, kopya, o direktang link. Ang mga account na nagpapadala o nagpapakalat ng ganoong materyal sa anumang serbisyo ng XERA INC ay maaaring permanenteng paghigpitan at i-report sa naaangkop na awtoridad.
+6fe87d84	Umiiral ang patakarang ito para protektahan ang mga user at staff, at para matiyak na makarating ang mga ulat sa mga organisasyon at awtoridad na sinanay para hawakan ang mga ito nang ligtas.
+c2570371	Iba pang ipinagbabawal na gawain
+c4bf3d68	Ipinagbabawal ang mga sumusunod na gawain sa server, website, tindahan, support channel, at mga kaugnay na serbisyo ng komunidad:
+9b4359a6	Pagbabahagi, pagpapakalat, paghingi, o pag-link sa ilegal na content.
+777428b2	Doxxing, swatting, kapani-paniwalang banta ng karahasan sa totoong buhay, pangingikil, stalking, o labag-sa-batas na panliligalig.
+4feddf72	Content o gawaing nagsasamantala, nagse-sexualize, nag-groom, o sa ibang paraan ay nananakit sa mga menor de edad.
+90da7284	Pagpapanggap bilang XERA INC o staff ng 8b8t para sa panloloko, pagnanakaw ng account, o iba pang nakakapinsalang layunin.
+10319fb4	Paggamit sa mga serbisyo para mag-organisa ng pag-atake sa mga tao, account, sistema, o imprastraktura.
+725377b5	Ang mga paglabag na may kinalaman sa pinsala sa totoong buhay o seryosong paglabag sa batas ay maaaring magresulta sa agarang paghihigpit, permanenteng pagbawi ng access, pagbura ng data ng account, at/o pag-uulat sa mga awtoridad.
+a21caa94	Patakaran sa mga pinahahalagahang relihiyoso, aktibismong LGBTQ+, at politikal na content
+701b929c	Pinapatakbo ang 8b8t ng XERA INC, isang Kristiyanong kumpanya, ayon sa mga prinsipyo ng pamamahala na nakabatay sa Bibliya at sa tradisyonal na mga pinahahalagahang Kristiyano.
+8c0167c6	Hindi opisyal na ineendorso, sinusuportahan, o pinagtitibay ng 8b8t ang mga kilusang LGBTQ+, same-sex marriage, ideolohiyang transgender, mga ideolohiyang panrelihiyon ng Islam, o politikal na aktibismong salungat sa aming mga prinsipyong biblikal.
+bcbeda2c	May karapatan kaming paghigpitan, i-mute, i-suspend, o permanenteng i-ban ang mga user na gumagamit ng aming Minecraft server o opisyal na community platform para itaguyod ang politikal o ideolohikal na mensahe na itinuturing ng pamunuan na salungat sa aming Kristiyanong paniniwala at mga pinahahalagahang biblikal.
+f1c3927e	Kasama rito ang aktibismo kaugnay ng mga isyung LGBTQ+, gender identity, preferred pronouns, same-sex marriage, mga aral na panrelihiyon ng Islam, at mga politikal na kilusan o ideolohiyang itinuturing ng pamunuan na hindi tugma sa turo ng Bibliya.
+f64c3cf8	Pinamamahalaan ng mga patakarang ito ang asal at aktibismo sa loob ng aming komunidad. Ang sexual orientation, gender identity, relihiyon, o politikal na kinabibilangan ng isang manlalaro ay hindi paglabag sa ganang sarili nito.
+74bf0b91	Taglay ng 8b8t at XERA INC ang buong pagpapasya sa pagbibigay-kahulugan at pagpapatupad ng patakarang ito, alinsunod sa umiiral na batas.
+c6c9b43a	Integridad ng server
+eac5cbb7	Hindi mo dapat sadyang ilagay sa panganib ang seguridad, availability, o stability ng mga serbisyo. Kabilang sa mga ipinagbabawal ang hindi awtorisadong pag-access sa account, pagnanakaw ng credentials, denial-of-service attack, malisyosong paggamit ng exploit, pag-iwas sa mga teknikal na limitasyon, o sadyang paglikha ng labis na load sa server, proxy, website, database, o network infrastructure.
+ffac57ce	Maaaring paghigpitan ang mga automated system na nakakasama sa performance ng server, integridad ng laro, o imprastraktura. Kabilang dito ang awtomatikong pamimigay ng item o kit, mapanganib na bot network, labis na automated na paglalakbay, sadyang maramihang pag-generate ng chunk, o automation na idinisenyo para guluhin ang ibang user o ubusin ang resources.
+bd926a60	Maaaring maglagay ang XERA INC ng mga teknikal na limitasyon, mag-alis ng mapanganib na automation, maghigpit ng access, o gumawa ng iba pang makatwirang hakbang para protektahan ang availability at kaligtasan ng serbisyo.
+dd44e133	Content na gawa ng user
+a9f24a93	Ang mga chat message, gusali, map art, libro, karatula, username, skin, at iba pang materyal na isinumite o ginawa ng mga user ay content na gawa ng user. Ang mga user lamang ang may pananagutan sa content na kanilang ginagawa, ina-upload, iniimbak, ipinapadala, o ibinabahagi.
+26ea3b9f	Hindi regular na sinusuri ng XERA INC nang maaga ang lahat ng content na gawa ng user. May karapatan kaming alisin o paghigpitan ang content at mga account na makatwiran naming pinaniniwalaang lumalabag sa mga Tuntuning ito, sa umiiral na batas, sa mga kinakailangan ng platform, o sa kaligtasan at operasyon ng mga serbisyo.
+b6619080	Sa pagsusumite ng content sa mga serbisyo, binibigyan mo ang XERA INC ng non-exclusive, pandaigdigan, at royalty-free na lisensya para i-host, iimbak, kopyahin, ipakita, at iproseso ang content na iyon, sa lawak lamang na makatwirang kailangan para patakbuhin, i-secure, panatilihin, i-promote, at pagbutihin ang mga serbisyo.
+41138f8c	Mga kondisyon sa access at account
+fc199d32	Ikaw ang may pananagutan na panatilihin ang kontrol sa iyong account, username, login credentials, at mga naka-link na serbisyo.
+87409a1c	Maaaring paghigpitan, i-suspend, o tapusin ang access sa server, website, tindahan, chat, support, o mga kaugnay na serbisyo kapag kailangan para ipatupad ang mga Tuntuning ito, protektahan ang mga serbisyo, sumunod sa batas, o tugunan ang mga panganib sa seguridad at operasyon.
+f21e1cfe	Maaaring bawiin ang mga rank at perk kung may kaugnayan sa panloloko, chargeback, pang-aabuso, o paglabag sa mga Tuntuning ito.
+336d9d76	Maaaring baguhin, palitan, i-suspend, o itigil ng XERA INC ang mga feature ng serbisyo, rank, perk, mundo, domain, o integration anumang oras.
+37a7430d	Pinal ang lahat ng benta — Patakaran sa refund
+c746aa89	<strong>Pinal ang lahat ng pagbili. Hindi nagbibigay ang XERA INC ng boluntaryong refund sa anumang dahilan.</strong> Saklaw nito ang mga rank, upgrade, subscription, virtual item, currency, package, at lahat ng iba pang digital na pagbili, nagamit man o hindi ang mga nabiling benepisyo.
+cf7be78e	Walang ibibigay na boluntaryong refund, palitan, credit, o kompensasyon dahil sa downtime ng server, maintenance, ban, paghihigpit sa account, pagbabago ng perk, pagtigil ng serbisyo, reset ng mundo, pagkawala ng home o iba pang data ng manlalaro, sira sa hardware, nabigong backup, o mga pangyayaring wala sa aming kontrol.
+bdd3ef79	Umiiral ang patakarang ito sa buong mundo hanggang sa pinakamalawak na pinapayagan ng batas. Walang anuman sa mga Tuntuning ito ang nag-aalis o naglilimita sa sapilitang proteksyon sa consumer, statutory remedy, o lehitimong payment dispute na hindi maaaring talikuran sa ilalim ng umiiral na batas.
+9dfd8090	Chargeback at payment dispute
+0e5105c1	Ang mapanlinlang o mapang-abusong payment dispute ay maaaring magresulta sa pagbawi ng mga nabiling benepisyo, paghihigpit sa account, pagsusumite ng kaugnay na record sa payment processor, o iba pang legal na hakbang. Hindi parurusahan ng XERA INC ang mga customer dahil lamang sa paggamit ng mga hindi maililipat na karapatang ayon sa batas o paghahain ng lehitimong dispute nang may mabuting loob.
+0c237a5d	Reset ng mundo, teknikal na aberya, at pagkawala ng data
+8b4460aa	<strong>Maaaring i-reset, palitan, i-generate muli, baguhin, o burahin ng XERA INC ang anumang mundo, dimension, database ng server ng 8b8t, o kaugnay na data ng manlalaro anumang oras, may abiso man o wala, sa lawak na pinapayagan ng umiiral na batas.</strong> Ang modelong permanenteng mundo ay hindi garantiya na mapapanatili magpakailanman ang anumang mundo o progreso ng manlalaro.
+a47c7dda	Maaaring mangyari ang reset o pagkawala ng data dahil sa mga desisyong operasyonal, teknikal na problema, software bug, database corruption, sira sa SSD o HDD, sira sa RAID, error sa backup o restore, cyberattack, pagkawala ng kuryente o network, pagkaantala ng hosting, pagkakamali ng tao, o mga pangyayaring lampas sa makatwirang kontrol, kabilang ang mga natural na sakuna at iba pang force majeure.
+f4f358ff	Hindi ginagarantiya ng XERA INC ang patuloy na availability, integridad, o pagbawi ng mga inventory, ender chest, naka-save na home, teleport point, base, gusali, istruktura, statistics, achievement, progreso ng manlalaro, virtual balance, o iba pang data ng laro. Maaaring gumawa ng backup, pero hindi garantisadong kumpleto, bago, o maibabalik ang mga ito.
+23752fbf	Kung magkaroon ng reset o pagkawala ng data, walang obligasyon ang XERA INC na buuin muli ang nawalang mundo, ibalik ang impormasyon ng manlalaro, palitan ang virtual item, o magbigay ng boluntaryong refund o kompensasyon, maliban kung hinihingi ng umiiral na batas.
+6831b233	Legal na paunawa
+ccd672fc	Ang mga Tuntuning ito ang bumubuo sa kasunduan sa pagitan mo at ng XERA INC tungkol sa paggamit mo ng mga serbisyo. Kung may probisyong mapatunayang hindi balido o hindi maipapatupad, mananatiling may bisa ang natitirang mga probisyon hanggang sa pinakamalawak na pinapayagan ng batas.
+e55785ed	Ibinibigay ang mga serbisyo nang "as is" at "as available", nang walang garantiya ng tuloy-tuloy na availability, operasyong walang error, pagpapanatili ng data, compatibility, o pagiging angkop sa isang partikular na layunin, sa lawak na pinapayagan ng batas.
+77b0c180	Hanggang sa pinakamalawak na pinapayagan ng batas, hindi mananagot ang XERA INC sa mga nawalang item, nawalang gusali, reset ng mundo, downtime, pagkaantala ng serbisyo, pagkawala ng account, pagkawala ng data, at hindi direkta, incidental, espesyal, o consequential na pinsalang nagmumula sa paggamit ng mga serbisyo. Walang anuman sa mga Tuntuning ito ang naglilimita sa pananagutan o remedyong hindi maaaring alisin ayon sa batas.
+0d44c7ce	Para sa mga legal na tanong o pag-uulat ng ilegal na aktibidad (maliban sa CSAM — tingnan sa itaas): <a href="mailto:legal@xera.ca">legal@xera.ca</a>
+b6624a35	Saklaw ng mga serbisyo
+5644790a	Saklaw ng mga Tuntuning ito ang lahat ng serbisyo ng XERA INC, kabilang ngunit hindi limitado sa:
+972cdc4d	Mga Minecraft server ng 8b8t at mga kaugnay na serbisyo ng laro
+0a772b5d	8b8t.me, 8b8t.ca, 8b8t.net, at iba pang website at domain ng XERA INC
+7ec295a3	Mga tindahan, support system, API, proxy, authentication service, at community platform na pinapatakbo ng XERA INC
+0f2c4cda	Maaari naming i-update ang mga Tuntuning ito paminsan-minsan. Magkakabisa ang na-update na bersyon sa paglathala nito maliban kung may nakasaad na mas huling petsa. Ang patuloy na paggamit ng mga serbisyo pagkatapos ng update ay nangangahulugang tinatanggap mo ang binagong Tuntunin.
+c8fee8ea	Pagtanggap
+700c08a3	Sa pag-access o paggamit ng anumang serbisyo ng XERA INC, kinukumpirma mong nabasa mo at sumasang-ayon ka sa mga Tuntuning ito. Kung hindi ka sumasang-ayon, dapat mong itigil ang paggamit ng mga serbisyo. Ang mga paglabag ay maaaring magresulta sa pag-alis ng content, pagkawala ng rank o perk, paghihigpit ng access, pagsasara ng account, pagtatago ng kaugnay na record, o pagdulog sa naaangkop na awtoridad.
+61728574	Patakaran sa Privacy - 8b8t Anarchy
+eaa476de	Patakaran sa privacy ng 8b8t Minecraft anarchy server.
+9db108ba	Patakaran sa Privacy
+ae8d6b44	Paano hinahawakan ng XERA INC ang iyong data kapag ginagamit mo ang mga serbisyo ng 8b8t.
+aaa14bba	Petsa ng bisa: Pebrero 21, 2026 &nbsp;·&nbsp; Operator: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Canada
+7501d73b	Ang 8b8t ay isang Minecraft anarchy server na pinapatakbo at pagmamay-ari ng XERA INC, isang kumpanyang rehistrado at nakabase sa Edmonton, Alberta, Canada.
+956faba3	Ipinapaliwanag ng Patakaran sa Privacy na ito kung paano namin hinahawakan ang impormasyon kapag kumokonekta ka o gumagamit ng aming mga serbisyo, kabilang ang 8b8t Minecraft server (Java at Bedrock sa <strong>8b8t.me</strong>), ang aming website, at mga kaugnay na feature gaya ng pagrehistro ng account, pagbili, at in-game na authentication.
+99e7df1c	Ang aming pananaw
+7f485fc7	Pinoprotektahan namin ang iyong privacy ayon sa aming pilosopiyang anarkiya — minimal na pakikialam, maximum na kalayaan — at sinisiguro namin ang kaunting data na aming kinokolekta. Hindi namin itinatala o iniimbak ang IP address ng mga manlalaro sa anumang log o database.
+6370b2ff	Impormasyong kinokolekta namin
+e1c396ed	Kinokolekta lang namin ang pinakamaliit na data na kailangan para patakbuhin ang server:
+8c7cff08	<span><strong>Minecraft username &amp; password</strong> — iniimbak namin ang iyong username at ang naka-hash/naka-encrypt na bersyon ng iyong password, na ginagamit lamang para i-authenticate ka sa server.</span>
+595b7912	<span><strong>Email address</strong> — kung kusang-loob mo lamang itong ibinigay. Ginagamit lamang para sa 2FA recovery at komunikasyong may kinalaman sa account. Hindi kailanman ginagamit para sa marketing o ibinabahagi sa third party.</span>
+f7f21e37	<span><strong>Impormasyon sa pagbili / transaksyon</strong> — kinokolekta sa pamamagitan ng CraftingStore, PayPal, at/o Stripe kapag bumibili ka ng rank o perk. Hindi namin iniimbak ang buong detalye ng payment card; lahat ng sensitibong pagproseso ay hawak ng mga provider na ito.</span>
+bf212ba1	<span><strong>Mga game log</strong> — karaniwang server log, kabilang ang mga chat message, command, at huling naitalang coordinates ng mga manlalaro. Ginagamit para sa pamamahala ng server at imbestigasyon sa bihirang mga alitan.</span>
+a314c784	Ang hindi namin kinokolekta
+3e6e104f	IP address ng mga manlalaro sa mga log o database.
+ea297955	Anumang personal na pagkakakilanlan bukod sa mga nakalista sa itaas.
+043e917f	Data ng lokasyon, browsing history, impormasyon ng device, o analytics tracking na walang kaugnayan sa pangunahing function ng server.
+a863a678	Privacy ng mga bata (pagsunod sa COPPA)
+5042db41	Hindi namin sinasadyang kolektahin ang personal na impormasyon ng mga batang wala pang 13 taong gulang. Hindi namin idinidirekta ang 8b8t o anumang kaugnay na serbisyo sa mga batang wala pang 13 at hindi namin hinihikayat ang mga user na wala pang 13 na sumali o gumamit ng server.
+9feccd77	Limitasyon sa edad
+df989ad0	May mga mature na tema ang server at walang limitasyong asal ng manlalaro (kabilang ang griefing, PvP, at chat). Para ito sa mga manlalarong <strong>13 taong gulang pataas</strong>. Kung malaman naming nakakolekta kami ng personal na impormasyon mula sa batang wala pang 13, buburahin namin ito agad.
+aa8d1492	Paano namin ginagamit ang iyong impormasyon
+f504c174	Ginagamit lang ang iyong data para:
+57af9faa	I-authenticate ka at bigyan ng access sa 8b8t server.
+36ea6b35	Payagan ang pag-recover ng account sa email (kung ibinigay).
+33c6fe73	Iproseso ang mga donasyon at pagbili ng rank o perk.
+36a9e889	Panatilihin ang mga server log para sa maayos na operasyon, debugging, at (sa mga pambihirang kaso) imbestigasyon ng mga isyung may kinalaman sa partikular na account.
+75dff9d7	Hindi namin sinusuri, pino-profile, ibinebenta, o ibinabahagi ang iyong data para sa advertising, marketing, o anumang komersyal na layunin bukod sa pagpapatakbo ng server.
+87542713	Pagbabahagi ng data &amp; third party
+3f4b0293	Ang impormasyon sa pagbabayad ay pinoproseso ng CraftingStore, PayPal, at/o Stripe, na may kani-kaniyang patakaran sa privacy at pamantayan sa seguridad.
+6e2797c9	Hindi namin ibinabahagi ang iyong username, password hash, email, o mga log sa anumang ibang third party maliban kung hinihingi ng batas.
+7f4c555e	Pakikipagtulungan sa awtoridad
+b932cb33	Ibubunyag lamang namin ang data ng user sa awtoridad o pamahalaan batay sa <strong style="color: #d4d4d8;">balidong utos ng korte na pinirmahan ng hukom</strong> o maayos na inilabas na subpoena. Hindi namin susundin ang mga impormal na kahilingan, utos na walang judicial oversight, o hinihingi ng mga hindi hudisyal na entity.
+d2c26cda	Tumutugon lamang kami sa mga balidong legal na kahilingan mula sa <strong style="color: #d4d4d8;">awtoridad ng Estados Unidos o Canada</strong>. Ang mga kahilingan mula sa ibang hurisdiksyon ay karaniwang hindi susundin maliban kung may kasamang naaangkop na proseso ng MLAT o katumbas na internasyonal na legal na obligasyon.
+3a23a632	Mahigpit na lilimitahan ang anumang pagbubunyag sa kung ano lamang ang hinihingi ng batas, at magbibigay lamang kami ng data kapag may batayan ang inaakusang paglabag sa batas at natutugunan ng kahilingan ang lahat ng kinakailangan para sa legal na bisa.
+57758b19	Ang iyong mga karapatan &amp; GDPR
+21ccfb2f	Pinapatakbo ang 8b8t ng isang kumpanyang Canadian (XERA INC) at hindi partikular na nakatuon o nag-aalok ng serbisyo sa mga indibidwal sa European Union sa paraang lilikha ng malawak na obligasyon sa ilalim ng GDPR. Hindi namin sinusunod ang mga kahilingan ng data subject sa ilalim ng GDPR (gaya ng mga kahilingan para sa access, pagbura, o portability). Babalewalain ang mga ganitong kahilingan.
+f25ce1b8	Seguridad
+76ef9ae1	Gumagawa kami ng makatwirang hakbang para protektahan ang kaunting data na aming iniimbak, kabilang ang encryption at hashing ng password, ligtas na database practice, at tuloy-tuloy na pagbabantay sa mga vulnerability.
+c4aa1d20	Walang garantiya
+bbb2a366	Walang sistemang 100% ligtas — lalo na sa isang anarchy environment kung saan karaniwan ang mga pag-atake. Patuloy naming pinapabuti ang proteksyon, kabilang ang DDoS mitigation at pagpapatibay ng network.
+9ad0ccff	Makipag-ugnayan
+1d43a49b	Kung may tanong ka tungkol sa Patakaran sa Privacy na ito o sa aming mga gawi sa data:
+5c0777d0	Mga tanong tungkol sa 8b8t server
+e505b277	Mga usaping legal &amp; awtoridad
+2309ca53	Mga usaping pang-kumpanya ng XERA INC
+f0b135e8	Sa paggamit ng 8b8t, kinikilala mong nabasa at naunawaan mo ang Patakaran sa Privacy na ito.
+7bc83d70	Stats - 8b8t
+36b0c709	Live na stats ng 8b8t Minecraft anarchy server. Bilang ng manlalaro, laki ng mapa, at performance.
+7fe93575	8b8t / index ng server
+7c76dbd8	Stats ng manlalaro
+01821525	Isang live na talaan ng mga nag-iiwan ng marka.
+142a2586	manlalaro ang online
+7def48ae	Mag-type ng username...
+bce06414	Hanapin
+aa72b6c5	Kasalukuyang nangunguna
+fd509aac	Sa mga numero.
+045ec7f4	Limang nangungunang manlalaro sa bawat kategorya, ina-update mula sa live na data ng server.
+b52b36b7	Bumalik
+8f57bd61	Skin
+43a1c626	Sumali
+56462f81	Huling nakita
+4b11e02d	kills
+cbd430d0	deaths
+9ec34025	Kills
+41cd883d	Deaths
+72a1cbee	Mga mob na napatay
+25fa47c8	Playtime
+5d37818b	Mga block na nasira
+05121fdd	TNT na nagamit
+e3a49a26	Obsidian na namina
+2bd8474b	Netherite block na namina
+08a3c8a4	Elytra na nagamit
+da15390b	Totem na nagamit
+61a66ec4	Mga palasong naipana
+d9dd45ad	Distansyang nalakbay
+4193b1c1	Nilo-load ang data ng manlalaro...
+7f2f6a15	Error
+bee54c9c	May nangyaring mali.
+7c2c63c4	Bumalik sa leaderboard
+0c110c6b	Legacy Console Edition - 8b8t Anarchy
+f9dfa748	Impormasyon tungkol sa suporta para sa 8b8t Legacy Console Edition.
+dedc5add	Tanawin ng 8b8t LCE
+391596a8	Purong vanilla na anarkiya sa na-leak na Legacy Console Edition. Ang orihinal na karanasan, tumatakbo gaya ng nararapat.
+3c9f0f6f	Tumatakbo ang 8b8t Legacy Console Edition (LCE) sa na-leak na source code ng Minecraft Legacy Console Edition. Vanilla, walang binago. At talagang walang kahit isang patakaran.
+123a7f2f	Platform
+2da600bf	Bersyon
+11f51070	IP address
+bae7d5be	Status
+a733b809	Aktibo
+4e01055c	Edad ng mapa
+c3ba2e52	Mula 2026 (pinakamatandang LCE sa Minecraft)
+9424db05	Game mode
+9c653c1f	Purong vanilla
+fc338f87	Mga katangian
+a8e77c8f	4J Studios engine
+20d3c13b	Tumatakbo sa parehong 4J Studios engine na ginamit ng mga console. Ito ang orihinal at pinakamahusay na Minecraft na nagawa kailanman.
+bef0ad97	Walang plugin, walang convenience patch. Ito ang LCE bilang ganap na vanilla na survival anarchy.
+bfd58ee3	Komunidad
+8b1dc6ac	Kami ang kauna-unahang LCE server. Kami ang pinakamatandang Legacy Console Edition server sa Minecraft.
+5b035734	Walang patakaran
+8aa3d879	Talagang walang patakaran, parehong pilosopiya ng pangunahing server, pero mas kaunti pa ang limitasyon sa malayang pananalita.
+959da975	Paano kumonekta
+bbbe7586	<strong>Console:</strong> buksan ang multiplayer menu sa Legacy Console Edition at ilagay ang server IP na <code>lce.8b8t.me</code> para kumonekta.
+d72c79be	Ikaw mismo ang mag-build
+47464f8f	Nakabatay ang LCE sa na-leak na source code ng Minecraft Legacy Console Edition, na kino-compile mula sa <a href="https://github.com/MCLCE/MinecraftConsoles" target="_blank">MinecraftConsoles repository</a>. Puwede mo itong i-build mismo gamit ang Visual Studio.
+6bac23c6	Hakbang 1
+4d23a9b0	I-clone ang repository
+aefbadf9	Hakbang 2
+01ef6f07	I-install ang Visual Studio 2022
+27030a62	Hakbang 3
+a3ec3892	Buksan ang MinecraftConsoles.sln
+94a57066	Hakbang 4
+286cb5c4	I-build &amp; patakbuhin (Debug / Windows64)
+a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f0a; margin-right: 10px;"></i>Mga tala sa pag-build</strong>
+0888c246	Itakda ang <code>Minecraft.Client</code> bilang startup project at piliin ang <strong>Windows64</strong> bilang target. Gamitin ang Debug mode — may mga kilalang bug sa pag-render ang Release. Hindi pa nasusubukan ang mga build para sa ibang platform at malamang hindi gumana.
+54b85996	May tanong tungkol sa LCE o kailangan ng tulong sa pagkonekta?
+2b920b84	Makipag-ugnayan sa amin sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
+70f8bb9a	Home
+2ced57f1	Chat
+6b21fb79	Tungkol
+be763e9a	Stats
+45e5f3f7	Mga command
+55de8870	Tindahan
+64f87291	Bumoto
+0b9d2b23	Blog
+a55a275a	Tuntunin
+edbea9ff	Telegram
+56b71e89	Mga video
+04b7ac08	Bumoto para sa server
+cb0cb170	Server
+530c3779	Tracking site
+fd709421	Status ng server
+58985bf3	Legal at suporta
+265b513a	Pinapatakbo ng XERA INC
+89b86ab0	Wika
+842d6794	Nilo-load ang pinakabagong balita…
+c2636192	Wala pang blog post.
+983f0706	Post na walang pamagat
+f956c385	Basahin ang pinakabagong update.
+852b438f	Basahin
+2bf93931	min basahin
+f0fd45f9	Hindi ma-load ang pinakabagong balita.
+1015609a	Nakopya ang IP:
+87f91aab	Patas na laro
+6317149c	May sarili kaming anti-cheat na idinisenyo para sa anarchy gameplay. Walang generic at pangit na AC gaya ng NCP o Grim na sumisira sa karanasan.
+e07d002f	Ebolusyon ng labanan
+b9325bb8	Mayroon kaming multitasking at spear PvP meta. Vanilla ang crystal PvP, pero ang sibat na pinagsama sa elytrafly ay nagbibigay ng bentahe sa ere.
+e04c712a	Gameplay
+0407c16e	20+ custom na command
+f7192e3a	Mayroon kaming dose-dosenang command na lubos na nagpapadali sa laro. Ginawa para hindi gaanong nakakapagod ang server.
+c76d1807	Mga update
+b14d707c	Pinakabagong bersyon ng Minecraft
+68ab77cd	Lagi kaming updated. Inirerekomenda ang bersyon 26.2 para magamit mo ang pinakabagong mga block at feature.
+bbe179ea	Mga mob na napatay
+23536397	Hindi nahanap ang manlalaro
+ff6c8540	Walang naitalang stats ang manlalarong ito o hindi pa siya kailanman sumali sa 8b8t.
+aca851b5	Error sa koneksyon
+58c00584	Hindi maabot ang stats server. Subukang muli maya-maya.
+2912fa5e	manlalaro
+af1b1335	hindi available ang status
+ae400f3f	Top 5 manlalaro
+2c9c1f79	Hindi available
+bc7819b3	Hindi alam
+abf51a07	Ibinibigay ang salin na ito para sa kaginhawahan. Kung may anumang pagkakaiba, ang <a href="__EN__">bersyong Ingles</a> lamang ang may bisa.

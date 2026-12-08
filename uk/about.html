@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про сервер — 8b8t Анархія</title>
+    <meta name="description" content="Дізнайся про 8b8t — найстаріший не-ванільний анархічний сервер виживання Minecraft. Заснований 2016 року, без вайпів і з величезним масштабом.">
+    <meta name="keywords" content="Minecraft, anarchy server, 8b8t, anarchy Minecraft, survival multiplayer, no reset, 2016">
+    <meta name="author" content="8b8t Network">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Про сервер — 8b8t Анархія">
+    <meta property="og:description" content="Дізнайся про 8b8t — найстаріший не-ванільний анархічний сервер виживання Minecraft. Заснований 2016 року, без вайпів і з величезним масштабом.">
+    <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta property="og:url" content="https://8b8t.com/uk/about.html">
+    <meta property="og:site_name" content="8b8t Anarchy">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Про сервер — 8b8t Анархія">
+    <meta name="twitter:description" content="Дізнайся про 8b8t — найстаріший не-ванільний анархічний сервер виживання Minecraft. Заснований 2016 року, без вайпів і з величезним масштабом.">
+    <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta name="twitter:site" content="@8b8t">
+    <link rel="canonical" href="https://8b8t.com/uk/about.html">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/font_awesome.css">
+    <link rel="stylesheet" href="../assets/style.css?v=20261207-lang">
+    <style>
+        :root { --blue: #4ca3ff; --line: rgba(255,255,255,.14); --muted: #96969d; }
+        .about-page { background: #080808; min-height: 100vh; font-family: 'Inter', sans-serif; }
+        .about-container { max-width: 1180px; margin: 0 auto; padding: 0 30px; }
+        .about-hero { position: relative; min-height: 480px; display: flex; align-items: flex-end; padding: 80px 0 108px; overflow: hidden; border-bottom: 1px solid var(--line); }
+        .about-hero-bg { position: absolute; inset: 0; background: url('../assets/renders/2025-12-29_04.47.35.png') center 42% / cover; opacity: .45; filter: grayscale(100%) contrast(1.15); }
+        .about-hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, #080808 0%, rgba(8,8,8,.78) 40%, rgba(8,8,8,.12) 100%), linear-gradient(0deg, #080808 0%, transparent 55%); }
+        .about-hero-content { position: relative; z-index: 1; width: min(100%, 1180px); margin: 0 auto; padding: 0 30px; animation: none; }
+        .hero-kicker, .section-kicker, .about-hw-label, .about-tl-year { color: var(--blue); font: 700 11px/1.2 'SFMono-Regular', Consolas, monospace; letter-spacing: .1em; text-transform: uppercase; }
+        .about-hero h1 { max-width: 780px; margin: 15px 0 18px; color: #f4f4f1; font-size: clamp(58px, 9vw, 116px); font-weight: 800; letter-spacing: -.075em; line-height: .88; }
+        .about-hero-content > p { max-width: 500px; color: #cacac5; font-size: 18px; line-height: 1.5; }
+        .about-section { padding: 64px 0; }
+        #philosophy { padding: 58px 0 38px; background: #080808; }
+        .about-phil { display: flex; flex-direction: column; gap: 14px; }
+        .about-phil h2 { margin: 0; color: #f0f0ed; font-size: clamp(25px,2.5vw,31px); font-weight: 700; letter-spacing: -.04em; line-height: 1.15; }
+        .about-phil > p { margin: 0; max-width: 680px; color: #9b9ba0; font-size: 15px; line-height: 1.7; }
+        .about-phil > p strong { color: #e8e8e5; font-weight: 500; }
+        .about-phil-line { width: 34px; height: 2px; border-radius: 2px; background: rgba(41,151,255,.38); }
+        #overview { padding: 0 0 34px; background: #080808; }
+        .about-overview { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid rgba(255,255,255,.11); border-left: 1px solid rgba(255,255,255,.11); background: #0a0a0b; }
+        .about-stat-card { min-height: 108px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; border-right: 1px solid rgba(255,255,255,.11); border-bottom: 1px solid rgba(255,255,255,.11); text-align: center; }
+        .about-stat-number { color: #e8e8e5; font-size: clamp(23px,2.5vw,29px); font-weight: 700; letter-spacing: -.035em; line-height: 1; }
+        .about-stat-number.blue { color: var(--blue); }
+        .about-stat-label { margin-top: 6px; color: #89898e; font-size: 10px; font-weight: 600; letter-spacing: .055em; text-transform: uppercase; }
+        .about-stat-sub { margin-top: 3px; color: #626267; font-size: 11px; }
+        #history { padding-top: 56px; }
+        .about-section-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 44px; align-items: end; }
+        .about-section-heading h2 { margin: 0; color: #f5f5f1; font-size: clamp(33px, 4vw, 52px); font-weight: 700; letter-spacing: -.055em; line-height: 1; }
+        .about-section-heading p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
+        .about-timeline { border-top: 1px solid var(--line); }
+        .about-tl-item { display: grid; grid-template-columns: 120px 1fr 1.2fr; column-gap: 26px; min-height: 136px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+        .about-tl-year { padding: 4px 0 0 22px; color: var(--blue); }
+        .about-tl-dot { display: none; }
+        .about-tl-content { display: contents; }
+        .about-tl-content h4 { margin: 0; color: #f2f2ee; font-size: 22px; letter-spacing: -.035em; }
+        .about-tl-content p { max-width: 460px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+        .about-section-heading .about-tech-note { max-width: 560px; margin: 0; color: #b0b0ae; font-size: 16px; line-height: 1.75; }
+        .about-tech-note strong { color: #f2f2ee; }
+        .about-hw-grid { display: grid; grid-template-columns: repeat(4,1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+        .about-hw-item { min-height: 185px; padding: 25px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+        .about-hw-icon { color: var(--blue); font-size: 19px; margin-bottom: 35px; }
+        .about-hw-label { color: var(--muted); margin-bottom: 8px; }
+        .about-hw-value { color: #f2f2ee; font-size: 15px; font-weight: 600; line-height: 1.45; }
+        .about-faq { border-top: 1px solid var(--line); }
+        .about-faq-item { border-bottom: 1px solid var(--line); }
+        .about-faq-q { display: flex; justify-content: space-between; gap: 30px; padding: 22px 0; color: #ecece9; cursor: pointer; font-size: 17px; font-weight: 600; }
+        .about-faq-q i { color: var(--blue); font-size: 13px; }
+        .about-faq-item.active .about-faq-q i { transform: rotate(180deg); }
+        .about-faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .24s ease; }
+        .about-faq-item.active .about-faq-a { grid-template-rows: 1fr; }
+        .about-faq-a-inner { min-height: 0; max-width: 700px; overflow: hidden; padding: 0; color: var(--muted); font-size: 14px; line-height: 1.7; transition: padding .24s ease; }
+        .about-faq-item.active .about-faq-a-inner { padding-bottom: 22px; }
+        .about-faq-a-inner a, .about-contact a { color: var(--blue); text-decoration: none; }
+        .about-faq-a-inner strong { color: #eee; }
+        .about-contact { margin-top: 96px; padding-top: 26px; border-top: 1px solid var(--line); }
+        .about-contact p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+        .about-hw-item, .about-hw-item:hover { transition: none; transform: none; background: transparent; border-color: var(--line); }
+        @media (max-width: 520px) { .about-stat-card { min-height: 88px; padding: 15px 5px; } .about-stat-number { font-size: 21px; } .about-stat-label { font-size: 8px; } .about-stat-sub { display: none; } }
+        @media (max-width: 720px) { .about-container,.about-hero-content { padding: 0 20px; } .about-hero { min-height: 430px; padding: 60px 0 48px; } .about-hero h1 { font-size: 60px; } #overview { padding: 0 0 30px; } .about-section-heading { grid-template-columns: 1fr; gap: 24px; } .about-section { padding: 64px 0; } #philosophy { padding: 46px 0 32px; } #history { padding-top: 48px; } .about-tl-item { grid-template-columns: 74px 1fr; gap: 10px; min-height: 0; } .about-tl-content p { grid-column: 2; } .about-section-heading .about-tech-note { max-width: none; } .about-hw-grid { grid-template-columns: repeat(2,1fr); } }
+    </style>
+    <!-- i18n:alternates (generated by i18n/build.py) -->
+    <link rel="alternate" hreflang="x-default" href="https://8b8t.com/about.html">
+    <link rel="alternate" hreflang="en" href="https://8b8t.com/about.html">
+    <link rel="alternate" hreflang="ar" href="https://8b8t.com/ar/about.html">
+    <link rel="alternate" hreflang="bn" href="https://8b8t.com/bn/about.html">
+    <link rel="alternate" hreflang="cs" href="https://8b8t.com/cs/about.html">
+    <link rel="alternate" hreflang="de" href="https://8b8t.com/de/about.html">
+    <link rel="alternate" hreflang="es" href="https://8b8t.com/es/about.html">
+    <link rel="alternate" hreflang="fa" href="https://8b8t.com/fa/about.html">
+    <link rel="alternate" hreflang="fil" href="https://8b8t.com/fil/about.html">
+    <link rel="alternate" hreflang="fr" href="https://8b8t.com/fr/about.html">
+    <link rel="alternate" hreflang="he" href="https://8b8t.com/he/about.html">
+    <link rel="alternate" hreflang="hi" href="https://8b8t.com/hi/about.html">
+    <link rel="alternate" hreflang="id" href="https://8b8t.com/id/about.html">
+    <link rel="alternate" hreflang="it" href="https://8b8t.com/it/about.html">
+    <link rel="alternate" hreflang="ja" href="https://8b8t.com/ja/about.html">
+    <link rel="alternate" hreflang="ko" href="https://8b8t.com/ko/about.html">
+    <link rel="alternate" hreflang="ms" href="https://8b8t.com/ms/about.html">
+    <link rel="alternate" hreflang="nl" href="https://8b8t.com/nl/about.html">
+    <link rel="alternate" hreflang="pl" href="https://8b8t.com/pl/about.html">
+    <link rel="alternate" hreflang="pt" href="https://8b8t.com/pt/about.html">
+    <link rel="alternate" hreflang="ru" href="https://8b8t.com/ru/about.html">
+    <link rel="alternate" hreflang="th" href="https://8b8t.com/th/about.html">
+    <link rel="alternate" hreflang="tr" href="https://8b8t.com/tr/about.html">
+    <link rel="alternate" hreflang="uk" href="https://8b8t.com/uk/about.html">
+    <link rel="alternate" hreflang="ur" href="https://8b8t.com/ur/about.html">
+    <link rel="alternate" hreflang="vi" href="https://8b8t.com/vi/about.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://8b8t.com/zh/about.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://8b8t.com/zh-tw/about.html">
+    <!-- /i18n:alternates -->
+</head>
+
+<body class="about-page">
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="about-hero">
+            <div class="about-hero-bg"></div>
+            <div class="about-hero-overlay"></div>
+            <div class="about-hero-content">
+                <span class="hero-kicker">Постійний сервер виживання · З 2016 року</span>
+                <h1>Про 8b8t</h1>
+                <p>Найстаріший не-ванільний сервер виживання. Світ, повністю написаний його гравцями.</p>
+            </div>
+        </section>
+
+        <section class="about-section" id="philosophy">
+            <div class="about-container">
+                <div class="about-phil">
+                    <h2>Створений, щоб пережити час.</h2>
+                    <div class="about-phil-line"></div>
+                    <p>8b8t працює за <strong>мінімального втручання адміністрації</strong>, дозволяючи світу розвиватися завдяки діям гравців. Гру ведуть гравці, обмежень мало — постійний світ, який спільнота формує з часом.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="overview">
+            <div class="about-container">
+                <div class="about-overview">
+                    <div class="about-stat-card">
+                        <div class="about-stat-number">2016</div>
+                        <div class="about-stat-label">Онлайн з</div>
+                        <div class="about-stat-sub">Десять років роботи</div>
+                    </div>
+                    <div class="about-stat-card">
+                        <div class="about-stat-number blue">456K</div>
+                        <div class="about-stat-label">Унікальних гравців</div>
+                        <div class="about-stat-sub">І це не межа</div>
+                    </div>
+                    <div class="about-stat-card">
+                        <div class="about-stat-number">2020</div>
+                        <div class="about-stat-label">Поточна мапа</div>
+                        <div class="about-stat-sub">Незмінна з 18 серпня</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="history">
+            <div class="about-container">
+                <div class="about-section-heading">
+                    <h2>Один світ.<br>Кілька епох.</h2>
+                    <p>Десять років виживання, три назви, одна суть.</p>
+                </div>
+
+                <div class="about-timeline">
+                    <div class="about-tl-item">
+                        <div class="about-tl-year">2016</div>
+                        <div class="about-tl-dot"></div>
+                        <div class="about-tl-content">
+                            <h4>Народився як 0b0t</h4>
+                            <p>Створений Leee як не-ванільна альтернатива для виживання замість 2b2t з його нескінченними чергами.</p>
+                        </div>
+                    </div>
+                    <div class="about-tl-item">
+                        <div class="about-tl-year">2019</div>
+                        <div class="about-tl-dot"></div>
+                        <div class="about-tl-content">
+                            <h4>Перейменований на 6b6t</h4>
+                            <p>Після втрати початкового домену сервер отримав нову назву. Його мапа працювала з 3 березня 2019 року до квітня 2020 року.</p>
+                        </div>
+                    </div>
+                    <div class="about-tl-item">
+                        <div class="about-tl-year">2020</div>
+                        <div class="about-tl-dot"></div>
+                        <div class="about-tl-content">
+                            <h4>Новий світ</h4>
+                            <p>Збій обладнання вивів стару мапу з ладу. Нинішній світ створено 18 серпня 2020 року — і відтоді його жодного разу не скидали.</p>
+                        </div>
+                    </div>
+                    <div class="about-tl-item now">
+                        <div class="about-tl-year">2021</div>
+                        <div class="about-tl-dot"></div>
+                        <div class="about-tl-content">
+                            <h4>8b8t сьогодні</h4>
+                            <p>Відродившись як 8b8t, сервер продовжує той самий світ — шість років історії гравців, і це не кінець.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="tech">
+            <div class="about-container">
+                <div class="about-section-heading">
+                    <h2>Під капотом</h2>
+                    <p class="about-tech-note">8b8t працює на сильно доопрацьованому <strong>форку Folia</strong> з багатопотоковою продуктивністю, недоступною звичайним серверам. Наш основний плагін, <strong>8b8tCore</strong>, — найдосконаліша система захисту від нелегальних предметів з усіх коли-небудь створених: він захищає сервер на рівні бітового потоку.</p>
+                </div>
+
+                <div class="about-hw-grid">
+                    <div class="about-hw-item">
+                        <div class="about-hw-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="about-hw-label">Процесор</div>
+                        <div class="about-hw-value">2× Intel Xeon Gold 6140</div>
+                    </div>
+                    <div class="about-hw-item">
+                        <div class="about-hw-icon"><i class="fa-solid fa-memory"></i></div>
+                        <div class="about-hw-label">Пам'ять</div>
+                        <div class="about-hw-value">256GB DDR4</div>
+                    </div>
+                    <div class="about-hw-item">
+                        <div class="about-hw-icon"><i class="fa-solid fa-hard-drive"></i></div>
+                        <div class="about-hw-label">Сховище</div>
+                        <div class="about-hw-value">14,6 ТБ корпоративних SSD у RAID 0</div>
+                    </div>
+                    <div class="about-hw-item">
+                        <div class="about-hw-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="about-hw-label">Розташування</div>
+                        <div class="about-hw-value">Едмонтон, Альберта, Канада</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="faq">
+            <div class="about-container">
+                <div class="about-section-heading">
+                    <h2>Часті запитання</h2>
+                </div>
+
+                <div class="about-faq">
+                    <div class="about-faq-item active">
+                        <div class="about-faq-q">Чи дозволені чити на 8b8t.me? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Так. Клієнтські моди/чити дозволені, але ми використовуємо античит, щоб сервер працював стабільно й менше лагав через клієнти, які використовують експлойти.</div></div>
+                    </div>
+                    <!--- 
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Why is 8b8t a cracked server? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">8b8t is a cracked server because of Mojang's EULA. We believe in player freedom, privacy and choice.</div></div>
+                    </div> -->
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Навіщо потрібні івенти з нелегальними предметами? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Івенти з нелегальними предметами — це спосіб заробити на сервері. Ми не отримуємо прибутку з нашого сервера, а наша система захисту від нелегальних предметів дає змогу відкотити предмети після івенту.</div></div>
+                    </div>
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Навіщо потрібні /homes, /tpa тощо? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Як найперший не-ванільний сервер виживання, ми спростили більшість виснажливих завдань. Більшість наших гравців віддає перевагу таким командам: з ними легше будувати величезні споруди меншою кількістю людей.</div></div>
+                    </div>
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Який сід у 8b8t? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Сід захешовано алгоритмом Blake3 Digest — односторонньою функцією, що захищає від використання рельєфу світу, як-от поворотів блоків, бедроку та ландшафту. Сіль ми тримаємо в таємниці.</div></div>
+                    </div>
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Чи можна зайти на 8b8t з Bedrock? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Так, ми підтримуємо Bedrock Edition з тією самою IP-адресою, що й Java, — <strong>8b8t.me</strong>, — та портом <strong>19132</strong>.</div></div>
+                    </div>
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Чи є альтернативні IP? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Так. Окрім <strong>8b8t.me</strong>, можна заходити через <strong>8b8t.ca</strong> або <strong>8b8t.net</strong>. Усі три ведуть на той самий сервер, і на Java, і на Bedrock, тож використовуй ту, що працює в тебе найкраще. Це наші єдині офіційні адреси.</div></div>
+                    </div>
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Як дюпати? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">Основний спосіб — <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">дюп лавою на 8b8t</a>.</div></div>
+                    </div>
+                    <div class="about-faq-item">
+                        <div class="about-faq-q">Кому належить 8b8t? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="about-faq-a"><div class="about-faq-a-inner">8b8t належить невеликій команді <strong>XERA INC</strong>, яка ним і керує. Пиши нам на <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.</div></div>
+                    </div>
+                </div>
+
+                <div class="about-contact" id="contact">
+                    <p>Сервером керує й володіє XERA INC. Пиши нам на <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> або приєднуйся до <a href="http://telegram.8b8t.me/">сервера в Telegram</a>.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>window.I18N = {"lang": "uk", "locale": "uk-UA", "strings": {"Home": "Головна", "Chat": "Чат", "About": "Про сервер", "Stats": "Статистика", "Commands": "Команди", "Shop": "Магазин", "Vote": "Голосувати", "Blog": "Блог", "Terms": "Умови", "Community": "Спільнота", "Telegram": "Telegram", "Videos": "Відео", "Vote for Server": "Голосувати за сервер", "Server": "Сервер", "Track Site": "Сайт відстеження", "Server Status": "Статус сервера", "Legal & Support": "Право та підтримка", "Terms of Service": "Умови використання", "Privacy Policy": "Політика конфіденційності", "Contact Us": "Зв'язатися з нами", "Operated by XERA INC": "Керує XERA INC", "Language": "Мова", "Loading the latest news…": "Завантажуємо останні новини…", "No blog posts are available.": "Дописів у блозі поки немає.", "Untitled post": "Допис без назви", "Read the latest update.": "Читай останнє оновлення.", "Read": "Читати", "min read": "хв читання", "Unable to load the latest news.": "Не вдалося завантажити останні новини.", "Copied IP:": "IP скопійовано:", "World Generation": "Генерація світу", "Secure Seed Technology": "Технологія захищеного сіда", "The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.": "Світ унікальний, і його неможливо зламати. Власна генерація світу забезпечує чесне дослідження для всіх.", "Fair Play": "Чесна гра", "Custom Anti-Cheat": "Власний античит", "We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.": "У нас власний античит, створений спеціально для анархії. Жодних універсальних жахливих античитів на кшталт NCP чи Grim, які псують гру.", "Combat Evolved": "Еволюція бою", "Spear PvP Meta": "Мета PvP зі списом", "We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.": "У нас є мультитаскінг і мета PvP зі списом. Кристальне PvP — ванільне, а списи в парі з elytrafly дають перевагу в повітрі.", "Gameplay": "Геймплей", "20+ Custom Commands": "20+ власних команд", "We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.": "У нас десятки команд, які значно спрощують життя. Вони створені, щоб гра на сервері була менш виснажливою.", "Updates": "Оновлення", "Latest Minecraft Version": "Остання версія Minecraft", "We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.": "Ми завжди актуальні. Рекомендується версія 26.2, щоб користуватися найновішими блоками та функціями.", "Kills": "Вбивства", "Deaths": "Смерті", "Mob Kills": "Убито мобів", "Time Played": "Час у грі", "Blocks Broken": "Зламано блоків", "TNT Used": "Використано динаміту", "Obsidian Mined": "Видобуто обсидіану", "Netherite Blocks Mined": "Видобуто незеритових блоків", "Player Not Found": "Гравця не знайдено", "This player has no recorded stats or has never joined 8b8t.": "У цього гравця немає збереженої статистики, або він ніколи не заходив на 8b8t.", "Connection Error": "Помилка з'єднання", "Unable to reach the stats server. Try again in a moment.": "Не вдалося зв'язатися із сервером статистики. Спробуй ще раз трохи згодом.", "players": "гравців", "players online": "гравців онлайн", "status unavailable": "статус недоступний", "Top 5 players": "Топ-5 гравців", "Unavailable": "Недоступно", "Unknown": "Невідомо", "This translation is provided for convenience. If anything differs, the <a href=\"__EN__\">English version<\/a> is the only binding one.": "Цей переклад наведено для зручності. У разі розбіжностей юридичну силу має лише <a href=\"__EN__\">англійська версія<\/a>."}};</script>
+<script src="../assets/components.js?v=20261207-lang"></script>
+    <script src="../assets/script.js?v=20261207-lang"></script>
+    <script>
+        document.querySelectorAll('.about-faq-q').forEach(q => {
+            q.addEventListener('click', () => {
+                q.parentElement.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

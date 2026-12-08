@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité - 8b8t Anarchie</title>
+    <meta name="description" content="Politique de confidentialité du serveur Minecraft anarchique 8b8t.">
+    <meta name="keywords" content="Minecraft, anarchy server, 8b8t, anarchy Minecraft, survival multiplayer, no reset, 2016">
+    <meta name="author" content="8b8t Network">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Politique de confidentialité - 8b8t Anarchie">
+    <meta property="og:description" content="Politique de confidentialité du serveur Minecraft anarchique 8b8t.">
+    <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta property="og:url" content="https://8b8t.com/fr/privacy.html">
+    <meta property="og:site_name" content="8b8t Anarchy">
+    <meta property="og:locale" content="fr_FR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Politique de confidentialité - 8b8t Anarchie">
+    <meta name="twitter:description" content="Politique de confidentialité du serveur Minecraft anarchique 8b8t.">
+    <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta name="twitter:site" content="@8b8t">
+    <link rel="canonical" href="https://8b8t.com/fr/privacy.html">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="stylesheet" href="../assets/font_awesome.css">
+    <link rel="stylesheet" href="../assets/style.css?v=20261207-lang">
+    <style>
+        .pp-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .pp-meta {
+            font-size: 13px;
+            color: #52525b;
+            margin-bottom: 8px;
+        }
+
+        .pp-card {
+            background: #111113;
+            border: 1px solid #1e1e22;
+            border-radius: 12px;
+            padding: 28px 32px;
+        }
+
+        .pp-card-warn {
+            background: rgba(255, 69, 69, 0.07);
+            border: 1px solid rgba(255, 69, 69, 0.18);
+            border-left: 3px solid #ff4545;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card-note {
+            background: rgba(89, 125, 216, 0.07);
+            border: 1px solid rgba(71, 108, 255, 0.15);
+            border-left: 3px solid #2cabc7;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card h2 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #f4f4f5;
+            margin-bottom: 14px;
+            letter-spacing: -0.01em;
+        }
+
+        .pp-card-warn h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #ff4545;
+            margin-bottom: 10px;
+        }
+
+        .pp-card-note h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #2aa3d6;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p,
+        .pp-card-warn p,
+        .pp-card-note p {
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p:last-child,
+        .pp-card-warn p:last-child,
+        .pp-card-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .pp-card-warn p { color: #ffffff; }
+        .pp-card-note p { color: #ffffff; }
+
+        .pp-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pp-list li {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.7;
+        }
+
+        .pp-list li::before {
+            content: '—';
+            color: #3f3f46;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .pp-list li strong {
+            color: #d4d4d8;
+            font-weight: 500;
+        }
+
+        .pp-divider {
+            height: 1px;
+            background: #1e1e22;
+            margin: 4px 0;
+        }
+
+        .pp-contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .pp-contact-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            background: #0a0a0b;
+            border: 1px solid #1e1e22;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: border-color 0.15s;
+        }
+
+        .pp-contact-row:hover { border-color: #2e2e35; }
+
+        .pp-contact-row .label {
+            font-size: 11px;
+            color: #60a5fa;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            min-width: 180px;
+        }
+
+        .pp-contact-row .addr {
+            font-size: 13px;
+            color: #187a9d;
+            font-family: monospace;
+        }
+
+        @media (max-width: 560px) {
+            .pp-contact-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+            .pp-contact-row .label { min-width: 0; }
+            .pp-contact-row .addr { overflow-wrap: anywhere; }
+        }
+
+        .pp-footer-note {
+            font-size: 13px;
+            color: #52525b;
+            text-align: center;
+            padding: 24px 0 0;
+            line-height: 1.7;
+        }
+    </style>
+    <!-- i18n:alternates (generated by i18n/build.py) -->
+    <link rel="alternate" hreflang="x-default" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="ar" href="https://8b8t.com/ar/privacy.html">
+    <link rel="alternate" hreflang="bn" href="https://8b8t.com/bn/privacy.html">
+    <link rel="alternate" hreflang="cs" href="https://8b8t.com/cs/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://8b8t.com/de/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://8b8t.com/es/privacy.html">
+    <link rel="alternate" hreflang="fa" href="https://8b8t.com/fa/privacy.html">
+    <link rel="alternate" hreflang="fil" href="https://8b8t.com/fil/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://8b8t.com/fr/privacy.html">
+    <link rel="alternate" hreflang="he" href="https://8b8t.com/he/privacy.html">
+    <link rel="alternate" hreflang="hi" href="https://8b8t.com/hi/privacy.html">
+    <link rel="alternate" hreflang="id" href="https://8b8t.com/id/privacy.html">
+    <link rel="alternate" hreflang="it" href="https://8b8t.com/it/privacy.html">
+    <link rel="alternate" hreflang="ja" href="https://8b8t.com/ja/privacy.html">
+    <link rel="alternate" hreflang="ko" href="https://8b8t.com/ko/privacy.html">
+    <link rel="alternate" hreflang="ms" href="https://8b8t.com/ms/privacy.html">
+    <link rel="alternate" hreflang="nl" href="https://8b8t.com/nl/privacy.html">
+    <link rel="alternate" hreflang="pl" href="https://8b8t.com/pl/privacy.html">
+    <link rel="alternate" hreflang="pt" href="https://8b8t.com/pt/privacy.html">
+    <link rel="alternate" hreflang="ru" href="https://8b8t.com/ru/privacy.html">
+    <link rel="alternate" hreflang="th" href="https://8b8t.com/th/privacy.html">
+    <link rel="alternate" hreflang="tr" href="https://8b8t.com/tr/privacy.html">
+    <link rel="alternate" hreflang="uk" href="https://8b8t.com/uk/privacy.html">
+    <link rel="alternate" hreflang="ur" href="https://8b8t.com/ur/privacy.html">
+    <link rel="alternate" hreflang="vi" href="https://8b8t.com/vi/privacy.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://8b8t.com/zh/privacy.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://8b8t.com/zh-tw/privacy.html">
+    <!-- /i18n:alternates -->
+</head>
+<body>
+    
+    <div id="header-placeholder"></div>
+    <main class="about-page-main">
+
+        <section class="about-hero outer">
+            <div class="about-hero-bg">
+                <picture>
+                    <source srcset="../assets/renders/2025-12-29_03.27.19.avif" type="image/avif">
+                    <img src="../assets/renders/2025-12-29_03.27.19.png" alt="Paysage de 8b8t">
+                </picture>
+                <div class="about-hero-overlay"></div>
+            </div>
+            <div class="inner about-hero-container">
+                <div class="about-hero-content">
+                    <span class="hero-badge">Mentions légales</span>
+                    <h1 class="about-hero-title">Politique de confidentialité</h1>
+                    <p class="about-hero-subtitle">Comment XERA INC traite tes informations quand tu utilises les services de 8b8t.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="clean-content-section outer" id="more">
+            <div class="inner">
+                <div class="pp-wrap">
+
+                    <p class="pp-meta">Date d'entrée en vigueur : 21 février 2026 &nbsp;·&nbsp; Exploitant : XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Canada</p>
+                <p class="pp-binding legal-binding">Cette traduction est fournie pour plus de commodité. En cas de différence, seule la <a href="../privacy.html">version anglaise</a> fait foi.</p>
+
+                    <!-- Overview -->
+                    <div class="pp-card">
+                        <h2>Présentation</h2>
+                        <p>8b8t est un serveur Minecraft anarchique exploité et détenu par XERA INC, une entreprise enregistrée et établie à Edmonton, en Alberta, au Canada.</p>
+                        <p>Cette politique de confidentialité explique comment nous traitons les informations lorsque tu te connectes à nos services ou que tu les utilises, notamment le serveur Minecraft 8b8t (Java et Bedrock sur <strong>8b8t.me</strong>), notre site web et les fonctionnalités associées comme la création de compte, les achats et l'authentification en jeu.</p>
+                    </div>
+
+                    <div class="pp-card-note">
+                        <h2>Notre approche</h2>
+                        <p>Nous protégeons ta vie privée dans l'esprit de notre philosophie anarchique — intervention minimale, liberté maximale — tout en sécurisant les rares données que nous collectons. Nous n'enregistrons ni ne stockons les adresses IP des joueurs dans nos journaux ou bases de données.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- What we collect -->
+                    <div class="pp-card">
+                        <h2>Informations que nous collectons</h2>
+                        <p>Nous ne collectons que le minimum de données nécessaires au fonctionnement du serveur :</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li><span><strong>Pseudo Minecraft &amp; mot de passe</strong> — Nous stockons ton pseudo et une version hachée/chiffrée de ton mot de passe, utilisée uniquement pour t'authentifier sur le serveur.</span></li>
+                            <li><span><strong>Adresse e-mail</strong> — Seulement si tu la fournis volontairement. Utilisée exclusivement pour la récupération 2FA et les communications liées au compte. Jamais utilisée pour du marketing ni partagée avec des tiers.</span></li>
+                            <li><span><strong>Informations d'achat / de transaction</strong> — Collectées via CraftingStore, PayPal et/ou Stripe lorsque tu achètes des grades ou des avantages. Nous ne stockons pas les données complètes de carte bancaire ; tout le traitement sensible est assuré par ces prestataires.</span></li>
+                            <li><span><strong>Journaux en jeu</strong> — Journaux habituels du serveur, dont les messages de chat, les commandes et les dernières coordonnées enregistrées des joueurs. Utilisés pour la gestion du serveur et, dans de rares cas de litige, pour des enquêtes.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-card">
+                        <h2>Ce que nous ne collectons pas</h2>
+                        <ul class="pp-list">
+                            <li>Les adresses IP des joueurs dans les journaux ou bases de données.</li>
+                            <li>Tout identifiant personnel au-delà de ceux listés ci-dessus.</li>
+                            <li>Les données de géolocalisation, l'historique de navigation, les informations sur l'appareil ou le suivi analytique sans rapport avec le fonctionnement principal du serveur.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Children -->
+                    <div class="pp-card">
+                        <h2>Vie privée des enfants (conformité COPPA)</h2>
+                        <p>Nous ne collectons pas sciemment d'informations personnelles auprès d'enfants de moins de 13 ans. Nous ne destinons ni 8b8t ni aucun service associé aux enfants de moins de 13 ans, et nous n'encourageons pas les utilisateurs de moins de 13 ans à rejoindre ou utiliser le serveur.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Restriction d'âge</h2>
+                        <p>Le serveur contient des thèmes destinés à un public averti et un comportement des joueurs sans restriction (dont griefing, PvP et chat). Il est destiné aux joueurs <strong>âgés de 13 ans et plus</strong>. Si nous apprenons que nous avons collecté des informations personnelles d'un enfant de moins de 13 ans, nous les supprimerons rapidement.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- How we use -->
+                    <div class="pp-card">
+                        <h2>Comment nous utilisons tes informations</h2>
+                        <p>Tes données servent uniquement à :</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li>t'authentifier et te donner accès au serveur 8b8t.</li>
+                            <li>permettre la récupération du compte par e-mail (si fourni).</li>
+                            <li>traiter les dons et les achats de grades ou d'avantages.</li>
+                            <li>conserver des journaux du serveur pour la stabilité de l'exploitation, le débogage et (dans des cas exceptionnels) l'examen de problèmes liés à un compte.</li>
+                        </ul>
+                        <p style="margin-top: 14px;">Nous n'analysons, ne profilons, ne vendons ni ne partageons tes données à des fins publicitaires, marketing ou commerciales autres que le fonctionnement du serveur.</p>
+                    </div>
+
+                    <!-- Data sharing -->
+                    <div class="pp-card">
+                        <h2>Partage des données &amp; tiers</h2>
+                        <ul class="pp-list">
+                            <li>Les données de paiement sont traitées par CraftingStore, PayPal et/ou Stripe, qui ont leurs propres politiques de confidentialité et normes de sécurité.</li>
+                            <li>Nous ne partageons ton pseudo, le hachage de ton mot de passe, ton e-mail ou les journaux avec aucun autre tiers, sauf si la loi l'exige.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Law enforcement -->
+                    <div class="pp-card">
+                        <h2>Coopération avec les forces de l'ordre</h2>
+                        <p>Nous ne communiquerons des données d'utilisateurs aux forces de l'ordre ou aux autorités publiques qu'en réponse à une <strong style="color: #d4d4d8;">décision de justice valide signée par un juge</strong> ou à une assignation dûment délivrée. Nous ne donnerons pas suite aux demandes informelles, aux mandats sans contrôle judiciaire ou aux exigences d'entités non judiciaires.</p>
+                        <p>Nous ne répondons qu'aux demandes légales valides des <strong style="color: #d4d4d8;">autorités des États-Unis ou du Canada</strong>. Les demandes d'autres juridictions ne seront généralement pas honorées, sauf si elles passent par une procédure MLAT appropriée ou une contrainte juridique internationale équivalente.</p>
+                        <p>Toute communication sera strictement limitée à ce que la loi exige, et nous ne remettrons des données que si l'infraction alléguée est étayée et que la demande remplit toutes les conditions de validité juridique.</p>
+                    </div>
+
+                    <!-- GDPR -->
+                    <div class="pp-card">
+                        <h2>Tes droits &amp; RGPD</h2>
+                        <p>8b8t est exploité par une entreprise canadienne (XERA INC) et ne cible pas spécifiquement les personnes de l'Union européenne ni ne leur propose de services d'une manière qui entraînerait des obligations étendues au titre du RGPD. Nous ne suivons pas et ne donnons pas suite aux demandes des personnes concernées au titre du RGPD (comme les demandes d'accès, d'effacement ou de portabilité). Toute demande de ce type sera ignorée.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Security -->
+                    <div class="pp-card">
+                        <h2>Sécurité</h2>
+                        <p>Nous prenons des mesures raisonnables pour sécuriser les rares données que nous détenons, notamment le chiffrement et le hachage des mots de passe, des pratiques sûres pour les bases de données et une surveillance continue des vulnérabilités.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Aucune garantie</h2>
+                        <p>Aucun système n'est sûr à 100 % — surtout dans un environnement anarchique où les attaques sont fréquentes. Nous travaillons en permanence à améliorer les protections, notamment la protection contre les DDoS et le durcissement du réseau.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Contact -->
+                    <div class="pp-card">
+                        <h2>Nous contacter</h2>
+                        <p>Si tu as des questions sur cette politique de confidentialité ou sur nos pratiques en matière de données :</p>
+                        <div class="pp-contacts">
+                            <div class="pp-contact-row">
+                                <span class="label">Questions sur le serveur 8b8t</span>
+                                <span class="addr"><a href="mailto:contact@8b8t.me">contact@8b8t.me</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">Juridique &amp; forces de l'ordre</span>
+                                <span class="addr"><a href="mailto:legal@xera.ca">legal@xera.ca</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">Questions concernant l'entreprise XERA INC</span>
+                                <span class="addr"><a href="mailto:contact@xera.ca">contact@xera.ca</a></span>
+                            </div>
+                            <p class="pp-footer-note">En utilisant 8b8t, tu reconnais avoir lu et compris cette politique de confidentialité.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                    
+                    <div id="footer-placeholder"></div>
+                        <script>window.I18N = {"lang": "fr", "locale": "fr-FR", "strings": {"Home": "Accueil", "Chat": "Chat", "About": "À propos", "Stats": "Statistiques", "Commands": "Commandes", "Shop": "Boutique", "Vote": "Voter", "Blog": "Blog", "Terms": "Conditions", "Community": "Communauté", "Telegram": "Telegram", "Videos": "Vidéos", "Vote for Server": "Voter pour le serveur", "Server": "Serveur", "Track Site": "Site de suivi", "Server Status": "État du serveur", "Legal & Support": "Juridique & assistance", "Terms of Service": "Conditions d'utilisation", "Privacy Policy": "Politique de confidentialité", "Contact Us": "Nous contacter", "Operated by XERA INC": "Exploité par XERA INC", "Language": "Langue", "Loading the latest news…": "Chargement des dernières actualités…", "No blog posts are available.": "Aucun article de blog disponible.", "Untitled post": "Article sans titre", "Read the latest update.": "Lis la dernière mise à jour.", "Read": "Lire", "min read": "min de lecture", "Unable to load the latest news.": "Impossible de charger les dernières actualités.", "Copied IP:": "IP copiée :", "World Generation": "Génération du monde", "Secure Seed Technology": "Technologie de seed sécurisée", "The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.": "Le monde est unique et impossible à cracker. Notre génération de monde personnalisée garantit une exploration équitable pour tous.", "Fair Play": "Fair-play", "Custom Anti-Cheat": "Anti-cheat maison", "We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.": "Nous avons notre propre anti-cheat conçu spécialement pour le jeu anarchique. Pas d'anti-cheats génériques et nuls comme NCP ou Grim qui gâchent l'expérience.", "Combat Evolved": "Le combat évolue", "Spear PvP Meta": "Méta PvP à la lance", "We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.": "Nous avons le multitâche et une méta PvP à la lance. Le PvP aux cristaux est vanilla, mais les lances offrent un avantage aérien supérieur combinées à l'elytrafly.", "Gameplay": "Gameplay", "20+ Custom Commands": "Plus de 20 commandes maison", "We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.": "Nous avons des dizaines de commandes qui améliorent énormément le confort de jeu. Pensées pour rendre le serveur moins fastidieux.", "Updates": "Mises à jour", "Latest Minecraft Version": "Dernière version de Minecraft", "We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.": "Nous sommes toujours à jour. La version 26.2 est recommandée pour profiter des blocs et fonctionnalités les plus récents.", "Kills": "Kills", "Deaths": "Morts", "Mob Kills": "Mobs tués", "Time Played": "Temps de jeu", "Blocks Broken": "Blocs cassés", "TNT Used": "TNT utilisée", "Obsidian Mined": "Obsidienne minée", "Netherite Blocks Mined": "Blocs de netherite minés", "Player Not Found": "Joueur introuvable", "This player has no recorded stats or has never joined 8b8t.": "Ce joueur n'a aucune statistique enregistrée ou n'a jamais rejoint 8b8t.", "Connection Error": "Erreur de connexion", "Unable to reach the stats server. Try again in a moment.": "Impossible de joindre le serveur de statistiques. Réessaie dans un instant.", "players": "joueurs", "players online": "joueurs en ligne", "status unavailable": "statut indisponible", "Top 5 players": "Top 5 des joueurs", "Unavailable": "Indisponible", "Unknown": "Inconnu", "This translation is provided for convenience. If anything differs, the <a href=\"__EN__\">English version<\/a> is the only binding one.": "Cette traduction est fournie pour plus de commodité. En cas de différence, seule la <a href=\"__EN__\">version anglaise<\/a> fait foi."}};</script>
+<script src="../assets/components.js?v=20261207-lang"></script>
+    <script src="../assets/script.js?v=20261207-lang"></script>
+                </body>
+                </html>

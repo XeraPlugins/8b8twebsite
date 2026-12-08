@@ -57,8 +57,6 @@ a.support-card:hover .support-card-arrow { color: var(--info-blue); transform: t
 
 .legal-content { max-width: 820px; }
 .legal-updated { margin: 0 0 32px; color: #6f6f75; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-.legal-binding { margin: -18px 0 32px; padding: 12px 16px; border-left: 2px solid rgba(76,163,255,.55); background: rgba(255,255,255,.03); color: #9b9ba0; font-size: 13px; line-height: 1.6; }
-.legal-binding a { color: #4ca3ff; }
 .legal-content .section-divider { display: block; margin: 48px 0 20px; padding-top: 22px; border-top: 1px solid var(--info-line); color: var(--info-text); font-size: 23px; font-weight: 700; letter-spacing: -.035em; line-height: 1.2; text-align: left; text-transform: none; }
 .legal-content .section-divider:first-of-type { margin-top: 0; }
 .legal-content .section-divider::before,.legal-content .section-divider::after { display: none; }

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zásady ochrany soukromí - 8b8t Anarchie</title>
+    <meta name="description" content="Zásady ochrany soukromí anarchického serveru Minecraftu 8b8t.">
+    <meta name="keywords" content="Minecraft, anarchy server, 8b8t, anarchy Minecraft, survival multiplayer, no reset, 2016">
+    <meta name="author" content="8b8t Network">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zásady ochrany soukromí - 8b8t Anarchie">
+    <meta property="og:description" content="Zásady ochrany soukromí anarchického serveru Minecraftu 8b8t.">
+    <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta property="og:url" content="https://8b8t.com/cs/privacy.html">
+    <meta property="og:site_name" content="8b8t Anarchy">
+    <meta property="og:locale" content="cs_CZ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zásady ochrany soukromí - 8b8t Anarchie">
+    <meta name="twitter:description" content="Zásady ochrany soukromí anarchického serveru Minecraftu 8b8t.">
+    <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta name="twitter:site" content="@8b8t">
+    <link rel="canonical" href="https://8b8t.com/cs/privacy.html">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="stylesheet" href="../assets/font_awesome.css">
+    <link rel="stylesheet" href="../assets/style.css?v=20261207-lang">
+    <style>
+        .pp-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .pp-meta {
+            font-size: 13px;
+            color: #52525b;
+            margin-bottom: 8px;
+        }
+
+        .pp-card {
+            background: #111113;
+            border: 1px solid #1e1e22;
+            border-radius: 12px;
+            padding: 28px 32px;
+        }
+
+        .pp-card-warn {
+            background: rgba(255, 69, 69, 0.07);
+            border: 1px solid rgba(255, 69, 69, 0.18);
+            border-left: 3px solid #ff4545;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card-note {
+            background: rgba(89, 125, 216, 0.07);
+            border: 1px solid rgba(71, 108, 255, 0.15);
+            border-left: 3px solid #2cabc7;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card h2 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #f4f4f5;
+            margin-bottom: 14px;
+            letter-spacing: -0.01em;
+        }
+
+        .pp-card-warn h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #ff4545;
+            margin-bottom: 10px;
+        }
+
+        .pp-card-note h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #2aa3d6;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p,
+        .pp-card-warn p,
+        .pp-card-note p {
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p:last-child,
+        .pp-card-warn p:last-child,
+        .pp-card-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .pp-card-warn p { color: #ffffff; }
+        .pp-card-note p { color: #ffffff; }
+
+        .pp-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pp-list li {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.7;
+        }
+
+        .pp-list li::before {
+            content: '—';
+            color: #3f3f46;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .pp-list li strong {
+            color: #d4d4d8;
+            font-weight: 500;
+        }
+
+        .pp-divider {
+            height: 1px;
+            background: #1e1e22;
+            margin: 4px 0;
+        }
+
+        .pp-contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .pp-contact-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            background: #0a0a0b;
+            border: 1px solid #1e1e22;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: border-color 0.15s;
+        }
+
+        .pp-contact-row:hover { border-color: #2e2e35; }
+
+        .pp-contact-row .label {
+            font-size: 11px;
+            color: #60a5fa;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            min-width: 180px;
+        }
+
+        .pp-contact-row .addr {
+            font-size: 13px;
+            color: #187a9d;
+            font-family: monospace;
+        }
+
+        @media (max-width: 560px) {
+            .pp-contact-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+            .pp-contact-row .label { min-width: 0; }
+            .pp-contact-row .addr { overflow-wrap: anywhere; }
+        }
+
+        .pp-footer-note {
+            font-size: 13px;
+            color: #52525b;
+            text-align: center;
+            padding: 24px 0 0;
+            line-height: 1.7;
+        }
+    </style>
+    <!-- i18n:alternates (generated by i18n/build.py) -->
+    <link rel="alternate" hreflang="x-default" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="ar" href="https://8b8t.com/ar/privacy.html">
+    <link rel="alternate" hreflang="bn" href="https://8b8t.com/bn/privacy.html">
+    <link rel="alternate" hreflang="cs" href="https://8b8t.com/cs/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://8b8t.com/de/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://8b8t.com/es/privacy.html">
+    <link rel="alternate" hreflang="fa" href="https://8b8t.com/fa/privacy.html">
+    <link rel="alternate" hreflang="fil" href="https://8b8t.com/fil/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://8b8t.com/fr/privacy.html">
+    <link rel="alternate" hreflang="he" href="https://8b8t.com/he/privacy.html">
+    <link rel="alternate" hreflang="hi" href="https://8b8t.com/hi/privacy.html">
+    <link rel="alternate" hreflang="id" href="https://8b8t.com/id/privacy.html">
+    <link rel="alternate" hreflang="it" href="https://8b8t.com/it/privacy.html">
+    <link rel="alternate" hreflang="ja" href="https://8b8t.com/ja/privacy.html">
+    <link rel="alternate" hreflang="ko" href="https://8b8t.com/ko/privacy.html">
+    <link rel="alternate" hreflang="ms" href="https://8b8t.com/ms/privacy.html">
+    <link rel="alternate" hreflang="nl" href="https://8b8t.com/nl/privacy.html">
+    <link rel="alternate" hreflang="pl" href="https://8b8t.com/pl/privacy.html">
+    <link rel="alternate" hreflang="pt" href="https://8b8t.com/pt/privacy.html">
+    <link rel="alternate" hreflang="ru" href="https://8b8t.com/ru/privacy.html">
+    <link rel="alternate" hreflang="th" href="https://8b8t.com/th/privacy.html">
+    <link rel="alternate" hreflang="tr" href="https://8b8t.com/tr/privacy.html">
+    <link rel="alternate" hreflang="uk" href="https://8b8t.com/uk/privacy.html">
+    <link rel="alternate" hreflang="ur" href="https://8b8t.com/ur/privacy.html">
+    <link rel="alternate" hreflang="vi" href="https://8b8t.com/vi/privacy.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://8b8t.com/zh/privacy.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://8b8t.com/zh-tw/privacy.html">
+    <!-- /i18n:alternates -->
+</head>
+<body>
+    
+    <div id="header-placeholder"></div>
+    <main class="about-page-main">
+
+        <section class="about-hero outer">
+            <div class="about-hero-bg">
+                <picture>
+                    <source srcset="../assets/renders/2025-12-29_03.27.19.avif" type="image/avif">
+                    <img src="../assets/renders/2025-12-29_03.27.19.png" alt="Krajina 8b8t">
+                </picture>
+                <div class="about-hero-overlay"></div>
+            </div>
+            <div class="inner about-hero-container">
+                <div class="about-hero-content">
+                    <span class="hero-badge">Právní informace</span>
+                    <h1 class="about-hero-title">Zásady ochrany soukromí</h1>
+                    <p class="about-hero-subtitle">Jak XERA INC nakládá s tvými údaji, když používáš služby 8b8t.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="clean-content-section outer" id="more">
+            <div class="inner">
+                <div class="pp-wrap">
+
+                    <p class="pp-meta">Datum účinnosti: 21. února 2026 &nbsp;·&nbsp; Provozovatel: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Kanada</p>
+                <p class="pp-binding legal-binding">Tento překlad je poskytnut pro pohodlí. V případě rozdílů je závazná pouze <a href="../privacy.html">anglická verze</a>.</p>
+
+                    <!-- Overview -->
+                    <div class="pp-card">
+                        <h2>Přehled</h2>
+                        <p>8b8t je anarchický server Minecraftu, který provozuje a vlastní XERA INC, společnost registrovaná a sídlící v Edmontonu v provincii Alberta v Kanadě.</p>
+                        <p>Tyto zásady ochrany soukromí vysvětlují, jak nakládáme s údaji, když se připojuješ k našim službám nebo je používáš, včetně serveru Minecraftu 8b8t (Java a Bedrock na <strong>8b8t.me</strong>), našeho webu a souvisejících funkcí, jako je registrace účtu, nákupy a ověřování ve hře.</p>
+                    </div>
+
+                    <div class="pp-card-note">
+                        <h2>Náš přístup</h2>
+                        <p>Chráníme tvé soukromí v duchu naší anarchické filozofie — minimální zásahy, maximální svoboda — a zabezpečujeme těch pár údajů, které shromažďujeme. IP adresy hráčů v žádných logech ani databázích nezaznamenáváme ani neukládáme.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- What we collect -->
+                    <div class="pp-card">
+                        <h2>Jaké údaje shromažďujeme</h2>
+                        <p>Shromažďujeme jen minimum údajů nutných k provozu serveru:</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li><span><strong>Uživatelské jméno Minecraftu &amp; heslo</strong> — ukládáme tvé uživatelské jméno a zahashovanou/zašifrovanou verzi hesla, která slouží jen k tvému ověření na serveru.</span></li>
+                            <li><span><strong>E-mailová adresa</strong> — jen pokud ji dobrovolně zadáš. Používá se výhradně k obnově 2FA a ke komunikaci ohledně účtu. Nikdy se nepoužívá k marketingu ani se nesdílí s třetími stranami.</span></li>
+                            <li><span><strong>Údaje o nákupech / transakcích</strong> — shromažďují se přes CraftingStore, PayPal a/nebo Stripe, když kupuješ ranky nebo výhody. Neukládáme úplné údaje platebních karet; veškeré citlivé zpracování zajišťují tito poskytovatelé.</span></li>
+                            <li><span><strong>Herní logy</strong> — standardní logy serveru včetně zpráv v chatu, příkazů a naposledy zaznamenaných souřadnic hráčů. Používají se ke správě serveru a ve vzácných sporech k vyšetřování.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-card">
+                        <h2>Co neshromažďujeme</h2>
+                        <ul class="pp-list">
+                            <li>IP adresy hráčů v logech ani databázích.</li>
+                            <li>Žádné osobní identifikátory nad rámec výše uvedených.</li>
+                            <li>Údaje o poloze, historii prohlížení, informace o zařízení ani analytické sledování nesouvisející se základní funkcí serveru.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Children -->
+                    <div class="pp-card">
+                        <h2>Ochrana soukromí dětí (soulad s COPPA)</h2>
+                        <p>Vědomě neshromažďujeme osobní údaje dětí mladších 13 let. 8b8t ani související služby necílíme na děti mladší 13 let a nepodporujeme uživatele mladší 13 let v připojování se na server nebo jeho používání.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Věkové omezení</h2>
+                        <p>Server obsahuje témata pro starší publikum a neomezené chování hráčů (včetně griefingu, PvP a chatu). Je určen hráčům <strong>od 13 let výše</strong>. Pokud zjistíme, že jsme shromáždili osobní údaje dítěte mladšího 13 let, neprodleně je smažeme.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- How we use -->
+                    <div class="pp-card">
+                        <h2>Jak tvé údaje používáme</h2>
+                        <p>Tvé údaje používáme jen k tomu, abychom:</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li>Tě ověřili a umožnili ti přístup na server 8b8t.</li>
+                            <li>Umožnili obnovu účtu e-mailem (pokud byl zadán).</li>
+                            <li>Zpracovali dary a nákupy ranků nebo výhod.</li>
+                            <li>Vedli logy serveru kvůli stabilitě provozu, ladění a (ve výjimečných případech) vyšetřování problémů konkrétních účtů.</li>
+                        </ul>
+                        <p style="margin-top: 14px;">Tvé údaje neanalyzujeme, neprofilujeme, neprodáváme ani nesdílíme pro reklamu, marketing nebo jakékoli komerční účely mimo provoz serveru.</p>
+                    </div>
+
+                    <!-- Data sharing -->
+                    <div class="pp-card">
+                        <h2>Sdílení údajů &amp; třetí strany</h2>
+                        <ul class="pp-list">
+                            <li>Platební údaje zpracovávají CraftingStore, PayPal a/nebo Stripe, kteří mají vlastní zásady ochrany soukromí a bezpečnostní standardy.</li>
+                            <li>Tvé uživatelské jméno, hash hesla, e-mail ani logy nesdílíme s žádnými dalšími třetími stranami, pokud to nevyžaduje zákon.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Law enforcement -->
+                    <div class="pp-card">
+                        <h2>Spolupráce s orgány činnými v trestním řízení</h2>
+                        <p>Údaje uživatelů poskytneme orgánům činným v trestním řízení nebo státním orgánům pouze na základě <strong style="color: #d4d4d8;">platného soudního příkazu podepsaného soudcem</strong> nebo řádně vydaného předvolání. Nevyhovíme neformálním žádostem, příkazům bez soudního dohledu ani požadavkům nesoudních subjektů.</p>
+                        <p>Odpovídáme pouze na platné právní žádosti <strong style="color: #d4d4d8;">orgánů Spojených států nebo Kanady</strong>. Žádostem z jiných jurisdikcí zpravidla nevyhovíme, pokud nejsou doloženy odpovídajícím postupem MLAT nebo rovnocennou mezinárodní právní povinností.</p>
+                        <p>Jakékoli poskytnutí bude přísně omezeno na to, co vyžaduje zákon, a údaje předáme jen tehdy, když je údajné porušení zákona podložené a žádost splňuje všechny požadavky právní platnosti.</p>
+                    </div>
+
+                    <!-- GDPR -->
+                    <div class="pp-card">
+                        <h2>Tvá práva &amp; GDPR</h2>
+                        <p>8b8t provozuje kanadská společnost (XERA INC) a není konkrétně zaměřen na osoby v Evropské unii ani jim nenabízí služby způsobem, který by zakládal rozsáhlé povinnosti podle GDPR. Nevyhovujeme žádostem subjektů údajů podle GDPR (například o přístup, výmaz nebo přenositelnost). Takové žádosti budou ignorovány.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Security -->
+                    <div class="pp-card">
+                        <h2>Zabezpečení</h2>
+                        <p>Přijímáme přiměřená opatření k zabezpečení těch pár údajů, které uchováváme, včetně šifrování a hashování hesel, bezpečných postupů při práci s databázemi a průběžného sledování zranitelností.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Žádné záruky</h2>
+                        <p>Žádný systém není 100% bezpečný — zvlášť v anarchickém prostředí, kde jsou útoky běžné. Neustále pracujeme na lepší ochraně, včetně ochrany proti DDoS a zpevňování sítě.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Contact -->
+                    <div class="pp-card">
+                        <h2>Kontakt</h2>
+                        <p>Pokud máš dotazy k těmto zásadám ochrany soukromí nebo k našemu nakládání s údaji:</p>
+                        <div class="pp-contacts">
+                            <div class="pp-contact-row">
+                                <span class="label">Dotazy k serveru 8b8t</span>
+                                <span class="addr"><a href="mailto:contact@8b8t.me">contact@8b8t.me</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">Právní záležitosti &amp; orgány činné v trestním řízení</span>
+                                <span class="addr"><a href="mailto:legal@xera.ca">legal@xera.ca</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">Firemní záležitosti XERA INC</span>
+                                <span class="addr"><a href="mailto:contact@xera.ca">contact@xera.ca</a></span>
+                            </div>
+                            <p class="pp-footer-note">Používáním 8b8t potvrzuješ, že sis tyto zásady ochrany soukromí přečetl a porozuměl jim.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                    
+                    <div id="footer-placeholder"></div>
+                        <script>window.I18N = {"lang": "cs", "locale": "cs-CZ", "strings": {"Home": "Domů", "Chat": "Chat", "About": "O serveru", "Stats": "Statistiky", "Commands": "Příkazy", "Shop": "Obchod", "Vote": "Hlasovat", "Blog": "Blog", "Terms": "Podmínky", "Community": "Komunita", "Telegram": "Telegram", "Videos": "Videa", "Vote for Server": "Hlasovat pro server", "Server": "Server", "Track Site": "Sledovací web", "Server Status": "Stav serveru", "Legal & Support": "Právo a podpora", "Terms of Service": "Podmínky služby", "Privacy Policy": "Zásady ochrany soukromí", "Contact Us": "Kontakt", "Operated by XERA INC": "Provozuje XERA INC", "Language": "Jazyk", "Loading the latest news…": "Načítám nejnovější zprávy…", "No blog posts are available.": "Žádné příspěvky na blogu.", "Untitled post": "Příspěvek bez názvu", "Read the latest update.": "Přečti si nejnovější aktualizaci.", "Read": "Číst", "min read": "min čtení", "Unable to load the latest news.": "Nejnovější zprávy se nepodařilo načíst.", "Copied IP:": "IP zkopírována:", "World Generation": "Generování světa", "Secure Seed Technology": "Technologie zabezpečeného seedu", "The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.": "Svět je jedinečný a nejde prolomit. Vlastní generování světa zajišťuje férové objevování pro všechny.", "Fair Play": "Férová hra", "Custom Anti-Cheat": "Vlastní anti-cheat", "We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.": "Máme vlastní anti-cheat navržený speciálně pro anarchii. Žádné obecné, mizerné AC jako NCP nebo Grim, které kazí zážitek.", "Combat Evolved": "Evoluce boje", "Spear PvP Meta": "PvP meta s kopím", "We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.": "Máme multitasking a PvP metu s kopím. Crystal PvP je vanilla, ale kopí v kombinaci s elytrafly dává převahu ve vzduchu.", "Gameplay": "Hratelnost", "20+ Custom Commands": "20+ vlastních příkazů", "We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.": "Máme desítky příkazů, které hru výrazně usnadňují. Navržené tak, aby server byl méně otravný.", "Updates": "Aktualizace", "Latest Minecraft Version": "Nejnovější verze Minecraftu", "We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.": "Jsme vždy aktuální. Doporučujeme verzi 26.2, abys mohl využívat nejnovější bloky a funkce.", "Kills": "Zabití", "Deaths": "Smrti", "Mob Kills": "Zabití mobové", "Time Played": "Odehraný čas", "Blocks Broken": "Rozbité bloky", "TNT Used": "Použité TNT", "Obsidian Mined": "Vytěžený obsidián", "Netherite Blocks Mined": "Vytěžené netheritové bloky", "Player Not Found": "Hráč nenalezen", "This player has no recorded stats or has never joined 8b8t.": "Tento hráč nemá zaznamenané statistiky nebo se na 8b8t nikdy nepřipojil.", "Connection Error": "Chyba připojení", "Unable to reach the stats server. Try again in a moment.": "Server statistik není dostupný. Zkus to za chvíli znovu.", "players": "hráčů", "players online": "hráčů online", "status unavailable": "stav nedostupný", "Top 5 players": "Top 5 hráčů", "Unavailable": "Nedostupné", "Unknown": "Neznámé", "This translation is provided for convenience. If anything differs, the <a href=\"__EN__\">English version<\/a> is the only binding one.": "Tento překlad je poskytnut pro pohodlí. V případě rozdílů je závazná pouze <a href=\"__EN__\">anglická verze<\/a>."}};</script>
+<script src="../assets/components.js?v=20261207-lang"></script>
+    <script src="../assets/script.js?v=20261207-lang"></script>
+                </body>
+                </html>

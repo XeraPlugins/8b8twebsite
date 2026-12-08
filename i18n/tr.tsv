@@ -1,0 +1,406 @@
+# Turkish (tr). id<TAB>translation, ids from i18n/en.tsv.
+f2aabe5c	8b8t - 2016'dan beri Anarşi
+820653d9	8b8t, 2016'da kurulmuş kalıcı bir Minecraft anarşi sunucusudur. Sıfırlama yok, kural yok, saf survival multiplayer. En eski non-vanilla anarşi sunucusuna bugün katıl.
+b74076c6	8b8t manzarası
+9bbbff03	8b8t logosu
+11f432af	EN ESKİ NON-VANILLA SURVIVAL SUNUCUSU
+99c40509	Kalıcı Minecraft survival multiplayer. 2016'dan beri. Sıfırlama yok. Devasa ölçek.
+caa91536	Java &amp; Bedrock IP: 8b8t.me
+b1b685b4	oyuncu şu an çevrimiçi
+d3fa4661	Neden 8b8t'de oynamalısın?
+a8e60869	On yıllık geçmiş, kalıcı bir dünya ve büyük ölçekli survival multiplayer için sıfırdan kurulmuş bir altyapı.
+b03907e0	Güvenli seed
+da81f6f1	Kırılamayan özel dünya üretimi.
+999648ba	Özel anti-cheat
+eae8b179	Genel amaçlı çöp değil, survival için özel olarak yapıldı.
+5ad68fc6	Mızrak PvP metası
+3bf4eed0	Mızrağın hükmettiği eşsiz dövüş mekanikleri.
+e179b0e1	20'den fazla pratik komut
+f08e1e54	Survival oynanışını büyük ölçüde iyileştirir.
+2a2e9c3f	En güncel sürüm
+fad913b1	Her zaman en yeni Minecraft sürümlerine güncel.
+78474ad8	Özellik görseli
+a48e4651	Dünya üretimi
+ad6bbc73	Güvenli seed teknolojisi
+e662a8df	Dünya eşsizdir ve kırılamaz. Özel dünya üretimimiz herkes için adil bir keşif sağlar.
+1fba773e	8b8t blogundan
+4e115e2b	Son haberler
+84ef0f9f	Sunucu güncellemeleri, topluluktan öne çıkanlar ve geliştirme notları.
+77966641	Tüm haberler
+9a271849	Son haberler yükleniyor…
+5a626736	8b8t Galerisi
+a29cb641	6 yıllık haritamızın çorak toprakları, yapıları ve tarihine bir bakış.
+d790b402	Sıkça sorulan sorular
+0abdadc1	Sunucuda yeni misin? Bilmen gerekenler burada.
+ddc562c7	8b8t nedir?
+abae26fc	8b8t, her şeyi oyuncuların yönlendirdiği bir survival multiplayer sunucusudur. Birçok Minecraft sunucusunun aksine oynanış neredeyse sınırsızdır ve yetkililer çok az müdahale eder. Oyuncular dünyayı özgürce keşfedebilir, inşa edebilir, rekabet edebilir ve eylemleriyle değiştirebilir.
+e2ffd2cc	8b8t kaç yaşında?
+14febae1	8b8t bir proje olarak yaklaşık 10 yıldır var. Kökeni ilk olarak 8ut tarafından oluşturulan 0b0t'ye dayanıyor; Leeewith3Es, alan adını satın aldıktan sonra Aralık 2016'da sahibi oldu. Sunucu Mart 2019'da 6b9t, Haziran 2019'da ise 6b6t adını aldı. 2016'daki orijinal 0b0t haritası arşivlendi ancak herkese açık değil. <br> Mevcut dünya yaklaşık 5 yaşında. Ağustos 2020'de geçici bir harita olarak üretildi ve Ocak 2021'de, bozulma nedeniyle sıfırlanan önceki 6b6t haritasının yerine açıldı. Sunucu o zamandan beri 8b8t adını taşıyor. <br> Böyle bir sıfırlamanın bir daha asla yaşanmaması için dünyanın her gün yedeğini alıyoruz. Bir gün bozulma ya da veri kaybı olursa haritayı kaybetmek yerine güncel bir yedeği geri yükleyebiliriz.
+0922a3d5	8b8t.org neden beni başka bir sunucuya götürüyor?
+40ca2de3	8b8t.org alan adı bize ait <b>değil</b>. Başka bir sunucunun sahipleri, oyuncular gerçek 8b8t'ye bağlandıklarını sansın diye satın aldı. Bağlanmıyorlar — ve 8b8t.org o zamandan beri Mojang tarafından banlandı. Gerçek 8b8t IP'si <b>8b8t.me</b> (ya da alternatiflerimiz <b>8b8t.ca</b> ve <b>8b8t.net</b>). 2016'dan beri buradayız ve orijinal 8b8t biziz. Bu adreslerden birini kullanmadıysan gerçek sunucuda değilsin.
+d0ac916f	Alternatif IP'ler var mı?
+5bb70829	Evet. <b>8b8t.me</b> dışında <b>8b8t.ca</b> veya <b>8b8t.net</b> üzerinden de katılabilirsin. Üçü de hem Java hem Bedrock'ta aynı sunucuya çıkar, hangisi sende en iyi çalışıyorsa onu kullan. Resmi adreslerimiz yalnızca bunlardır.
+eaa9cc95	Nasıl dupe yapılır?
+74c10eab	Lava Dupe kullan. <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe rehberini</a> izle. Dupe mekaniklerini kullanmak için oy vermen gerektiğini unutma.
+66d499ba	Bir hatayı nasıl bildiririm?
+97550565	Hata raporlarını veya önerilerini <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresine gönder. Genellikle 48–72 saat içinde yanıt veriyoruz.
+31fb8d1d	Bu 2b2t'ye bir alternatif mi?
+731de4b3	Biz ayrı bir topluluğuz. Günümüzdeki 2b2t veya Constantiam'ın aksine survival multiplayer ilkelerine sıkı sıkıya bağlıyız ve oynanışa kısıtlama getirmiyoruz.
+a29316c1	8b8t pay-to-win (P2W) mi?
+3ad63cce	Destekçilere ayrıcalıklar sunsak da temel oynanış dengelidir. Tek kuruş harcamadan rahatça ilerleyebilir ve rekabet edebilirsin.
+30d41c45	Galeri görseli
+70e2c63f	Hakkında - 8b8t Anarşi
+5abc5d5c	8b8t'yi tanı: en eski non-vanilla Minecraft anarşi survival sunucusu. 2016'da kuruldu, sıfırlama yok ve devasa ölçekte.
+059083ac	Kalıcı survival sunucusu · 2016'dan beri
+d6f6f6a3	8b8t hakkında
+10567e6f	En eski non-vanilla survival sunucusu. Tamamen oyuncuları tarafından yazılmış bir dünya.
+32e9a894	Kalıcı olmak için inşa edildi.
+95cf793c	8b8t, <strong>minimum yetkili müdahalesiyle</strong> işler ve dünyanın oyuncularının eylemleriyle gelişmesine izin verir. Oynanışı oyuncular yönlendirir, kısıtlamalar azdır — zamanla topluluğun şekillendirdiği kalıcı bir dünya.
+dfe5822c	Çevrimiçi
+ae5b5d0e	On yıllık hizmet
+874a0591	Benzersiz oyuncu
+e4284b16	Ve artmaya devam ediyor
+4a260b32	Mevcut harita
+a6b1f2fe	18 Ağustos'tan beri dokunulmadı
+85fe1668	Tek dünya.<br>Birçok çağ.
+d429e726	On yıllık survival, üç isim, tek kimlik.
+01a34dc6	0b0t olarak doğdu
+b142ab90	Leee tarafından, 2b2t'ye ve bitmeyen kuyruklarına non-vanilla bir survival alternatifi olarak kuruldu.
+e50fd5cc	6b6t olarak yeniden adlandırıldı
+667971a9	Orijinal alan adını kaybettikten sonra sunucu yeni bir isim aldı. Haritası 3 Mart 2019'dan Nisan 2020'ye kadar çalıştı.
+255196ee	Yeni bir dünya
+69bde71c	Bir donanım arızası eski haritayı çevrimdışı bıraktı. Mevcut dünya 18 Ağustos 2020'de oluşturuldu — ve o günden beri hiç sıfırlanmadı.
+debd9fb8	Bugün 8b8t
+d5be6b6d	8b8t olarak yeniden doğan sunucu aynı dünyada devam ediyor — altı yıllık oyuncu tarihi ve sayılmaya devam ediyor.
+91ba162b	Kaputun altında
+17fb7245	8b8t, sıradan sunucuların yetişemeyeceği çok iş parçacıklı performansa sahip, yoğun şekilde değiştirilmiş bir <strong>Folia forku</strong> üzerinde çalışır. Ana eklentimiz <strong>8b8tCore</strong>, şimdiye kadar yapılmış en gelişmiş anti-illegal sistemidir — sunucuyu bit akışı seviyesinde korur.
+b74d0d4b	İşlemci
+89c8a285	Bellek
+9e092dda	Depolama
+301aacf9	RAID 0'da 14,6 TB kurumsal SSD
+d219c681	Konum
+1efc1e8a	Edmonton, Alberta, Kanada
+b97a0881	8b8t.me'de hile serbest mi?
+7a4e838a	Evet. İstemci tarafı modlar/hileler serbest, ancak sunucuyu stabil tutmak ve exploit kullanan istemcilerden kaynaklanan lagı azaltmak için bir anti-cheat kullanıyoruz.
+6acbeab8	Illegal eşya etkinlikleri neden var?
+44a9017a	Illegal eşya etkinlikleri sunucuda para kazanmanın bir yoludur. Biz sunucumuzdan para kazanmıyoruz ve anti-illegal sistemimiz etkinlikten sonra eşyaları geri almamızı sağlıyor.
+14ed0659	/homes, /tpa vb. neden var?
+42f31cb3	İlk non-vanilla survival sunucusu olarak sıkıcı işlerin çoğunu kolaylaştırdık. Oyuncularımızın çoğu bu komutları tercih ediyor çünkü daha az kişiyle devasa yapılar inşa etmeyi kolaylaştırıyor.
+50e69387	8b8t'nin seed'i ne?
+3b9e02d6	Seed, Blake3 Digest algoritmasıyla hash'lenmiştir — blok rotasyonu, bedrock ve arazi gibi dünya arazisinin istismar edilmesini önleyen tek yönlü bir fonksiyon. Salt'ı gizli tutuyoruz.
+92c89dda	8b8t'ye Bedrock'tan katılabilir miyim?
+b7b2e6db	Evet, Bedrock Edition'ı Java ile aynı IP olan <strong>8b8t.me</strong> ve <strong>19132</strong> portuyla destekliyoruz.
+428f7572	Evet. <strong>8b8t.me</strong> dışında <strong>8b8t.ca</strong> veya <strong>8b8t.net</strong> üzerinden de katılabilirsin. Üçü de hem Java hem Bedrock'ta aynı sunucuya çıkar, hangisi sende en iyi çalışıyorsa onu kullan. Resmi adreslerimiz yalnızca bunlardır.
+73e43047	Ana yöntem <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe</a>.
+2f7d5fc3	8b8t'nin sahibi kim?
+1dbd38c8	8b8t, <strong>XERA INC</strong> bünyesindeki küçük bir ekibin sahipliğinde ve yönetimindedir. Bize <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresinden ulaş.
+00ff3ef1	Sunucu XERA INC tarafından işletilmekte ve ona aittir. Bize <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresinden ulaş ya da <a href="http://telegram.8b8t.me/">Telegram sunucumuza</a> katıl.
+a2b594aa	Komutlar - 8b8t Anarşi
+3349d0f1	8b8t Minecraft anarşi sunucusundaki tüm komutların listesi.
+21efbfe8	Oyuncu başvuru kartı
+d7f388ce	Sunucu komutları
+9f248415	8b8t'de şu anda kullanılabilen tüm komutlar. Bazı komutlar <a href="https://shop.8b8t.me">mağazadan</a> bir rütbe veya oy vererek kazanılan erişim gerektirir.
+8901895f	Komut
+55f8ebc8	Açıklama
+29814c6e	Gereken rütbe
+c86c7ec6	Başka bir oyuncuya ışınlanır
+409fcadf	100 saat oynama süresi veya rütbesi olmayan oyuncular bunu spawn'da kullanamaz.
+75f52718	Ücretsiz
+596fc414	Bir oyuncuyu sana ışınlar
+0b686ca2	Işınlanma isteğini kabul eder
+fe33a3e9	Işınlanma isteğini reddeder
+7a6f8c78	Bekleyen ışınlanma isteğini iptal eder
+0c1bddaf	Son konumuna geri döner
+91100f78	Bir hotspot'a ışınlanır
+827e9949	Ayarlanmış bir eve ışınlanır
+4ee521b5	Kayıtlı bir evi siler
+519cf9c5	Bir ev ayarlar
+9b0a3d85	Skinini herhangi bir Minecraft oyuncusunun skiniyle değiştirir
+eef82f27	Oy sayfası bağlantısı (eski komut)
+63552609	Discord bilgisini gösterir (eski komut)
+9505aa70	Karakterini öldürür
+5e1eb9cc	Bir oyuncuyu yok sayar
+e5918639	Bir oyuncuyu yok saymayı bırakır
+a59cacd8	Yok sayma listeni gösterir
+25c856a4	Bir oyuncuya mesaj gönderir
+7fe54200	Şifreni değiştirir (yalnızca cracked oyuncular)
+0a945a29	Dünya boyutunu ve katılan toplam oyuncu sayısını gösterir
+ed78953a	Bölgendeki TPS bilgisini gösterir
+2525edb4	End'de phantom doğmasını açar/kapatır
+06fbb86c	Diğer oyuncuların sohbetteki başarımlarını açar/kapatır
+792a8867	Ölüm mesajlarını açar/kapatır
+b6e4b56d	Bir oyuncunun katılma tarihini gösterir
+f2b43f3e	Bir oyuncunun en son ne zaman katıldığını gösterir
+992c6796	Vanilla ve özel 8b8t skor tablosu arasında geçiş yapar
+bb09b18b	Oyuncu katılma mesajlarını açar/kapatır
+574e9a75	Sohbeti açar/kapatır
+dbc27a4d	Web sitesinde sohbet hesabı kurmak için bağlantı oluşturur
+dd48a114	Rütbe
+e2921c2b	Web sitesinde sohbet hesabı şifresini sıfırlamak için bağlantı oluşturur
+3d5f7c62	Duyuruları açar/kapatır
+c36351ce	Oy veren/Rütbe
+cbe62d02	Takma adını değiştirir
+a1df01d3	Bir eşyanın rengini değiştirir
+5abc9835	[Rütbe] etiketini açar/kapatır
+56128862	Bir eşyanın adını değiştirir
+4e65c559	Ender sandığını açar
+0ff3ca0c	Bir hotspot oluşturur
+cdf79215	Ultra rütbe
+d8f71af7	Unvanının rengini değiştirir
+41406c3d	Özel rütbe
+cc46153e	Oy ver - 8b8t Anarşi
+bc73836b	8b8t Minecraft anarşi sunucusuna sunucu listelerinde oy ver ve ödüller kazan.
+3d781545	Sunucuyu destekle
+dec9a1bd	8b8t'ye oy ver
+e1b10ccb	Daha fazla oyuncunun bu dünyayı ve arkasındaki topluluğu keşfetmesine yardım et.
+04ebc48e	Bir platform seç.
+50ebe44e	Hizmet Şartları - 8b8t
+028a1b1d	8b8t Minecraft anarşi sunucusunun Hizmet Şartları.
+902c91d9	Yasal
+0c8a9a95	Hizmet Şartları
+acb04f9e	8b8t hizmetlerini kullanırken geçerli olan kurallar ve yasal koşullar.
+d9a70fda	Son güncelleme · 4 Kasım 2026
+0efc2e6b	Genel bakış
+4f095a02	8b8t, oyuncu odaklı oynanış ve minimum yetkili müdahalesi üzerine kurulu kalıcı bir survival multiplayer sunucusudur. Oyuncular, bu Hizmet Şartları'na ve yürürlükteki yasalara tabi olarak dünyayı keşfedebilir, inşa edebilir, rekabet edebilir, iletişim kurabilir ve eylemleriyle şekillendirebilir.
+3a42a356	Sunucuda griefing, oyuncular arası çatışma, değiştirilmiş istemci kullanımı ve kaba dil gibi oyun içi etkinlikler görülebilir. Ancak yasa dışı içerik, gerçek dünyada zarar, tehdit, istismar, altyapının kötüye kullanımı veya bu Şartların başka ihlallerini içeren davranışlar yasaktır.
+8835666c	8b8t yasal ifade özgürlüğüne saygı duyar. Bu Şartlardaki hiçbir şey yasa dışı davranışa izin vermez, kullanıcıları eylemlerinin sorumluluğundan kurtarmaz veya hizmeti, kullanıcılarını ve XERA INC'i koruma hakkımızı sınırlamaz.
+d1f25f95	Yasalara uyum
+7e2192be	Sana ve hizmetleri kullanımına uygulanan, yürürlükteki Kanada hukuku dahil tüm yasa ve düzenlemelere uymalısın. Hizmetlerimizde veya hizmetlerimiz aracılığıyla yürütülen yasa dışı faaliyetler yasaktır ve erişimin kısıtlanmasına, ilgili kayıtların saklanmasına ve yasanın gerektirdiği ya da izin verdiği durumlarda yetkili makamlara bildirilmesine yol açabilir.
+a7ea5220	Çocuk cinsel istismarı materyaline (CSAM) sıfır tolerans
+f208a9fe	8b8t, çocuk cinsel istismarı materyaline (CSAM) ve küçüklerin cinsel istismarını veya sömürüsünü tasvir eden, teşvik eden ya da kolaylaştıran her türlü içeriğe karşı sıfır tolerans politikası uygular. Bu, bunlarla sınırlı olmamak üzere şunları kapsar:
+f65d83b0	Herhangi bir biçimde çocukların cinsel sömürüsüne ait görüntüler, videolar, metinler, tasvirler, bağlantılar veya göndermeler.
+79243706	Bu tür materyalleri içeren veya bunlara yönlendiren yasa dışı mapart'lar, tabelalar, kitaplar, sohbet mesajları, envanter veya ender sandığı içerikleri ya da diğer oyun içi ortamlar.
+ad6640f3	Grooming, ayartma veya çocuk istismarıyla bağlantılı her türlü hazırlık davranışı.
+782d32f9	Yasaklanan faaliyetler
+f0273a41	CSAM'i herhangi bir biçimde yüklemek, saklamak, bağlantısını vermek, talep etmek, paylaşmak, dağıtmak veya bulundurmak.
+cdf0868b	CSAM içeren, ona erişimi kolaylaştıran veya talep eden bağlantılar, özel mesajlar ya da başka içerikler göndermek.
+c995e61b	Şüpheli CSAM'i paylaşarak, ekran görüntüsünü alarak, yeniden üreterek, ileterek veya yeniden yükleyerek bildirmeye çalışmak.
+3651f87a	Şüpheli CSAM'i bildirme
+52188763	Şüpheli CSAM ile karşılaşırsan şunları yap:
+54466fba	İçerikle etkileşime girme, tekrar tekrar görüntüleme, kaydetme, ekran görüntüsünü alma, paylaşma veya iletme.
+ca38cafc	Materyali 8b8t yetkililerine gönderme ya da herhangi bir sunucuda, Discord'da, Telegram'da, destek talebinde, e-postada veya başka bir iletişim kanalında paylaşma.
+1fe439da	Durumu hemen doğrudan yetkili makamlara bildir.
+cc394c63	<strong>Kanada:</strong> Canadian Centre for Child Protection — <a href="https://www.cybertip.ca/" target="_blank">cybertip.ca</a>
+fbdade94	Kanada dışındaysan yerel kolluk kuvvetleriyle iletişime geç.
+bdc7b166	Yetkililerin CSAM politikası
+a9c67e29	8b8t yetkilileri ve yöneticileri şüpheli CSAM'i almak, incelemek, saklamak veya soruşturmak için donanımlı değildir. Yetkililere materyalin kendisini, ekran görüntülerini, kopyalarını veya doğrudan bağlantılarını gönderme. Bu tür materyalleri herhangi bir XERA INC hizmeti üzerinden ileten veya dağıtan hesaplar kalıcı olarak kısıtlanabilir ve yetkili makamlara bildirilebilir.
+6fe87d84	Bu politika kullanıcıları ve yetkilileri korumak ve bildirimlerin, bunları güvenle ele almak için eğitilmiş kuruluşlara ve makamlara ulaşmasını sağlamak için vardır.
+c2570371	Diğer yasaklı davranışlar
+c4bf3d68	Sunucuda, web sitesinde, mağazada, destek kanallarında ve ilgili topluluk hizmetlerinde aşağıdaki davranışlar yasaktır:
+9b4359a6	Yasa dışı içerik paylaşmak, dağıtmak, talep etmek veya bağlantısını vermek.
+777428b2	Doxxing, swatting, gerçek dünyada inandırıcı şiddet tehditleri, şantaj, ısrarlı takip veya yasa dışı taciz.
+4feddf72	Küçükleri istismar eden, cinselleştiren, grooming yapan veya onlara başka şekilde zarar veren içerik ya da davranışlar.
+90da7284	Dolandırıcılık, hesap hırsızlığı veya başka zararlı amaçlarla XERA INC'in ya da 8b8t yetkililerinin kimliğine bürünmek.
+10319fb4	Hizmetleri insanlara, hesaplara, sistemlere veya altyapıya yönelik saldırıları koordine etmek için kullanmak.
+725377b5	Gerçek dünyada zarar veya ciddi yasa dışılık içeren ihlaller, anında kısıtlamaya, erişimin kalıcı olarak kaldırılmasına, hesap verilerinin silinmesine ve/veya makamlara bildirilmeye yol açabilir.
+a21caa94	Dini değerler, LGBTQ+ aktivizmi ve siyasi içerik politikası
+701b929c	8b8t, Hristiyan bir şirket olan XERA INC tarafından, İncil'e ve geleneksel Hristiyan değerlerine dayanan yönetim ilkeleriyle işletilmektedir.
+8c0167c6	8b8t, LGBTQ+ hareketlerini, eşcinsel evliliği, transgender ideolojisini, İslami dini ideolojileri veya İncil'e dayalı ilkelerimizle çelişen siyasi aktivizmi resmi olarak onaylamaz, desteklemez veya kabul etmez.
+bcbeda2c	Minecraft sunucumuzu veya resmi topluluk platformlarımızı, yönetimin Hristiyan inançlarımızla ve İncil değerlerimizle çeliştiğini düşündüğü siyasi veya ideolojik mesajları tanıtmak için kullanan kullanıcıları kısıtlama, susturma, askıya alma veya kalıcı olarak banlama hakkımızı saklı tutarız.
+f1c3927e	Bu; LGBTQ+ konuları, cinsiyet kimliği, tercih edilen zamirler, eşcinsel evlilik, İslami dini öğretiler ve yönetimin İncil öğretisiyle bağdaşmaz bulduğu siyasi hareketler veya ideolojilerle ilgili aktivizmi kapsar.
+f64c3cf8	Bu kurallar topluluğumuzdaki davranışı ve aktivizmi düzenler. Bir oyuncunun cinsel yönelimi, cinsiyet kimliği, dini veya siyasi görüşü tek başına bir ihlal değildir.
+74bf0b91	8b8t ve XERA INC, yürürlükteki yasalara tabi olarak bu politikayı yorumlama ve uygulama konusunda tam takdir yetkisini saklı tutar.
+c6c9b43a	Sunucu bütünlüğü
+eac5cbb7	Hizmetlerin güvenliğini, erişilebilirliğini veya kararlılığını kasıtlı olarak tehlikeye atmamalısın. Yasaklananlar arasında yetkisiz hesap erişimi, kimlik bilgisi hırsızlığı, hizmet reddi saldırıları, exploit'lerin kötü niyetli kullanımı, teknik kısıtlamaları aşmak veya sunucu, proxy, web sitesi, veritabanı ya da ağ altyapısı üzerinde kasıtlı olarak aşırı yük oluşturmak yer alır.
+ffac57ce	Sunucu performansını, oyun bütünlüğünü veya altyapıyı olumsuz etkileyen otomatik sistemler kısıtlanabilir. Buna otomatik eşya veya kit dağıtımı, zararlı bot ağları, aşırı otomatik seyahat, kasıtlı toplu chunk üretimi veya diğer kullanıcıları rahatsız etmek ya da kaynakları tüketmek için tasarlanmış otomasyon dahildir.
+bd926a60	XERA INC, hizmetin erişilebilirliğini ve güvenliğini korumak için teknik sınırlar uygulayabilir, zararlı otomasyonu kaldırabilir, erişimi kısıtlayabilir veya başka makul adımlar atabilir.
+dd44e133	Kullanıcı tarafından oluşturulan içerik
+a9f24a93	Sohbet mesajları, yapılar, map art'lar, kitaplar, tabelalar, kullanıcı adları, skinler ve kullanıcıların gönderdiği veya oluşturduğu diğer materyaller kullanıcı tarafından oluşturulan içeriktir. Kullanıcılar oluşturdukları, yükledikleri, sakladıkları, ilettikleri veya paylaştıkları içerikten tek başlarına sorumludur.
+26ea3b9f	XERA INC, kullanıcı tarafından oluşturulan tüm içeriği rutin olarak önceden incelemez. Bu Şartları, yürürlükteki yasaları, platform gerekliliklerini veya hizmetlerin güvenliğini ve işleyişini ihlal ettiğine makul olarak inandığımız içerikleri ve hesapları kaldırma veya kısıtlama hakkımızı saklı tutarız.
+b6619080	Hizmetlere içerik göndererek XERA INC'e, bu içeriği yalnızca hizmetleri işletmek, güvence altına almak, sürdürmek, tanıtmak ve geliştirmek için makul ölçüde gerekli olduğu kadar barındırma, saklama, çoğaltma, görüntüleme ve işleme amacıyla münhasır olmayan, dünya çapında, telifsiz bir lisans verirsin.
+41138f8c	Erişim ve hesap koşulları
+fc199d32	Hesabının, kullanıcı adının, giriş bilgilerinin ve bağlı hizmetlerinin kontrolünü korumaktan sen sorumlusun.
+87409a1c	Bu Şartları uygulamak, hizmetleri korumak, yasalara uymak veya güvenlik ve işletim risklerine yanıt vermek için gerektiğinde sunucuya, web sitesine, mağazaya, sohbete, desteğe veya ilgili hizmetlere erişim kısıtlanabilir, askıya alınabilir veya sonlandırılabilir.
+f21e1cfe	Rütbeler ve ayrıcalıklar dolandırıcılık, ters ibraz, kötüye kullanım veya bu Şartların ihlaliyle bağlantılıysa geri alınabilir.
+336d9d76	XERA INC, hizmet özelliklerini, rütbeleri, ayrıcalıkları, dünyaları, alan adlarını veya entegrasyonları istediği zaman değiştirebilir, yenileriyle değiştirebilir, askıya alabilir veya kaldırabilir.
+37a7430d	Tüm satışlar kesindir — İade politikası
+c746aa89	<strong>Tüm satın alımlar kesindir. XERA INC hiçbir nedenle isteğe bağlı iade yapmaz.</strong> Bu; rütbeler, yükseltmeler, abonelikler, sanal eşyalar, para birimleri, paketler ve diğer tüm dijital satın alımlar için, satın alınan avantajlar kullanılmış olsun ya da olmasın geçerlidir.
+cf7be78e	Sunucu kesintileri, bakım, banlar, hesap kısıtlamaları, ayrıcalık değişiklikleri, hizmetin sonlandırılması, dünya sıfırlamaları, kaybolan evler veya diğer oyuncu verileri, donanım arızaları, başarısız yedeklemeler ya da kontrolümüz dışındaki olaylar nedeniyle isteğe bağlı iade, değişim, kredi veya tazminat verilmez.
+bdd3ef79	Bu politika, yasanın izin verdiği azami ölçüde dünya çapında geçerlidir. Bu Şartlardaki hiçbir şey, yürürlükteki yasalar kapsamında feragat edilemeyen zorunlu tüketici korumalarını, yasal başvuru yollarını veya meşru ödeme itirazlarını ortadan kaldırmaz ya da sınırlamaz.
+9dfd8090	Ters ibrazlar ve ödeme itirazları
+0e5105c1	Hileli veya kötüye kullanım amaçlı ödeme itirazları, satın alınan avantajların geri alınmasına, hesap kısıtlamalarına, ilgili kayıtların ödeme işlemcisine sunulmasına veya diğer yasal işlemlere yol açabilir. XERA INC müşterileri yalnızca devredilemez yasal haklarını kullandıkları veya iyi niyetli meşru bir itirazda bulundukları için cezalandırmaz.
+0c237a5d	Dünya sıfırlamaları, teknik arızalar ve veri kaybı
+8b4460aa	<strong>XERA INC, yürürlükteki yasaların izin verdiği ölçüde, önceden bildirimde bulunarak veya bulunmadan, herhangi bir 8b8t sunucu dünyasını, boyutunu, veritabanını veya ilgili oyuncu verilerini istediği zaman sıfırlayabilir, değiştirebilir, yeniden üretebilir, düzenleyebilir veya silebilir.</strong> Kalıcı dünya oynanış modeli, herhangi bir dünyanın veya oyuncu ilerlemesinin sonsuza kadar korunacağını garanti etmez.
+a47c7dda	Sıfırlamalar veya veri kaybı; operasyonel kararlar, teknik sorunlar, yazılım hataları, veritabanı bozulması, SSD veya HDD arızası, RAID arızası, yedekleme veya geri yükleme hataları, siber saldırılar, elektrik veya ağ kesintileri, barındırma kesintileri, insan hatası ya da doğal afetler ve diğer mücbir sebepler dahil makul kontrol dışındaki olaylar nedeniyle meydana gelebilir.
+f4f358ff	XERA INC; envanterlerin, ender sandıklarının, kayıtlı evlerin, ışınlanma noktalarının, üslerin, yapıların, inşaatların, istatistiklerin, başarımların, oyuncu ilerlemesinin, sanal bakiyelerin veya diğer oyun verilerinin sürekli erişilebilirliğini, bütünlüğünü veya kurtarılabilirliğini garanti etmez. Yedekler alınabilir, ancak eksiksiz, güncel veya kurtarılabilir olmaları garanti edilmez.
+23752fbf	Bir sıfırlama veya veri kaybı durumunda XERA INC, yürürlükteki yasalar gerektirmedikçe kaybolan dünyaları yeniden oluşturmak, oyuncu bilgilerini geri yüklemek, sanal eşyaları yerine koymak ya da isteğe bağlı iade veya tazminat vermekle yükümlü değildir.
+6831b233	Yasal uyarı
+ccd672fc	Bu Şartlar, hizmetleri kullanımına ilişkin olarak seninle XERA INC arasındaki sözleşmeyi oluşturur. Herhangi bir hüküm geçersiz veya uygulanamaz bulunursa, kalan hükümler yasanın izin verdiği azami ölçüde yürürlükte kalır.
+e55785ed	Hizmetler, yasanın izin verdiği ölçüde kesintisiz erişilebilirlik, hatasız çalışma, veri koruma, uyumluluk veya belirli bir amaca uygunluk garantisi olmaksızın "olduğu gibi" ve "mevcut olduğu şekilde" sunulur.
+77b0c180	Yasanın izin verdiği azami ölçüde XERA INC; kaybolan eşyalar, kaybolan yapılar, dünya sıfırlamaları, kesintiler, hizmet aksamaları, hesap kaybı, veri kaybı ve hizmetlerin kullanımından doğan dolaylı, arızi, özel veya sonuç olarak ortaya çıkan zararlar için sorumluluk kabul etmez. Bu Şartlardaki hiçbir şey yasal olarak hariç tutulamayan sorumluluğu veya başvuru yollarını sınırlamaz.
+0d44c7ce	Yasal sorular veya yasa dışı faaliyetleri bildirmek için (CSAM hariç — yukarıya bakın): <a href="mailto:legal@xera.ca">legal@xera.ca</a>
+b6624a35	Hizmetlerin kapsamı
+5644790a	Bu Şartlar, bunlarla sınırlı olmamak üzere tüm XERA INC hizmetleri için geçerlidir:
+972cdc4d	8b8t Minecraft sunucuları ve ilgili oyun hizmetleri
+0a772b5d	8b8t.me, 8b8t.ca, 8b8t.net ve diğer XERA INC web siteleri ve alan adları
+7ec295a3	XERA INC tarafından işletilen mağazalar, destek sistemleri, API'ler, proxy'ler, kimlik doğrulama hizmetleri ve topluluk platformları
+0f2c4cda	Bu Şartları zaman zaman güncelleyebiliriz. Daha sonraki bir tarih belirtilmedikçe güncellenen sürüm yayımlandığı anda yürürlüğe girer. Güncellemeden sonra hizmetleri kullanmaya devam etmen, değiştirilmiş Şartları kabul ettiğin anlamına gelir.
+c8fee8ea	Kabul
+700c08a3	Herhangi bir XERA INC hizmetine erişerek veya onu kullanarak bu Şartları okuduğunu ve kabul ettiğini onaylarsın. Kabul etmiyorsan hizmetleri kullanmayı bırakmalısın. İhlaller içeriğin kaldırılmasına, rütbe veya ayrıcalıkların kaybına, erişimin kısıtlanmasına, hesabın kapatılmasına, ilgili kayıtların saklanmasına veya yetkili makamlara yönlendirilmeye yol açabilir.
+61728574	Gizlilik Politikası - 8b8t Anarşi
+eaa476de	8b8t Minecraft anarşi sunucusunun gizlilik politikası.
+9db108ba	Gizlilik Politikası
+ae8d6b44	8b8t hizmetlerini kullandığında XERA INC'in verilerini nasıl işlediği.
+aaa14bba	Yürürlük tarihi: 21 Şubat 2026 &nbsp;·&nbsp; İşletmeci: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Kanada
+7501d73b	8b8t, Edmonton, Alberta, Kanada'da kayıtlı ve merkezli bir şirket olan XERA INC tarafından işletilen ve ona ait olan bir Minecraft anarşi sunucusudur.
+956faba3	Bu Gizlilik Politikası, 8b8t Minecraft sunucusu (<strong>8b8t.me</strong> adresindeki Java ve Bedrock), web sitemiz ve hesap kaydı, satın alımlar ve oyun içi kimlik doğrulama gibi ilgili özellikler dahil olmak üzere hizmetlerimize bağlandığında veya onları kullandığında bilgileri nasıl işlediğimizi açıklar.
+99e7df1c	Yaklaşımımız
+7f485fc7	Anarşi felsefemize uygun olarak gizliliğini koruyoruz — minimum müdahale, maksimum özgürlük — ve topladığımız az miktardaki veriyi güvence altına alıyoruz. Oyuncu IP adreslerini hiçbir log veya veritabanında kaydetmiyor ya da saklamıyoruz.
+6370b2ff	Topladığımız bilgiler
+e1c396ed	Sunucuyu çalıştırmak için gereken minimum veriyi topluyoruz:
+8c7cff08	<span><strong>Minecraft kullanıcı adı &amp; şifre</strong> — kullanıcı adını ve şifrenin hash'lenmiş/şifrelenmiş halini saklıyoruz; yalnızca seni sunucuda doğrulamak için kullanılır.</span>
+595b7912	<span><strong>E-posta adresi</strong> — yalnızca isteğe bağlı olarak verirsen. Sadece 2FA kurtarma ve hesapla ilgili iletişim için kullanılır. Asla pazarlama için kullanılmaz ve üçüncü taraflarla paylaşılmaz.</span>
+f7f21e37	<span><strong>Satın alma / işlem bilgileri</strong> — rütbe veya ayrıcalık satın aldığında CraftingStore, PayPal ve/veya Stripe üzerinden toplanır. Tam ödeme kartı bilgilerini saklamayız; tüm hassas işlemler bu sağlayıcılar tarafından yapılır.</span>
+bf212ba1	<span><strong>Oyun logları</strong> — sohbet mesajları, komutlar ve oyuncuların son kaydedilen koordinatları dahil standart sunucu logları. Sunucu yönetimi ve nadir anlaşmazlık durumlarında soruşturma için kullanılır.</span>
+a314c784	Toplamadıklarımız
+3e6e104f	Loglarda veya veritabanlarında oyuncu IP adresleri.
+ea297955	Yukarıda listelenenler dışında herhangi bir kişisel tanımlayıcı.
+043e917f	Konum verileri, tarama geçmişi, cihaz bilgileri veya sunucunun temel işleviyle ilgisi olmayan analitik takip.
+a863a678	Çocukların gizliliği (COPPA uyumu)
+5042db41	13 yaşından küçük çocuklardan bilerek kişisel bilgi toplamıyoruz. 8b8t'yi veya ilgili hizmetleri 13 yaşından küçük çocuklara yönlendirmiyoruz ve 13 yaşından küçük kullanıcıları sunucuya katılmaya veya kullanmaya teşvik etmiyoruz.
+9feccd77	Yaş sınırı
+df989ad0	Sunucu yetişkin temaları ve sınırsız oyuncu davranışı (griefing, PvP ve sohbet dahil) içerir. <strong>13 yaş ve üzeri</strong> oyuncular için tasarlanmıştır. 13 yaşından küçük bir çocuktan kişisel bilgi topladığımızı fark edersek bu bilgiyi derhal sileriz.
+aa8d1492	Bilgilerini nasıl kullanıyoruz
+f504c174	Verilerini yalnızca şunlar için kullanırız:
+57af9faa	Seni doğrulamak ve 8b8t sunucusuna erişim sağlamak.
+36ea6b35	E-posta yoluyla hesap kurtarmayı sağlamak (verildiyse).
+33c6fe73	Bağışları ve rütbe veya ayrıcalık satın alımlarını işlemek.
+36a9e889	Stabil işletim, hata ayıklama ve (istisnai durumlarda) belirli hesaplarla ilgili sorunları araştırmak için sunucu loglarını tutmak.
+75dff9d7	Verilerini reklam, pazarlama veya sunucuyu işletmenin ötesinde herhangi bir ticari amaçla analiz etmez, profillemez, satmaz veya paylaşmayız.
+87542713	Veri paylaşımı &amp; üçüncü taraflar
+3f4b0293	Ödeme bilgileri, kendi gizlilik politikaları ve güvenlik standartları olan CraftingStore, PayPal ve/veya Stripe tarafından işlenir.
+6e2797c9	Kullanıcı adını, şifre hash'ini, e-postanı veya logları yasa gerektirmedikçe başka hiçbir üçüncü tarafla paylaşmayız.
+7f4c555e	Kolluk kuvvetleriyle iş birliği
+b932cb33	Kullanıcı verilerini kolluk kuvvetlerine veya resmi makamlara yalnızca <strong style="color: #d4d4d8;">bir hakim tarafından imzalanmış geçerli bir mahkeme kararı</strong> veya usulüne uygun çıkarılmış bir celp üzerine açıklarız. Resmi olmayan taleplere, yargı denetimi olmayan emirlere veya yargı dışı kurumların taleplerine uymayız.
+d2c26cda	Yalnızca <strong style="color: #d4d4d8;">Amerika Birleşik Devletleri veya Kanada makamlarından</strong> gelen geçerli yasal taleplere yanıt veririz. Diğer yargı bölgelerinden gelen talepler, uygun MLAT prosedürleri veya eşdeğer uluslararası yasal zorunluluk eşlik etmedikçe genellikle yerine getirilmez.
+3a23a632	Her açıklama kesinlikle yasanın gerektirdiğiyle sınırlı tutulur ve verileri yalnızca iddia edilen yasa ihlali gerekçeli olduğunda ve talep tüm yasal geçerlilik şartlarını karşıladığında sağlarız.
+57758b19	Hakların &amp; GDPR
+21ccfb2f	8b8t bir Kanada şirketi (XERA INC) tarafından işletilmektedir ve geniş GDPR yükümlülükleri doğuracak şekilde özellikle Avrupa Birliği'ndeki kişileri hedeflemez veya onlara hizmet sunmaz. GDPR kapsamındaki ilgili kişi taleplerine (erişim, silme veya taşınabilirlik talepleri gibi) uymayız. Bu tür talepler yok sayılır.
+f25ce1b8	Güvenlik
+76ef9ae1	Sakladığımız az miktardaki veriyi korumak için şifre şifreleme ve hash'leme, güvenli veritabanı uygulamaları ve sürekli güvenlik açığı izlemesi dahil makul önlemler alıyoruz.
+c4aa1d20	Garanti yok
+bbb2a366	Hiçbir sistem %100 güvenli değildir — özellikle saldırıların yaygın olduğu bir anarşi ortamında. DDoS koruması ve ağ güçlendirme dahil korumayı sürekli iyileştiriyoruz.
+9ad0ccff	İletişim
+1d43a49b	Bu Gizlilik Politikası veya veri uygulamalarımızla ilgili soruların varsa:
+5c0777d0	8b8t sunucusu soruları
+e505b277	Yasal &amp; kolluk konuları
+2309ca53	XERA INC şirket konuları
+f0b135e8	8b8t'yi kullanarak bu Gizlilik Politikası'nı okuduğunu ve anladığını kabul edersin.
+7bc83d70	İstatistikler - 8b8t
+36b0c709	8b8t Minecraft anarşi sunucusunun canlı istatistikleri. Oyuncu sayıları, harita boyutu ve performans.
+7fe93575	8b8t / sunucu dizini
+7c76dbd8	Oyuncu istatistikleri
+01821525	İz bırakanların canlı kaydı.
+142a2586	oyuncu çevrimiçi
+7def48ae	Bir kullanıcı adı yaz...
+bce06414	Ara
+aa72b6c5	Güncel liderler
+fd509aac	Rakamlarla.
+045ec7f4	Her kategorideki ilk beş oyuncu, canlı sunucu verileriyle güncellenir.
+b52b36b7	Geri
+8f57bd61	Skin
+43a1c626	Katılma
+56462f81	Son görülme
+4b11e02d	öldürme
+cbd430d0	ölüm
+9ec34025	Öldürmeler
+41cd883d	Ölümler
+72a1cbee	Öldürülen moblar
+25fa47c8	Oynama süresi
+5d37818b	Kırılan bloklar
+05121fdd	Kullanılan TNT
+e3a49a26	Kazılan obsidyen
+2bd8474b	Kazılan netherite blokları
+08a3c8a4	Kullanılan elytra
+da15390b	Kullanılan totemler
+61a66ec4	Atılan oklar
+d9dd45ad	Kat edilen mesafe
+4193b1c1	Oyuncu verileri yükleniyor...
+7f2f6a15	Hata
+bee54c9c	Bir şeyler ters gitti.
+7c2c63c4	Sıralamaya dön
+0c110c6b	Legacy Console Edition - 8b8t Anarşi
+f9dfa748	8b8t Legacy Console Edition desteği hakkında bilgi.
+dedc5add	8b8t LCE manzarası
+391596a8	Sızdırılmış Legacy Console Edition üzerinde saf vanilla anarşi. Olması gerektiği gibi çalışan orijinal deneyim.
+3c9f0f6f	8b8t Legacy Console Edition (LCE), sızdırılmış Minecraft Legacy Console Edition kaynak kodu üzerinde çalışır. Vanilla, değişiklik yok. Ve gerçekten sıfır kural.
+123a7f2f	Platform
+2da600bf	Sürüm
+11f51070	IP adresi
+bae7d5be	Durum
+a733b809	Aktif
+4e01055c	Harita yaşı
+c3ba2e52	2026'dan beri (Minecraft'taki en eski LCE)
+9424db05	Oyun modu
+9c653c1f	Saf vanilla
+fc338f87	Özellikler
+a8e77c8f	4J Studios motoru
+20d3c13b	Konsolların kullandığı 4J Studios motorunun aynısıyla çalışır. Bu, şimdiye kadar yapılmış orijinal ve en iyi Minecraft.
+bef0ad97	Eklenti yok, kolaylık yamaları yok. Bu, tamamen vanilla bir survival anarşisi olarak LCE.
+bfd58ee3	Topluluk
+8b1dc6ac	İlk LCE sunucusu biziz. Minecraft'taki en eski Legacy Console Edition sunucusu biziz.
+5b035734	Kural yok
+8aa3d879	Gerçekten kural yok, ana sunucuyla aynı felsefe, ama ifade özgürlüğüne daha da az kısıtlama.
+959da975	Nasıl bağlanılır
+bbbe7586	<strong>Konsol:</strong> Legacy Console Edition'da çok oyunculu menüsünü aç ve bağlanmak için sunucu IP'si olarak <code>lce.8b8t.me</code> gir.
+d72c79be	Kendin derle
+47464f8f	LCE, sızdırılmış Minecraft Legacy Console Edition kaynak koduna dayanır ve <a href="https://github.com/MCLCE/MinecraftConsoles" target="_blank">MinecraftConsoles deposundan</a> derlenir. Visual Studio ile kendin derleyebilirsin.
+6bac23c6	1. adım
+4d23a9b0	Depoyu klonla
+aefbadf9	2. adım
+01ef6f07	Visual Studio 2022'yi kur
+27030a62	3. adım
+a3ec3892	MinecraftConsoles.sln'i aç
+94a57066	4. adım
+286cb5c4	Derle &amp; çalıştır (Debug / Windows64)
+a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f0a; margin-right: 10px;"></i>Derleme notları</strong>
+0888c246	<code>Minecraft.Client</code>'ı başlangıç projesi yap ve hedef olarak <strong>Windows64</strong> seç. Debug modunu kullan — Release'de bilinen görüntü hataları var. Diğer platformlar için derlemeler test edilmedi ve muhtemelen çalışmaz.
+54b85996	LCE hakkında sorun mu var ya da bağlanmak için yardım mı lazım?
+2b920b84	Bize <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresinden ulaş
+70f8bb9a	Ana sayfa
+2ced57f1	Sohbet
+6b21fb79	Hakkında
+be763e9a	İstatistikler
+45e5f3f7	Komutlar
+55de8870	Mağaza
+64f87291	Oy ver
+0b9d2b23	Blog
+a55a275a	Şartlar
+edbea9ff	Telegram
+56b71e89	Videolar
+04b7ac08	Sunucuya oy ver
+cb0cb170	Sunucu
+530c3779	Takip sitesi
+fd709421	Sunucu durumu
+58985bf3	Yasal ve destek
+265b513a	XERA INC tarafından işletilmektedir
+89b86ab0	Dil
+842d6794	Son haberler yükleniyor…
+c2636192	Henüz blog yazısı yok.
+983f0706	Başlıksız yazı
+f956c385	Son güncellemeyi oku.
+852b438f	Oku
+2bf93931	dk okuma
+f0fd45f9	Son haberler yüklenemedi.
+1015609a	IP kopyalandı:
+87f91aab	Adil oyun
+6317149c	Anarşi oynanışı için özel olarak tasarlanmış kendi anti-cheat'imiz var. Deneyimi bozan NCP veya Grim gibi genel amaçlı kötü AC'ler yok.
+e07d002f	Dövüşün evrimi
+b9325bb8	Multitasking ve mızrak PvP metamız var. Crystal PvP vanilla, ama mızrakların elytrafly ile birleşimi havada üstünlük sağlıyor.
+e04c712a	Oynanış
+0407c16e	20'den fazla özel komut
+f7192e3a	Oyunu büyük ölçüde kolaylaştıran onlarca komutumuz var. Sunucuyu daha az yorucu hale getirmek için tasarlandı.
+c76d1807	Güncellemeler
+b14d707c	En yeni Minecraft sürümü
+68ab77cd	Her zaman güncel kalıyoruz. En yeni blokları ve özellikleri kullanabilmen için 26.2 sürümü önerilir.
+bbe179ea	Öldürülen moblar
+23536397	Oyuncu bulunamadı
+ff6c8540	Bu oyuncunun kayıtlı istatistiği yok ya da 8b8t'ye hiç katılmamış.
+aca851b5	Bağlantı hatası
+58c00584	İstatistik sunucusuna ulaşılamıyor. Birazdan tekrar dene.
+2912fa5e	oyuncu
+af1b1335	durum kullanılamıyor
+ae400f3f	İlk 5 oyuncu
+2c9c1f79	Kullanılamıyor
+bc7819b3	Bilinmiyor
+abf51a07	Bu çeviri kolaylık sağlamak amacıyla sunulmuştur. Herhangi bir farklılık durumunda yalnızca <a href="__EN__">İngilizce sürüm</a> bağlayıcıdır.

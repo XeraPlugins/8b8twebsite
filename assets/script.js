@@ -176,39 +176,6 @@ const galleryData = [
 ];
 
 // Text shown by scripts follows the page language (/es/ pages are Spanish).
-const isSpanishPage = window.location.pathname.includes("/es/");
-function t(english, spanish) {
-  return isSpanishPage ? spanish : english;
-}
-
-const featuresSpanish = [
-  {
-    tag: "Generación de Mundo",
-    title: "Tecnología de Semilla Segura",
-    desc: "El mundo es único y no se puede descifrar. Tenemos generación de mundo personalizada para que la exploración sea justa para todos.",
-  },
-  {
-    tag: "Juego limpio",
-    title: "Anti-Cheat Personalizado",
-    desc: "Tenemos nuestro propio anti-cheat diseñado específicamente para el juego anárquico. Nada de anti-cheats genéricos y malos como NCP o Grim que arruinan la experiencia.",
-  },
-  {
-    tag: "Combate evolucionado",
-    title: "Meta PvP con Lanza",
-    desc: "Tenemos multitarea y meta PvP con lanza. Mientras que el Crystal PvP es vanilla, las lanzas ofrecen una ventaja aérea superior combinadas con elytrafly.",
-  },
-  {
-    tag: "Jugabilidad",
-    title: "20+ Comandos Personalizados",
-    desc: "Tenemos decenas de comandos que mejoran muchísimo la calidad de vida. Diseñados para que el servidor sea menos tedioso.",
-  },
-  {
-    tag: "Actualizaciones",
-    title: "Última Versión de Minecraft",
-    desc: "Siempre estamos actualizados. Se recomienda la versión 26.2 para que disfrutes de los bloques y funciones más nuevos.",
-  },
-];
-
 const features = [
   {
     tag: "World Generation",
@@ -242,9 +209,12 @@ const features = [
   },
 ];
 
-if (isSpanishPage) {
-  features.forEach((feature, i) => Object.assign(feature, featuresSpanish[i]));
-}
+// Feature cards are written in English here and translated through the page's language strings.
+features.forEach((feature) => {
+  feature.tag = t(feature.tag);
+  feature.title = t(feature.title);
+  feature.desc = t(feature.desc);
+});
 
 let currentIndex = 0;
 let autoCycleInterval;
@@ -355,7 +325,7 @@ function extractDate(src) {
   const match = src.match(/(\d{4}-\d{2}-\d{2})/);
   if (match) {
     const date = new Date(match[1]);
-    return date.toLocaleDateString("en-US", {
+    return date.toLocaleDateString(pageLocale(), {
       year: "numeric",
       month: "long",
       day: "numeric",
@@ -1361,7 +1331,7 @@ function loadBlogPosts() {
   installNewsFixStyles();
 
   container.innerHTML =
-    '<p class="news-feed-message">' + t("Loading the latest news…", "Cargando las últimas noticias…") + '</p>';
+    '<p class="news-feed-message">' + t("Loading the latest news…") + '</p>';
 
   const rssUrl = encodeURIComponent(
     "https://blog.8b8t.me/rss/"
@@ -1391,14 +1361,14 @@ function loadBlogPosts() {
 
       if (items.length === 0) {
         container.innerHTML =
-          '<p class="news-feed-message">' + t("No blog posts are available.", "No hay publicaciones disponibles.") + '</p>';
+          '<p class="news-feed-message">' + t("No blog posts are available.") + '</p>';
         return;
       }
 
       container.innerHTML = items
         .map((item, index) => {
           const title = (
-            blogPlainText(item.title) || t("Untitled post", "Publicación sin título")
+            blogPlainText(item.title) || t("Untitled post")
           )
             .replace(/\s*[\u2013\u2014]\s*/g, " — ")
             .replace(/\s+/g, " ")
@@ -1412,7 +1382,7 @@ function loadBlogPosts() {
           const description = blogPlainText(
             item.description ||
             item.content ||
-            t("Read the latest update.", "Lee la última actualización.")
+            t("Read the latest update.")
           );
 
           const excerpt = truncateBlogText(
@@ -1429,7 +1399,7 @@ function loadBlogPosts() {
             : suppliedDate;
 
           const dateText =
-            publicationDate.toLocaleDateString(t("en-US", "es-ES"), {
+            publicationDate.toLocaleDateString(pageLocale(), {
               year: "numeric",
               month: "short",
               day: "numeric"
@@ -1448,7 +1418,7 @@ function loadBlogPosts() {
                 href="${safeLink}"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="${t("Read", "Leer")} ${safeTitle}"
+                aria-label="${t("Read")} ${safeTitle}"
               >
                 <picture>
                   <img
@@ -1467,7 +1437,7 @@ function loadBlogPosts() {
                 href="${safeLink}"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="${t("Read", "Leer")} ${safeTitle}"
+                aria-label="${t("Read")} ${safeTitle}"
               >
                 <span class="post-card-image-placeholder-label">
                   8b8t News
@@ -1523,7 +1493,7 @@ function loadBlogPosts() {
                   <span aria-hidden="true">•</span>
 
                   <span>
-                    ${readTime} ${t("min read", "min de lectura")}
+                    ${readTime} ${t("min read")}
                   </span>
                 </footer>
               </div>
@@ -1536,13 +1506,13 @@ function loadBlogPosts() {
       console.error("Unable to load 8b8t news:", error);
 
       container.innerHTML =
-        '<p class="news-feed-message">' + t("Unable to load the latest news.", "No se pudieron cargar las últimas noticias.") + '</p>';
+        '<p class="news-feed-message">' + t("Unable to load the latest news.") + '</p>';
     });
 }
 
 function copyToClipboard(text) {
   navigator.clipboard.writeText(text);
-  alert(t("Copied IP: ", "IP copiada: ") + text);
+  alert(t("Copied IP:") + " " + text);
 }
 
 function updatePlayerCount() {

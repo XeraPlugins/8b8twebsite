@@ -423,3 +423,7 @@
 .stats-state-box { border: 1px solid var(--stats-line); border-radius: 0; background: transparent; }
 @media (max-width: 900px) { .stats-hero-row { align-items: flex-start; } .stats-hero-actions { justify-content: flex-start; max-width: none; width: 100%; } .lb-cards-grid { grid-template-columns: 1fr; } .player-stats-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 640px) { .stats-hero { padding: 55px 0 38px; } .stats-hero-actions { gap: 12px; } .server-online-card { width: 100%; min-height: 56px; border-right: 1px solid var(--stats-line); } .stats-search-form { width: 100%; min-height: 56px; } .stats-section-heading { grid-template-columns: 1fr; gap: 18px; } .stats-body { padding: 54px 0 72px; } .player-stats-grid { grid-template-columns: repeat(2, 1fr); } .pstat { min-height: 128px; } }
+
+/* Long single words (e.g. German, Dutch) must wrap instead of overflowing on phones */
+.stats-page-title, .stats-page-sub { overflow-wrap: anywhere; hyphens: auto; min-width: 0; }
+.stats-hero-text { min-width: 0; max-width: 100%; }

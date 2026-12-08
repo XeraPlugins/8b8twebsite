@@ -1,0 +1,407 @@
+# English text to translate: id<TAB>text. Copy a line to i18n/<language>.tsv and translate the text.
+# Keep every <tag> exactly as it is (links, bold, icons); only the words change.
+f2aabe5c	8b8t - Anarchy Since 2016
+820653d9	8b8t is a persistent Minecraft anarchy server established in 2016. No resets, no rules, pure survival multiplayer. Join the oldest non-vanilla anarchy server today.
+b74076c6	8b8t Landscape
+9bbbff03	8b8t Logo
+11f432af	OLDEST NON-VANILLA SURVIVAL SERVER
+99c40509	Persistent Minecraft survival multiplayer. Established 2016. No resets. Massive scale.
+caa91536	Java &amp; Bedrock IP: 8b8t.me
+b1b685b4	players online right now
+d3fa4661	Why Play on 8b8t?
+a8e60869	A decade of history, a persistent world, and a custom-built infrastructure designed for large-scale survival multiplayer.
+b03907e0	Secure Seed
+da81f6f1	Custom world generation that cannot be cracked.
+999648ba	Custom Anti-Cheat
+eae8b179	Designed specifically for survival, not generic junk.
+5ad68fc6	Spear PvP Meta
+3bf4eed0	Unique combat mechanics with spear superiority.
+e179b0e1	20+ QoL Commands
+f08e1e54	Drastically improving the survival experience.
+2a2e9c3f	Latest Version
+fad913b1	Always updated to the newest Minecraft versions.
+78474ad8	Feature Image
+a48e4651	World Generation
+ad6bbc73	Secure Seed Technology
+e662a8df	The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.
+1fba773e	From the 8b8t blog
+4e115e2b	Latest News
+84ef0f9f	Server updates, community highlights, and development notes.
+77966641	View all news
+9a271849	Loading latest news…
+5a626736	8b8t Gallery
+a29cb641	A glimpse beyond the wasteland, builds, and history of our 6-year-old map.
+d790b402	Frequently Asked Questions
+0abdadc1	New to the server? Here's what you need to know.
+ddc562c7	What is 8b8t?
+abae26fc	8b8t is a player-driven survival multiplayer server. Unlike many Minecraft servers, gameplay is largely unrestricted, with minimal intervention from staff. Players are free to explore, build, compete, and shape the world through their own actions.
+e2ffd2cc	How old is 8b8t?
+14febae1	8b8t has existed as a project for nearly 10 years. It traces back to 0b0t, originally created by 8ut, with Leeewith3Es taking ownership in December 2016 after purchasing the domain. The server was rebranded to 6b9t in March 2019, then to 6b6t in June 2019. The original 0b0t 2016 map is preserved for archival purposes but is not public. <br> The current live world is about 5 years old. It was generated in August 2020 as a temporary map and went live in January 2021, replacing the previous 6b6t map after it was reset due to corruption. The server has since been rebranded to 8b8t. <br> To make sure a reset like that never happens again, we keep daily backups of the world. If corruption or data loss ever occurs, we can restore from a recent backup instead of losing the map.
+0922a3d5	Why does 8b8t.org take me to a different server?
+40ca2de3	We do <b>not</b> own the domain 8b8t.org. It was purchased by the owners of another server to deceive players into thinking they're connecting to the real 8b8t. They aren't — and 8b8t.org has since been banned by Mojang. The real 8b8t IP address is <b>8b8t.me</b> (or our alternatives <b>8b8t.ca</b> and <b>8b8t.net</b>). We've been operating since 2016 and are the original 8b8t. If you didn't use one of those, you're not on the real server.
+d0ac916f	Are there any alternative IPs?
+5bb70829	Yes. As well as <b>8b8t.me</b>, you can join using <b>8b8t.ca</b> or <b>8b8t.net</b>. All three take you to the same server, on both Java and Bedrock, so use whichever works best for you. These are our only official addresses.
+eaa9cc95	How do I dupe?
+74c10eab	Use the Lava Dupe. Watch the <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe tutorial</a>. Note that voting is required for duping mechanics.
+66d499ba	How do I report bugs?
+97550565	Submit bug reports or suggestions to <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>. We usually respond within 48-72 hours.
+31fb8d1d	Is this a 2b2t alternative?
+731de4b3	We are our own community. Unlike current 2b2t or Constantiam, we strictly adhere to survival mulitplayer principles without enforcing gameplay restrictions.
+a29316c1	Is 8b8t Pay-to-Win (P2W)?
+3ad63cce	While we offer perks to supporters, the core gameplay is balanced. You can easily thrive and compete without spending a single penny.
+30d41c45	Gallery Image
+70e2c63f	About - 8b8t Anarchy
+5abc5d5c	Learn about 8b8t, the oldest non-vanilla Minecraft anarchy survival server. Established in 2016 with no resets and a massive scale.
+059083ac	A persistent survival server · Est. 2016
+d6f6f6a3	About 8b8t
+10567e6f	The oldest non-vanilla survival server. A world written entirely by its players.
+32e9a894	Built to outlast the moment.
+95cf793c	8b8t operates with <strong>minimal administrative intervention</strong>, allowing the world to evolve through the actions of its players. Gameplay is player-driven, with few restrictions — a persistent world shaped by the community over time.
+dfe5822c	Online Since
+ae5b5d0e	A decade of operation
+874a0591	Unique Players
+e4284b16	And counting
+4a260b32	Current Map
+a6b1f2fe	Untouched since Aug 18
+85fe1668	One world.<br>Several eras.
+d429e726	A decade of survival, three names, one identity.
+01a34dc6	Born as 0b0t
+b142ab90	Created by Leee as a non-vanilla survival alternative to 2b2t and its endless queue times.
+e50fd5cc	Rebranded to 6b6t
+667971a9	After losing the original domain, the server took a new name. Its map ran from March 3, 2019 until April 2020.
+255196ee	A New World
+69bde71c	A hardware failure took the old map offline. The current world was created on August 18, 2020 — and hasn't been reset since.
+debd9fb8	8b8t Today
+d5be6b6d	Reborn as 8b8t, the server carries the same world forward — six years of player history and counting.
+91ba162b	Under the Hood
+17fb7245	8b8t runs on a highly customized <strong>Folia fork</strong> for multi-threaded performance traditional servers can't match. Our core plugin, <strong>8b8tCore</strong>, is the most advanced anti-illegal system ever made — protecting the server at the bitstream level.
+b74d0d4b	Processor
+89c8a285	Memory
+9e092dda	Storage
+301aacf9	14.6 TB Enterprise SSD RAID 0
+d219c681	Location
+1efc1e8a	Edmonton, Alberta, Canada
+b97a0881	Is hacking allowed on 8b8t.me?
+7a4e838a	Yes. Client-side mods/hacks are allowed, but we run anti-cheat to help keep the server stable and cut down on lag from exploited clients.
+6acbeab8	Why do illegal events exist?
+44a9017a	Illegal events are a way to make money from the server. We do not profit off our server and our anti-illegal system allows us to revert items after the illegal event.
+14ed0659	Why is there /homes, /tpa, etc.?
+42f31cb3	Being the very first non-vanilla survival server, we streamlined most of the tedious tasks. The majority of our playerbase prefers such commands as it makes it easier to make massive builds with less players.
+50e69387	What is the seed of 8b8t?
+3b9e02d6	The seed is hashed with the Blake3 Digest algorithm — a one-way function to protect against world terrain exploitation such as block rotations, bedrock, and terrain. We keep the salt private.
+92c89dda	Can I join 8b8t on Bedrock?
+b7b2e6db	Yes, we have Bedrock Edition support using the same IP Address as Java, <strong>8b8t.me</strong>, with the Port <strong>19132</strong>.
+428f7572	Yes. As well as <strong>8b8t.me</strong>, you can join using <strong>8b8t.ca</strong> or <strong>8b8t.net</strong>. All three take you to the same server, on both Java and Bedrock, so use whichever works best for you. These are our only official addresses.
+73e43047	The primary method is the <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe</a>.
+2f7d5fc3	Who owns 8b8t?
+1dbd38c8	8b8t is owned and operated by a small team at <strong>XERA INC</strong>. Contact us at <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
+00ff3ef1	The server is operated &amp; owned by XERA INC. Contact us at <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> or join the <a href="http://telegram.8b8t.me/">Telegram server</a>.
+a2b594aa	Commands - 8b8t Anarchy
+3349d0f1	Complete list of available commands on the 8b8t Minecraft anarchy server.
+21efbfe8	Player reference
+d7f388ce	Server Commands
+9f248415	Every command currently available on 8b8t. Some commands require a rank from the <a href="https://shop.8b8t.me">shop</a> or access earned by voting.
+8901895f	Command
+55f8ebc8	Description
+29814c6e	Rank Required
+c86c7ec6	Teleports to another player
+409fcadf	Players who don't have 100 hours of playtime or a rank will not be able to use this at spawn.
+75f52718	Free
+596fc414	Teleport a player to your location
+0b686ca2	Accept a teleport request
+fe33a3e9	Deny a teleport request
+7a6f8c78	Cancel a pending teleport request
+0c1bddaf	Return to your last location
+91100f78	Teleport to a hotspot
+827e9949	Teleport to a set home
+4ee521b5	Delete a home you have saved
+519cf9c5	Set a home
+9b0a3d85	Changes your skin to any Minecraft user
+eef82f27	Link to the webpage to vote (legacy command)
+63552609	Get the discord info (legacy command)
+9505aa70	Kills your player
+5e1eb9cc	Ignores a player
+e5918639	Unignores a player
+a59cacd8	Shows your ignore list
+25c856a4	Message a player
+7fe54200	Changes your password (Cracked players only)
+0a945a29	Displays world size and total players joined
+ed78953a	To display the TPS info in your region
+2525edb4	Toggle Phantom Spawning in the end
+06fbb86c	Toggles other player achievements in the chat
+792a8867	Toggles player death messages
+b6e4b56d	Shows a players join date
+f2b43f3e	Shows when a player last joined
+992c6796	Switches between the vanilla and custom 8b8t leaderboard
+bb09b18b	Toggles player join messages on/off
+574e9a75	Turns chat on/off
+dbc27a4d	Creates your website chat bridge account setup link
+dd48a114	Rank
+e2921c2b	Creates a password reset link for your website chat bridge account
+3d5f7c62	Toggle announcements
+c36351ce	Voter/Rank
+cbe62d02	Changes your nickname
+a1df01d3	Changes item color
+5abc9835	Toggles your [rank] tag
+56128862	Renames an item
+4e65c559	Opens your Ender Chest
+0ff3ca0c	Creates a hotspot
+cdf79215	Ultra Rank
+d8f71af7	Changes your title color
+41406c3d	Custom Rank
+cc46153e	Vote - 8b8t Anarchy
+bc73836b	Vote for 8b8t Minecraft anarchy server on server lists and earn rewards.
+3d781545	Support the server
+dec9a1bd	Vote for 8b8t
+e1b10ccb	Help more players discover the world and the community behind it.
+04ebc48e	Choose a platform.
+50ebe44e	Terms of Service - 8b8t
+028a1b1d	Terms of Service for 8b8t Minecraft anarchy server.
+902c91d9	Legal
+0c8a9a95	Terms of Service
+acb04f9e	The rules and legal terms that apply when using 8b8t services.
+d9a70fda	Last updated · November 4, 2026
+0efc2e6b	Overview
+4f095a02	8b8t is a persistent survival multiplayer server built around player-driven gameplay and minimal administrative intervention. Players may explore, build, compete, communicate, and shape the world through their own actions, subject to these Terms of Service and applicable law.
+3a42a356	Gameplay actions such as griefing, player-versus-player combat, the use of modified clients, and strong language may occur on the server. However, conduct involving illegal content, real-world harm, threats, exploitation, abuse of infrastructure, or other violations of these Terms is prohibited.
+8835666c	8b8t respects lawful expression. Nothing in these Terms permits unlawful conduct, removes a user's responsibility for their actions, or limits our right to protect the service, its users, and XERA INC.
+d1f25f95	Compliance with Law
+7e2192be	You must comply with all laws and regulations that apply to you and your use of the services, including applicable Canadian law. Illegal activity conducted on or through our services is prohibited and may result in access restrictions, preservation of relevant records, and reporting to the appropriate authorities where required or permitted by law.
+a7ea5220	Zero Tolerance for Child Sexual Abuse Material (CSAM)
+f208a9fe	8b8t has a zero-tolerance policy for Child Sexual Abuse Material (CSAM) and any content that depicts, promotes, or facilitates the sexual abuse or exploitation of minors. This includes, but is not limited to:
+f65d83b0	Images, videos, text, descriptions, links, or references to child sexual exploitation in any form.
+79243706	Illegal maparts, signs, books, chat messages, inventory or ender chest contents, or any other in-game medium containing or linking to such material.
+ad6640f3	Grooming, solicitation, or any preparatory conduct related to child exploitation.
+782d32f9	Prohibited Actions
+f0273a41	Uploading, storing, linking to, requesting, sharing, distributing, or possessing CSAM in any form.
+cdf0868b	Sending links, private messages, or other content that contains, facilitates access to, or solicits CSAM.
+c995e61b	Attempting to report suspected CSAM by sharing, screenshotting, reproducing, forwarding, or re-uploading the material.
+3651f87a	Reporting Suspected CSAM
+52188763	If you encounter suspected CSAM, follow these steps:
+54466fba	Do not interact with, repeatedly view, save, screenshot, share, or forward the content.
+ca38cafc	Do not send the material to 8b8t staff or post it in any server, Discord, Telegram, support ticket, email, or other communication channel.
+1fe439da	Report it directly to the appropriate authorities immediately.
+cc394c63	<strong>Canada:</strong> Canadian Centre for Child Protection — <a href="https://www.cybertip.ca/" target="_blank">cybertip.ca</a>
+fbdade94	If you are outside Canada, contact your local law enforcement.
+bdc7b166	Staff Policy on CSAM
+a9c67e29	8b8t staff and administrators are not equipped to receive, inspect, store, or investigate suspected CSAM. Do not send the material itself, screenshots, copies, or direct links to staff. Accounts that transmit or distribute such material through any XERA INC. service may be permanently restricted and reported to the appropriate authorities.
+6fe87d84	This policy is intended to protect users and staff and to ensure that reports are directed to organizations and authorities trained to handle them safely.
+c2570371	Other Prohibited Conduct
+c4bf3d68	The following conduct is prohibited across the server, website, shop, support channels, and associated community services:
+9b4359a6	Sharing, distributing, requesting, or linking to illegal content.
+777428b2	Doxxing, swatting, credible threats of real-world violence, extortion, stalking, or unlawful harassment.
+4feddf72	Content or conduct that exploits, sexualizes, grooms, or otherwise harms minors.
+90da7284	Impersonating XERA INC. or 8b8t staff for fraud, account theft, or other harmful purposes.
+10319fb4	Using the services to coordinate attacks against people, accounts, systems, or infrastructure.
+725377b5	Violations involving real-world harm or serious illegality may result in immediate restrictions, permanent denial of access, removal of account data, and/or reporting to authorities.
+a21caa94	Religious Values, LGBTQ+ Advocacy, and Political Content Policy
+701b929c	8b8t is operated by a Christian company, XERA INC., under management principles informed by the Bible and traditional Christian values.
+8c0167c6	8b8t does not officially endorse, support, or affirm LGBTQ+ movements, same-sex marriage, transgender ideology, Islamic religious ideologies, or political advocacy that conflicts with our biblical principles.
+bcbeda2c	We reserve the right to restrict, mute, suspend, or permanently ban users who use our Minecraft server or official community platforms to promote political or ideological messaging that management determines conflicts with our Christian beliefs and biblical values.
+f1c3927e	This includes advocacy concerning LGBTQ+ issues, gender identity, preferred pronouns, same-sex marriage, Islamic religious teachings, and political movements or ideologies that management considers inconsistent with biblical teachings.
+f64c3cf8	These policies govern conduct and advocacy within our community. A player's sexual orientation, gender identity, religion, or political affiliation alone does not constitute a violation.
+74bf0b91	8b8t and XERA INC. retain full discretion over the interpretation and enforcement of this policy, subject to applicable law.
+c6c9b43a	Server Integrity
+eac5cbb7	You may not intentionally compromise the security, availability, or stability of the services. Prohibited activity includes unauthorized account access, credential theft, denial-of-service attacks, malicious exploit abuse, bypassing technical restrictions, or intentionally creating excessive load on server, proxy, website, database, or network infrastructure.
+ffac57ce	Automated systems that negatively affect server performance, gameplay integrity, or infrastructure may be restricted. This includes automated item or kit distribution, harmful bot networks, excessive automated travel, intentional mass chunk generation, or automation designed to disrupt other users or force resource exhaustion.
+bd926a60	XERA INC. may apply technical limitations, remove harmful automation, restrict access, or take other reasonable measures to protect service availability and security.
+dd44e133	User-Generated Content
+a9f24a93	Chat messages, builds, map art, books, signs, usernames, skins, and other material submitted or created by users are user-generated content. Users are solely responsible for the content they create, upload, store, transmit, or share.
+26ea3b9f	XERA INC. does not routinely pre-screen all user-generated content. We reserve the right to remove or restrict content and accounts when we reasonably believe they violate these Terms, applicable law, platform requirements, or the security and operation of the services.
+b6619080	By submitting content to the services, you grant XERA INC. a non-exclusive, worldwide, royalty-free license to host, store, reproduce, display, and process that content only as reasonably necessary to operate, secure, maintain, promote, and improve the services.
+41138f8c	Access and Account Terms
+fc199d32	You are responsible for maintaining control of your account, username, credentials, and connected services.
+87409a1c	Access to the server, website, shop, chat, support, or associated services may be limited, suspended, or terminated when necessary to enforce these Terms, protect the services, comply with law, or address security and operational risks.
+f21e1cfe	Ranks and perks may be removed when associated with fraud, chargebacks, abuse, or violations of these Terms.
+336d9d76	XERA INC. may modify, replace, suspend, or discontinue service features, ranks, perks, worlds, domains, or integrations at any time.
+37a7430d	All Sales Final — Refund Policy
+c746aa89	<strong>All purchases are final. XERA INC. does not offer voluntary refunds for any reason.</strong> This applies to ranks, upgrades, subscriptions, virtual items, currencies, packages, and all other digital purchases, regardless of whether the purchased benefits have been used.
+cf7be78e	No voluntary refunds, exchanges, credits, or compensation will be provided due to server downtime, maintenance, bans, account restrictions, changes to perks, service discontinuation, world resets, loss of homes or other player data, hardware failures, backup failures, or events beyond our control.
+bdd3ef79	This policy applies worldwide to the maximum extent permitted by law. Nothing in these Terms excludes or restricts mandatory consumer protections, statutory remedies, or lawful payment disputes that cannot be waived under applicable law.
+9dfd8090	Chargebacks and Payment Disputes
+0e5105c1	Fraudulent or abusive payment disputes may result in removal of purchased benefits, account restrictions, submission of relevant records to the payment processor, or other lawful action. XERA INC. will not penalize customers solely for exercising non-waivable statutory rights or filing a lawful dispute in good faith.
+0c237a5d	World Resets, Technical Failures and Data Loss
+8b4460aa	<strong>XERA INC. may reset, replace, regenerate, modify, or delete any 8b8t server world, dimension, database, or associated player data at any time, with or without advance notice, to the extent permitted by applicable law.</strong> The server's persistent-world gameplay model is not a guarantee that any world or player progress will be preserved indefinitely.
+a47c7dda	Resets or data loss may occur because of operational decisions, technical problems, software defects, database corruption, SSD or HDD failure, RAID failure, backup or restoration errors, cyberattacks, power or network outages, hosting interruptions, human error, or events beyond reasonable control, including natural disasters and other acts of God.
+f4f358ff	XERA INC. does not guarantee the continued availability, integrity, or recoverability of inventories, ender chests, saved homes, teleport locations, bases, builds, structures, statistics, achievements, player progress, virtual balances, or other game data. Backups may be created but are not guaranteed to be complete, current, or recoverable.
+23752fbf	In the event of a reset or data loss, XERA INC. is not obligated to reconstruct lost worlds, restore player information, replace virtual items, or provide voluntary refunds or compensation, except where required by applicable law.
+6831b233	Legal Notice
+ccd672fc	These Terms form an agreement between you and XERA INC. regarding your use of the services. If any provision is found to be invalid or unenforceable, the remaining provisions will continue in effect to the fullest extent permitted by law.
+e55785ed	The services are provided on an "as is" and "as available" basis without warranties of uninterrupted availability, error-free operation, data retention, compatibility, or fitness for a particular purpose, to the extent permitted by law.
+77b0c180	To the maximum extent permitted by law, XERA INC. disclaims liability for lost items, lost builds, world resets, downtime, service interruptions, account loss, data loss, and indirect, incidental, special, or consequential damages arising from use of the services. Nothing in these Terms limits liability or remedies that cannot legally be excluded.
+0d44c7ce	For legal inquiries or to report unlawful activity (excluding CSAM — see above): <a href="mailto:legal@xera.ca">legal@xera.ca</a>
+b6624a35	Scope of Services
+5644790a	These Terms apply to all XERA INC. services, including but not limited to:
+972cdc4d	8b8t Minecraft servers and related game services
+0a772b5d	8b8t.me, 8b8t.ca, 8b8t.net, and other XERA INC. websites and domains
+7ec295a3	Stores, support systems, APIs, proxies, authentication services, and community platforms operated by XERA INC.
+0f2c4cda	We may update these Terms from time to time. The updated version becomes effective when posted unless a later effective date is stated. Continued use of the services after an update constitutes acceptance of the revised Terms.
+c8fee8ea	Agreement
+700c08a3	By accessing or using any XERA INC. service, you confirm that you have read and agree to these Terms. If you do not agree, you must stop using the services. Violations may result in content removal, loss of ranks or perks, access restrictions, account termination, preservation of relevant records, or referral to appropriate authorities.
+61728574	Privacy Policy - 8b8t Anarchy
+eaa476de	Privacy Policy for 8b8t Minecraft anarchy server.
+9db108ba	Privacy Policy
+ae8d6b44	How XERA INC. handles your information when you use 8b8t services.
+aaa14bba	Effective Date: February 21, 2026 &nbsp;·&nbsp; Operator: XERA INC. &nbsp;·&nbsp; Edmonton, Alberta, Canada
+7501d73b	8b8t is an anarchy Minecraft server operated and owned by XERA INC., a company registered and based in Edmonton, Alberta, Canada.
+956faba3	This Privacy Policy explains how we handle information when you connect to or use our services, including the 8b8t Minecraft server (Java and Bedrock at <strong>8b8t.me</strong>), our website, and related features like account registration, purchases, and in-game authentication.
+99e7df1c	Our Approach
+7f485fc7	We are committed to protecting your privacy in line with our anarchy ethos — minimal interference, maximal freedom — while securing the limited data we do collect. We do not log or store player IP addresses in any of our logs or databases.
+6370b2ff	Information We Collect
+e1c396ed	We collect only the minimal data necessary to provide the server experience:
+8c7cff08	<span><strong>Minecraft Username &amp; Password</strong> — We store your username and a hashed/encrypted version of your password, used solely for authenticating you on the server.</span>
+595b7912	<span><strong>Email Address</strong> — Only if voluntarily provided. Used exclusively for 2FA recovery and account-related communications. Never used for marketing or shared with third parties.</span>
+f7f21e37	<span><strong>Purchase / Transaction Information</strong> — Collected via CraftingStore, PayPal, and/or Stripe when you buy ranks or perks. We do not store full payment card details; all sensitive processing is handled by these providers.</span>
+bf212ba1	<span><strong>In-Game Logs</strong> — Standard server logs including chat messages, commands, and last recorded player coordinates. Used for server management and investigations in rare cases of disputes.</span>
+a314c784	What We Do Not Collect
+3e6e104f	Player IP addresses in logs or databases.
+ea297955	Any personal identifiers beyond what is listed above.
+043e917f	Geolocation data, browsing history, device info, or analytics tracking unrelated to core server function.
+a863a678	Children's Privacy (COPPA Compliance)
+5042db41	We do not knowingly collect personal information from children under the age of 13. We do not direct 8b8t or any related services toward children under 13, nor do we encourage users under 13 to join or use the server.
+9feccd77	Age Restriction
+df989ad0	The server contains mature themes and unrestricted player behavior (including griefing, PvP, and chat). It is intended for players <strong>13 years of age and older</strong>. If we become aware that we have collected personal information from a child under 13, we will delete it promptly.
+aa8d1492	How We Use Your Information
+f504c174	Your data is used only to:
+57af9faa	Authenticate and provide access to the 8b8t server.
+36ea6b35	Enable account recovery via email (if provided).
+33c6fe73	Process donations and purchases for ranks or perks.
+36a9e889	Maintain server logs for operational stability, debugging, and (in exceptional cases) investigating account-specific issues.
+75dff9d7	We do not analyze, profile, sell, or share your data for advertising, marketing, or any commercial purposes beyond running the server.
+87542713	Data Sharing &amp; Third Parties
+3f4b0293	Payment data is processed by CraftingStore, PayPal, and/or Stripe, who have their own privacy policies and security standards.
+6e2797c9	We do not share your username, password hash, email, or logs with any other third parties except as required by law.
+7f4c555e	Law Enforcement Compliance
+b932cb33	We will only disclose user data to law enforcement or government authorities in response to a <strong style="color: #d4d4d8;">valid court order signed by a judge</strong> or a properly issued subpoena. We will not comply with informal requests, warrants lacking judicial oversight, or demands from non-judicial entities.
+d2c26cda	We respond only to valid legal requests from <strong style="color: #d4d4d8;">United States or Canadian authorities</strong>. Requests from other jurisdictions will generally not be honored unless accompanied by appropriate MLAT processes or equivalent international legal compulsion.
+3a23a632	Any disclosure will be limited strictly to what is legally required, and we will only hand over data if the alleged law-breaking is substantiated and the request meets all legal validity requirements.
+57758b19	Your Rights &amp; GDPR
+21ccfb2f	8b8t is operated by a Canadian company (XERA INC.) and does not specifically target or offer services to individuals in the European Union in a way that would trigger extensive GDPR obligations. We do not follow or comply with GDPR data subject requests (such as access, erasure, or portability demands). Any such requests will be ignored.
+f25ce1b8	Security
+76ef9ae1	We take reasonable measures to secure the limited data we hold, including encryption and hashing of passwords, secure database practices, and ongoing monitoring for vulnerabilities.
+c4aa1d20	No Guarantees
+bbb2a366	No system is 100% secure — especially in an anarchy environment where attacks are common. We continuously work to improve protections, including DDoS mitigation and network hardening.
+9ad0ccff	Contact Us
+1d43a49b	If you have questions about this Privacy Policy or our data practices:
+5c0777d0	8b8t Server Inquiries
+e505b277	Legal &amp; Law Enforcement
+2309ca53	XERA INC. Company Matters
+f0b135e8	By using 8b8t, you acknowledge that you have read and understood this Privacy Policy.
+7bc83d70	Stats - 8b8t
+36b0c709	Live statistics for 8b8t Minecraft anarchy server. Player counts, map size, and performance metrics.
+7fe93575	8b8t / server index
+7c76dbd8	Player Stats
+01821525	A running record of the people who leave a mark.
+142a2586	players online
+7def48ae	Enter a username...
+bce06414	Search
+aa72b6c5	Current leaders
+fd509aac	By the numbers.
+045ec7f4	Top five players in each category, updated from the live server record.
+b52b36b7	Back
+8f57bd61	Skin
+43a1c626	Joined
+56462f81	Last seen
+4b11e02d	kills
+cbd430d0	deaths
+9ec34025	Kills
+41cd883d	Deaths
+72a1cbee	Mobs Killed
+25fa47c8	Time Played
+5d37818b	Blocks Broken
+05121fdd	TNT Used
+e3a49a26	Obsidian Mined
+2bd8474b	Netherite Blocks Mined
+08a3c8a4	Elytra Used
+da15390b	Totems Used
+61a66ec4	Arrows Shot
+d9dd45ad	Distance Travelled
+4193b1c1	Loading player data...
+7f2f6a15	Error
+bee54c9c	Something went wrong.
+7c2c63c4	Back to Leaderboard
+0c110c6b	Legacy Console Edition - 8b8t Anarchy
+f9dfa748	Information about 8b8t Legacy Console Edition support.
+dedc5add	8b8t LCE Landscape
+391596a8	Pure vanilla anarchy on the leaked Legacy Console Edition. The original experience, running the way it was meant to.
+3c9f0f6f	8b8t Legacy Console Edition (LCE) runs on the leaked Minecraft Legacy Console Edition source code. Vanilla, no modifications. And Truly Zero Rules.
+123a7f2f	Platform
+2da600bf	Version
+11f51070	IP Address
+bae7d5be	Status
+a733b809	Active
+4e01055c	Map Age
+c3ba2e52	Since 2026 (The oldest LCE in Minecraft)
+9424db05	Game Mode
+9c653c1f	Pure Vanilla
+fc338f87	Features
+a8e77c8f	4J Studios Engine
+20d3c13b	Runs the same engine that consoles use by 4J Studios. This is the OG and best Minecraft ever made.
+bef0ad97	No plugins, no QOL patches. This is LCE fully vanilla survival anarchy.
+bfd58ee3	Community
+8b1dc6ac	We are the very first LCE server. We are the oldest legacy console edition server in Minecraft.
+5b035734	No Rules
+8aa3d879	Truly no rules same philosphy as the main server but less restrictiveness on freedom of speech.
+959da975	How to Connect
+bbbe7586	<strong>Console:</strong> Navigate to the multiplayer menu in Legacy Console Edition and enter the server IP <code>lce.8b8t.me</code> to connect.
+d72c79be	Build It Yourself
+47464f8f	LCE is based on the leaked Minecraft Legacy Console Edition source, compiled from the <a href="https://github.com/MCLCE/MinecraftConsoles" target="_blank">MinecraftConsoles repository</a>. You can build it yourself using Visual Studio.
+6bac23c6	Step 1
+4d23a9b0	Clone the repository
+aefbadf9	Step 2
+01ef6f07	Install Visual Studio 2022
+27030a62	Step 3
+a3ec3892	Open MinecraftConsoles.sln
+94a57066	Step 4
+286cb5c4	Build &amp; run (Debug / Windows64)
+a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f0a; margin-right: 10px;"></i>Build Notes</strong>
+0888c246	Set <code>Minecraft.Client</code> as the Startup Project and target <strong>Windows64</strong>. Use Debug mode — Release has known render bugs. Builds for other platforms are untested and likely non-functional.
+54b85996	Questions about LCE or need help connecting?
+2b920b84	Reach us at <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
+70f8bb9a	Home
+2ced57f1	Chat
+6b21fb79	About
+be763e9a	Stats
+45e5f3f7	Commands
+55de8870	Shop
+64f87291	Vote
+0b9d2b23	Blog
+a55a275a	Terms
+edbea9ff	Telegram
+56b71e89	Videos
+04b7ac08	Vote for Server
+cb0cb170	Server
+530c3779	Track Site
+fd709421	Server Status
+58985bf3	Legal & Support
+265b513a	Operated by XERA INC
+89b86ab0	Language
+842d6794	Loading the latest news…
+c2636192	No blog posts are available.
+983f0706	Untitled post
+f956c385	Read the latest update.
+852b438f	Read
+2bf93931	min read
+f0fd45f9	Unable to load the latest news.
+1015609a	Copied IP:
+87f91aab	Fair Play
+6317149c	We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.
+e07d002f	Combat Evolved
+b9325bb8	We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.
+e04c712a	Gameplay
+0407c16e	20+ Custom Commands
+f7192e3a	We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.
+c76d1807	Updates
+b14d707c	Latest Minecraft Version
+68ab77cd	We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.
+bbe179ea	Mob Kills
+23536397	Player Not Found
+ff6c8540	This player has no recorded stats or has never joined 8b8t.
+aca851b5	Connection Error
+58c00584	Unable to reach the stats server. Try again in a moment.
+2912fa5e	players
+af1b1335	status unavailable
+ae400f3f	Top 5 players
+2c9c1f79	Unavailable
+bc7819b3	Unknown
+abf51a07	This translation is provided for convenience. If anything differs, the <a href="__EN__">English version</a> is the only binding one.

@@ -1,0 +1,66 @@
+# Interface text used by assets/components.js, assets/script.js and the stats page script.
+# One English string per line; translations go in i18n/<language>.tsv like the page text.
+Home
+Chat
+About
+Stats
+Commands
+Shop
+Vote
+Blog
+Terms
+Community
+Telegram
+Videos
+Vote for Server
+Server
+Track Site
+Server Status
+Legal & Support
+Terms of Service
+Privacy Policy
+Contact Us
+Operated by XERA INC
+Language
+Loading the latest news…
+No blog posts are available.
+Untitled post
+Read the latest update.
+Read
+min read
+Unable to load the latest news.
+Copied IP:
+World Generation
+Secure Seed Technology
+The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.
+Fair Play
+Custom Anti-Cheat
+We have our own anti-cheat designed specifically for anarchy gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.
+Combat Evolved
+Spear PvP Meta
+We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.
+Gameplay
+20+ Custom Commands
+We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.
+Updates
+Latest Minecraft Version
+We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.
+Kills
+Deaths
+Mob Kills
+Time Played
+Blocks Broken
+TNT Used
+Obsidian Mined
+Netherite Blocks Mined
+Player Not Found
+This player has no recorded stats or has never joined 8b8t.
+Connection Error
+Unable to reach the stats server. Try again in a moment.
+players
+players online
+status unavailable
+Top 5 players
+Unavailable
+Unknown
+This translation is provided for convenience. If anything differs, the <a href="__EN__">English version</a> is the only binding one.

@@ -3327,3 +3327,32 @@ body::-webkit-scrollbar {
         animation: none;
     }
 }
+
+/* Footer language picker */
+.footer-language {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+    color: #8a8a8f;
+    font-size: 13px;
+}
+.footer-language label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
+.footer-language select {
+    min-width: 170px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 8px;
+    background: #111113;
+    color: #e8e8e5;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+.footer-language select:focus-visible { outline: 2px solid #4ca3ff; outline-offset: 2px; }
+
+/* "English version is binding" note on translated legal pages */
+.legal-binding { margin: -18px 0 32px; padding: 12px 16px; border-left: 2px solid rgba(76, 163, 255, .55); background: rgba(255, 255, 255, .03); color: #9b9ba0; font-size: 13px; line-height: 1.6; }
+.pp-binding { margin: 0 0 28px; }
+.legal-binding a { color: #4ca3ff; }
