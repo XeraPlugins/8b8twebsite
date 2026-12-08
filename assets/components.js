@@ -78,6 +78,7 @@ function setMetaTags(page) {
 const LANGUAGES = [
     { code: "en", name: "English" },
     { code: "ar", name: "العربية", dir: "rtl" },
+    { code: "bg", name: "Български" },
     { code: "bn", name: "বাংলা" },
     { code: "cs", name: "Čeština" },
     { code: "de", name: "Deutsch" },
@@ -87,14 +88,17 @@ const LANGUAGES = [
     { code: "fr", name: "Français" },
     { code: "he", name: "עברית", dir: "rtl" },
     { code: "hi", name: "हिन्दी" },
+    { code: "hu", name: "Magyar" },
     { code: "id", name: "Bahasa Indonesia" },
     { code: "it", name: "Italiano" },
     { code: "ja", name: "日本語" },
     { code: "ko", name: "한국어" },
+    { code: "lt", name: "Lietuvių" },
     { code: "ms", name: "Bahasa Melayu" },
     { code: "nl", name: "Nederlands" },
     { code: "pl", name: "Polski" },
     { code: "pt", name: "Português" },
+    { code: "ro", name: "Română" },
     { code: "ru", name: "Русский" },
     { code: "th", name: "ไทย" },
     { code: "tr", name: "Türkçe" },
@@ -151,7 +155,7 @@ function browserLanguage() {
         if (base === "zh") {
             return /-(tw|hk|mo)\b|-hant\b/.test(lower) ? "zh-tw" : "zh";
         }
-        const code = { in: "id", iw: "he", tl: "fil", nb: null }[base] ?? base;
+        const code = { in: "id", iw: "he", tl: "fil", mo: "ro", nb: null }[base] ?? base;
         if (code && LANGUAGE_CODES.includes(code)) return code;
     }
     return null;

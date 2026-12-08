@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="lt" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privatumo politika - 8b8t "Survival"</title>
+    <meta name="description" content="8b8t Minecraft &quot;Survival&quot; serverio privatumo politika.">
+    <meta name="keywords" content="Minecraft, &quot;Survival&quot; server, 8b8t, &quot;Survival&quot; Minecraft, survival multiplayer, no reset, 2016">
+    <meta name="author" content="8b8t Network">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Privatumo politika - 8b8t &quot;Survival&quot;">
+    <meta property="og:description" content="8b8t Minecraft &quot;Survival&quot; serverio privatumo politika.">
+    <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta property="og:url" content="https://8b8t.com/lt/privacy.html">
+    <meta property="og:site_name" content="8b8t &quot;Survival&quot;">
+    <meta property="og:locale" content="lt_LT">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privatumo politika - 8b8t &quot;Survival&quot;">
+    <meta name="twitter:description" content="8b8t Minecraft &quot;Survival&quot; serverio privatumo politika.">
+    <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta name="twitter:site" content="@8b8t">
+    <link rel="canonical" href="https://8b8t.com/lt/privacy.html">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="stylesheet" href="../assets/font_awesome.css">
+    <link rel="stylesheet" href="../assets/style.css?v=20261208-langpicker">
+    <style>
+        .pp-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .pp-meta {
+            font-size: 13px;
+            color: #52525b;
+            margin-bottom: 8px;
+        }
+
+        .pp-card {
+            background: #111113;
+            border: 1px solid #1e1e22;
+            border-radius: 12px;
+            padding: 28px 32px;
+        }
+
+        .pp-card-warn {
+            background: rgba(255, 69, 69, 0.07);
+            border: 1px solid rgba(255, 69, 69, 0.18);
+            border-left: 3px solid #ff4545;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card-note {
+            background: rgba(89, 125, 216, 0.07);
+            border: 1px solid rgba(71, 108, 255, 0.15);
+            border-left: 3px solid #2cabc7;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card h2 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #f4f4f5;
+            margin-bottom: 14px;
+            letter-spacing: -0.01em;
+        }
+
+        .pp-card-warn h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #ff4545;
+            margin-bottom: 10px;
+        }
+
+        .pp-card-note h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #2aa3d6;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p,
+        .pp-card-warn p,
+        .pp-card-note p {
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p:last-child,
+        .pp-card-warn p:last-child,
+        .pp-card-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .pp-card-warn p { color: #ffffff; }
+        .pp-card-note p { color: #ffffff; }
+
+        .pp-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pp-list li {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.7;
+        }
+
+        .pp-list li::before {
+            content: '—';
+            color: #3f3f46;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .pp-list li strong {
+            color: #d4d4d8;
+            font-weight: 500;
+        }
+
+        .pp-divider {
+            height: 1px;
+            background: #1e1e22;
+            margin: 4px 0;
+        }
+
+        .pp-contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .pp-contact-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            background: #0a0a0b;
+            border: 1px solid #1e1e22;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: border-color 0.15s;
+        }
+
+        .pp-contact-row:hover { border-color: #2e2e35; }
+
+        .pp-contact-row .label {
+            font-size: 11px;
+            color: #60a5fa;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            min-width: 180px;
+        }
+
+        .pp-contact-row .addr {
+            font-size: 13px;
+            color: #187a9d;
+            font-family: monospace;
+        }
+
+        @media (max-width: 560px) {
+            .pp-contact-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+            .pp-contact-row .label { min-width: 0; }
+            .pp-contact-row .addr { overflow-wrap: anywhere; }
+        }
+
+        .pp-footer-note {
+            font-size: 13px;
+            color: #52525b;
+            text-align: center;
+            padding: 24px 0 0;
+            line-height: 1.7;
+        }
+    </style>
+    <!-- i18n:alternates (generated by i18n/build.py) -->
+    <link rel="alternate" hreflang="x-default" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="ar" href="https://8b8t.com/ar/privacy.html">
+    <link rel="alternate" hreflang="bg" href="https://8b8t.com/bg/privacy.html">
+    <link rel="alternate" hreflang="bn" href="https://8b8t.com/bn/privacy.html">
+    <link rel="alternate" hreflang="cs" href="https://8b8t.com/cs/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://8b8t.com/de/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://8b8t.com/es/privacy.html">
+    <link rel="alternate" hreflang="fa" href="https://8b8t.com/fa/privacy.html">
+    <link rel="alternate" hreflang="fil" href="https://8b8t.com/fil/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://8b8t.com/fr/privacy.html">
+    <link rel="alternate" hreflang="he" href="https://8b8t.com/he/privacy.html">
+    <link rel="alternate" hreflang="hi" href="https://8b8t.com/hi/privacy.html">
+    <link rel="alternate" hreflang="hu" href="https://8b8t.com/hu/privacy.html">
+    <link rel="alternate" hreflang="id" href="https://8b8t.com/id/privacy.html">
+    <link rel="alternate" hreflang="it" href="https://8b8t.com/it/privacy.html">
+    <link rel="alternate" hreflang="ja" href="https://8b8t.com/ja/privacy.html">
+    <link rel="alternate" hreflang="ko" href="https://8b8t.com/ko/privacy.html">
+    <link rel="alternate" hreflang="lt" href="https://8b8t.com/lt/privacy.html">
+    <link rel="alternate" hreflang="ms" href="https://8b8t.com/ms/privacy.html">
+    <link rel="alternate" hreflang="nl" href="https://8b8t.com/nl/privacy.html">
+    <link rel="alternate" hreflang="pl" href="https://8b8t.com/pl/privacy.html">
+    <link rel="alternate" hreflang="pt" href="https://8b8t.com/pt/privacy.html">
+    <link rel="alternate" hreflang="ro" href="https://8b8t.com/ro/privacy.html">
+    <link rel="alternate" hreflang="ru" href="https://8b8t.com/ru/privacy.html">
+    <link rel="alternate" hreflang="th" href="https://8b8t.com/th/privacy.html">
+    <link rel="alternate" hreflang="tr" href="https://8b8t.com/tr/privacy.html">
+    <link rel="alternate" hreflang="uk" href="https://8b8t.com/uk/privacy.html">
+    <link rel="alternate" hreflang="ur" href="https://8b8t.com/ur/privacy.html">
+    <link rel="alternate" hreflang="vi" href="https://8b8t.com/vi/privacy.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://8b8t.com/zh/privacy.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://8b8t.com/zh-tw/privacy.html">
+    <!-- /i18n:alternates -->
+</head>
+<body>
+    
+    <div id="header-placeholder"></div>
+    <main class="about-page-main">
+
+        <section class="about-hero outer">
+            <div class="about-hero-bg">
+                <picture>
+                    <source srcset="../assets/renders/2025-12-29_03.27.19.avif" type="image/avif">
+                    <img src="../assets/renders/2025-12-29_03.27.19.png" alt="8b8t kraštovaizdis">
+                </picture>
+                <div class="about-hero-overlay"></div>
+            </div>
+            <div class="inner about-hero-container">
+                <div class="about-hero-content">
+                    <span class="hero-badge">Teisinė informacija</span>
+                    <h1 class="about-hero-title">Privatumo politika</h1>
+                    <p class="about-hero-subtitle">Kaip XERA INC tvarko tavo duomenis, kai naudojiesi 8b8t paslaugomis.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="clean-content-section outer" id="more">
+            <div class="inner">
+                <div class="pp-wrap">
+
+                    <p class="pp-meta">Įsigalioja: 2026 m. vasario 21 d. &nbsp;·&nbsp; Valdytojas: XERA INC &nbsp;·&nbsp; Edmontonas, Albertos provincija, Kanada</p>
+                <p class="pp-binding legal-binding">Šis vertimas pateikiamas patogumui. Jei kas nors skiriasi, privaloma yra tik <a href="../privacy.html">angliška versija</a>.</p>
+
+                    <!-- Overview -->
+                    <div class="pp-card">
+                        <h2>Apžvalga</h2>
+                        <p>8b8t yra "Survival" Minecraft serveris, kurį valdo ir kuris priklauso XERA INC – įmonei, registruotai ir įsikūrusiai Edmontone, Albertos provincijoje, Kanadoje.</p>
+                        <p>Ši Privatumo politika paaiškina, kaip tvarkome informaciją, kai jungiesi prie mūsų paslaugų ar jomis naudojiesi, įskaitant 8b8t Minecraft serverį (Java ir Bedrock adresu <strong>8b8t.me</strong>), mūsų svetainę ir susijusias funkcijas, tokias kaip paskyros registracija, pirkimai ir autentifikavimas žaidime.</p>
+                    </div>
+
+                    <div class="pp-card-note">
+                        <h2>Mūsų požiūris</h2>
+                        <p>Esame įsipareigoję saugoti tavo privatumą, laikydamiesi savo "Survival" dvasios – minimalus kišimasis, maksimali laisvė, – ir saugome tą nedidelį duomenų kiekį, kurį renkame. Nerašome ir nesaugome žaidėjų IP adresų jokiuose žurnaluose ar duomenų bazėse.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- What we collect -->
+                    <div class="pp-card">
+                        <h2>Kokią informaciją renkame</h2>
+                        <p>Renkame tik minimalius duomenis, būtinus serverio veikimui užtikrinti:</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li><span><strong>Minecraft vartotojo vardas &amp; slaptažodis</strong> — Saugome tavo vartotojo vardą ir maišos funkcija apdorotą/užšifruotą slaptažodžio versiją, naudojamą tik tavo autentifikavimui serveryje.</span></li>
+                            <li><span><strong>El. pašto adresas</strong> — Tik jei pateiki savanoriškai. Naudojamas tik 2FA atkūrimui ir su paskyra susijusiam bendravimui. Niekada nenaudojamas rinkodarai ir neperduodamas trečiosioms šalims.</span></li>
+                            <li><span><strong>Pirkimų / sandorių informacija</strong> — Renkama per CraftingStore, PayPal ir (arba) Stripe, kai perki rangus ar privalumus. Nesaugome visų mokėjimo kortelės duomenų; visą jautrų apdorojimą atlieka šie paslaugų teikėjai.</span></li>
+                            <li><span><strong>Žaidimo žurnalai</strong> — Standartiniai serverio žurnalai, įskaitant pokalbio žinutes, komandas ir paskutines užfiksuotas žaidėjų koordinates. Naudojami serverio valdymui ir retais ginčų atvejais – tyrimams.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-card">
+                        <h2>Ko nerenkame</h2>
+                        <ul class="pp-list">
+                            <li>Žaidėjų IP adresų žurnaluose ar duomenų bazėse.</li>
+                            <li>Jokių asmens identifikatorių, išskyrus aukščiau nurodytus.</li>
+                            <li>Buvimo vietos duomenų, naršymo istorijos, įrenginio informacijos ar analitinio sekimo, nesusijusio su pagrindiniu serverio veikimu.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Children -->
+                    <div class="pp-card">
+                        <h2>Vaikų privatumas (COPPA atitiktis)</h2>
+                        <p>Sąmoningai nerenkame asmeninės informacijos iš jaunesnių nei 13 metų vaikų. 8b8t ir susijusios paslaugos nėra skirtos jaunesniems nei 13 metų vaikams, ir neskatiname jaunesnių nei 13 metų vartotojų jungtis prie serverio ar juo naudotis.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Amžiaus apribojimas</h2>
+                        <p>Serveryje yra suaugusiesiems skirtų temų ir neriboto žaidėjų elgesio (įskaitant griefinimą, PvP ir pokalbius). Jis skirtas <strong>13 metų ir vyresniems</strong> žaidėjams. Jei sužinosime, kad surinkome asmeninės informacijos iš jaunesnio nei 13 metų vaiko, nedelsdami ją ištrinsime.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- How we use -->
+                    <div class="pp-card">
+                        <h2>Kaip naudojame tavo informaciją</h2>
+                        <p>Tavo duomenys naudojami tik tam, kad:</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li>Autentifikuotume tave ir suteiktume prieigą prie 8b8t serverio.</li>
+                            <li>Būtų galima atkurti paskyrą el. paštu (jei jį pateikei).</li>
+                            <li>Apdorotume aukas ir rangų ar privalumų pirkimus.</li>
+                            <li>Tvarkytume serverio žurnalus stabiliam veikimui, klaidų taisymui ir (išimtiniais atvejais) konkrečių paskyrų problemų tyrimui.</li>
+                        </ul>
+                        <p style="margin-top: 14px;">Neanalizuojame, neprofiliuojame, neparduodame ir neperduodame tavo duomenų reklamai, rinkodarai ar jokiems komerciniams tikslams, išskyrus serverio veikimą.</p>
+                    </div>
+
+                    <!-- Data sharing -->
+                    <div class="pp-card">
+                        <h2>Duomenų perdavimas &amp; trečiosios šalys</h2>
+                        <ul class="pp-list">
+                            <li>Mokėjimo duomenis apdoroja CraftingStore, PayPal ir (arba) Stripe, turintys savo privatumo politikas ir saugumo standartus.</li>
+                            <li>Tavo vartotojo vardo, slaptažodžio maišos, el. pašto ar žurnalų neperduodame jokioms kitoms trečiosioms šalims, nebent to reikalauja įstatymai.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Law enforcement -->
+                    <div class="pp-card">
+                        <h2>Bendradarbiavimas su teisėsauga</h2>
+                        <p>Vartotojų duomenis teisėsaugai ar valstybės institucijoms atskleisime tik pagal <strong style="color: #d4d4d8;">galiojančią teisėjo pasirašytą teismo nutartį</strong> arba tinkamai išduotą šaukimą. Nevykdysime neoficialių prašymų, orderių be teisminės priežiūros ar ne teisminių institucijų reikalavimų.</p>
+                        <p>Atsakome tik į galiojančius teisinius <strong style="color: #d4d4d8;">Jungtinių Valstijų ar Kanados institucijų</strong> prašymus. Kitų jurisdikcijų prašymai paprastai nebus vykdomi, nebent juos lydi atitinkamos MLAT procedūros ar lygiavertė tarptautinė teisinė prievolė.</p>
+                        <p>Bet koks atskleidimas bus griežtai ribojamas tuo, ko reikalauja įstatymai, ir duomenis perduosime tik tada, jei tariamas įstatymo pažeidimas yra pagrįstas ir prašymas atitinka visus teisinio galiojimo reikalavimus.</p>
+                    </div>
+
+                    <!-- GDPR -->
+                    <div class="pp-card">
+                        <h2>Tavo teisės &amp; BDAR</h2>
+                        <p>8b8t valdo Kanados įmonė (XERA INC), kuri specialiai nesitaiko į asmenis Europos Sąjungoje ir neteikia jiems paslaugų taip, kad atsirastų plačios BDAR (GDPR) prievolės. Nevykdome BDAR duomenų subjektų prašymų (pavyzdžiui, prieigos, ištrynimo ar perkeliamumo prašymų). Tokie prašymai bus ignoruojami.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Security -->
+                    <div class="pp-card">
+                        <h2>Saugumas</h2>
+                        <p>Imamės pagrįstų priemonių, kad apsaugotume nedidelį turimų duomenų kiekį, įskaitant slaptažodžių šifravimą ir maišą, saugią duomenų bazių praktiką ir nuolatinę pažeidžiamumų stebėseną.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Jokių garantijų</h2>
+                        <p>Jokia sistema nėra 100 % saugi – ypač "Survival" aplinkoje, kur atakos dažnos. Nuolat dirbame gerindami apsaugą, įskaitant DDoS atakų švelninimą ir tinklo stiprinimą.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Contact -->
+                    <div class="pp-card">
+                        <h2>Susisiek su mumis</h2>
+                        <p>Jei turi klausimų apie šią Privatumo politiką ar mūsų duomenų tvarkymo praktiką:</p>
+                        <div class="pp-contacts">
+                            <div class="pp-contact-row">
+                                <span class="label">Klausimai apie 8b8t serverį</span>
+                                <span class="addr"><a href="mailto:contact@8b8t.me">contact@8b8t.me</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">Teisiniai klausimai &amp; teisėsauga</span>
+                                <span class="addr"><a href="mailto:legal@xera.ca">legal@xera.ca</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">XERA INC įmonės reikalai</span>
+                                <span class="addr"><a href="mailto:contact@xera.ca">contact@xera.ca</a></span>
+                            </div>
+                            <p class="pp-footer-note">Naudodamasis 8b8t patvirtini, kad perskaitei ir supratai šią Privatumo politiką.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                    
+                    <div id="footer-placeholder"></div>
+                        <script>window.I18N = {"lang": "lt", "locale": "lt-LT", "strings": {"Home": "Pradžia", "Chat": "Pokalbis", "About": "Apie mus", "Stats": "Statistika", "Commands": "Komandos", "Shop": "Parduotuvė", "Vote": "Balsuok", "Blog": "Tinklaraštis", "Terms": "Sąlygos", "Community": "Bendruomenė", "Telegram": "Telegram", "Videos": "Vaizdo įrašai", "Vote for Server": "Balsuok už serverį", "Server": "Serveris", "Track Site": "Stebėjimo svetainė", "Server Status": "Serverio būsena", "Legal & Support": "Teisė ir pagalba", "Terms of Service": "Naudojimo sąlygos", "Privacy Policy": "Privatumo politika", "Contact Us": "Susisiek su mumis", "Operated by XERA INC": "Valdo XERA INC", "Language": "Kalba", "Loading the latest news…": "Įkeliamos naujausios naujienos…", "No blog posts are available.": "Tinklaraščio įrašų nėra.", "Untitled post": "Įrašas be pavadinimo", "Read the latest update.": "Perskaityk naujausią atnaujinimą.", "Read": "Skaityti", "min read": "min. skaitymo", "Unable to load the latest news.": "Nepavyko įkelti naujausių naujienų.", "Copied IP:": "IP nukopijuotas:", "World Generation": "Pasaulio generavimas", "Secure Seed Technology": "Saugaus seed technologija", "The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.": "Pasaulis yra unikalus ir jo neįmanoma nulaužti. Savas pasaulio generavimas užtikrina sąžiningą tyrinėjimą visiems.", "Fair Play": "Sąžiningas žaidimas", "Custom Anti-Cheat": "Savas anti-cheat", "We have our own anti-cheat designed specifically for \"Survival\" gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.": "Turime savo anti-cheat, sukurtą specialiai \"Survival\" žaidimui. Jokių bendrų, šlamštinių AC kaip NCP ar Grim, kurie gadina patirtį.", "Combat Evolved": "Kovos evoliucija", "Spear PvP Meta": "Ieties PvP meta", "We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.": "Turime daugiafunkcinį veikimą ir ieties PvP metą. Nors Crystal PvP yra vanilla, ietys kartu su elytrafly suteikia pranašumą ore.", "Gameplay": "Žaidimas", "20+ Custom Commands": "20+ savų komandų", "We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.": "Turime dešimtis komandų, kurios labai pagerina žaidimo patogumą. Sukurtos tam, kad serveris būtų mažiau varginantis.", "Updates": "Atnaujinimai", "Latest Minecraft Version": "Naujausia Minecraft versija", "We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.": "Visada esame atnaujinti. Rekomenduojama 26.2 versija, kad galėtum mėgautis naujausiais blokais ir funkcijomis.", "Kills": "Nužudymai", "Deaths": "Mirtys", "Mob Kills": "Nužudyti mobai", "Time Played": "Žaidimo laikas", "Blocks Broken": "Sunaikinti blokai", "TNT Used": "Panaudota TNT", "Obsidian Mined": "Iškastas obsidianas", "Netherite Blocks Mined": "Iškasti neterito blokai", "Player Not Found": "Žaidėjas nerastas", "This player has no recorded stats or has never joined 8b8t.": "Šis žaidėjas neturi užfiksuotos statistikos arba niekada nebuvo prisijungęs prie 8b8t.", "Connection Error": "Ryšio klaida", "Unable to reach the stats server. Try again in a moment.": "Nepavyko pasiekti statistikos serverio. Bandyk dar kartą po akimirkos.", "players": "žaidėjai", "players online": "žaidėjų prisijungę", "status unavailable": "būsena nepasiekiama", "Top 5 players": "5 geriausi žaidėjai", "Unavailable": "Nepasiekiama", "Unknown": "Nežinoma", "This translation is provided for convenience. If anything differs, the <a href=\"__EN__\">English version<\/a> is the only binding one.": "Šis vertimas pateikiamas patogumui. Jei kas nors skiriasi, privaloma yra tik <a href=\"__EN__\">angliška versija<\/a>."}};</script>
+<script src="../assets/components.js?v=20261208-langpicker"></script>
+    <script src="../assets/script.js?v=20261207-lang"></script>
+                </body>
+                </html>

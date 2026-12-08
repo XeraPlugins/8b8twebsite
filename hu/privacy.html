@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adatvédelmi szabályzat - 8b8t "Survival"</title>
+    <meta name="description" content="A 8b8t Minecraft &quot;Survival&quot; szerver adatvédelmi szabályzata.">
+    <meta name="keywords" content="Minecraft, &quot;Survival&quot; server, 8b8t, &quot;Survival&quot; Minecraft, survival multiplayer, no reset, 2016">
+    <meta name="author" content="8b8t Network">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Adatvédelmi szabályzat - 8b8t &quot;Survival&quot;">
+    <meta property="og:description" content="A 8b8t Minecraft &quot;Survival&quot; szerver adatvédelmi szabályzata.">
+    <meta property="og:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta property="og:url" content="https://8b8t.com/hu/privacy.html">
+    <meta property="og:site_name" content="8b8t &quot;Survival&quot;">
+    <meta property="og:locale" content="hu_HU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Adatvédelmi szabályzat - 8b8t &quot;Survival&quot;">
+    <meta name="twitter:description" content="A 8b8t Minecraft &quot;Survival&quot; szerver adatvédelmi szabályzata.">
+    <meta name="twitter:image" content="https://8b8t.com/assets/renders/2025-12-29_03.27.19.png">
+    <meta name="twitter:site" content="@8b8t">
+    <link rel="canonical" href="https://8b8t.com/hu/privacy.html">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="stylesheet" href="../assets/font_awesome.css">
+    <link rel="stylesheet" href="../assets/style.css?v=20261208-langpicker">
+    <style>
+        .pp-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .pp-meta {
+            font-size: 13px;
+            color: #52525b;
+            margin-bottom: 8px;
+        }
+
+        .pp-card {
+            background: #111113;
+            border: 1px solid #1e1e22;
+            border-radius: 12px;
+            padding: 28px 32px;
+        }
+
+        .pp-card-warn {
+            background: rgba(255, 69, 69, 0.07);
+            border: 1px solid rgba(255, 69, 69, 0.18);
+            border-left: 3px solid #ff4545;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card-note {
+            background: rgba(89, 125, 216, 0.07);
+            border: 1px solid rgba(71, 108, 255, 0.15);
+            border-left: 3px solid #2cabc7;
+            border-radius: 12px;
+            padding: 22px 28px;
+        }
+
+        .pp-card h2 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #f4f4f5;
+            margin-bottom: 14px;
+            letter-spacing: -0.01em;
+        }
+
+        .pp-card-warn h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #ff4545;
+            margin-bottom: 10px;
+        }
+
+        .pp-card-note h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #2aa3d6;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p,
+        .pp-card-warn p,
+        .pp-card-note p {
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+
+        .pp-card p:last-child,
+        .pp-card-warn p:last-child,
+        .pp-card-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .pp-card-warn p { color: #ffffff; }
+        .pp-card-note p { color: #ffffff; }
+
+        .pp-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pp-list li {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            font-size: 14px;
+            color: #a1a1aa;
+            line-height: 1.7;
+        }
+
+        .pp-list li::before {
+            content: '—';
+            color: #3f3f46;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .pp-list li strong {
+            color: #d4d4d8;
+            font-weight: 500;
+        }
+
+        .pp-divider {
+            height: 1px;
+            background: #1e1e22;
+            margin: 4px 0;
+        }
+
+        .pp-contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .pp-contact-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            background: #0a0a0b;
+            border: 1px solid #1e1e22;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: border-color 0.15s;
+        }
+
+        .pp-contact-row:hover { border-color: #2e2e35; }
+
+        .pp-contact-row .label {
+            font-size: 11px;
+            color: #60a5fa;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            min-width: 180px;
+        }
+
+        .pp-contact-row .addr {
+            font-size: 13px;
+            color: #187a9d;
+            font-family: monospace;
+        }
+
+        @media (max-width: 560px) {
+            .pp-contact-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+            .pp-contact-row .label { min-width: 0; }
+            .pp-contact-row .addr { overflow-wrap: anywhere; }
+        }
+
+        .pp-footer-note {
+            font-size: 13px;
+            color: #52525b;
+            text-align: center;
+            padding: 24px 0 0;
+            line-height: 1.7;
+        }
+    </style>
+    <!-- i18n:alternates (generated by i18n/build.py) -->
+    <link rel="alternate" hreflang="x-default" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://8b8t.com/privacy.html">
+    <link rel="alternate" hreflang="ar" href="https://8b8t.com/ar/privacy.html">
+    <link rel="alternate" hreflang="bg" href="https://8b8t.com/bg/privacy.html">
+    <link rel="alternate" hreflang="bn" href="https://8b8t.com/bn/privacy.html">
+    <link rel="alternate" hreflang="cs" href="https://8b8t.com/cs/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://8b8t.com/de/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://8b8t.com/es/privacy.html">
+    <link rel="alternate" hreflang="fa" href="https://8b8t.com/fa/privacy.html">
+    <link rel="alternate" hreflang="fil" href="https://8b8t.com/fil/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://8b8t.com/fr/privacy.html">
+    <link rel="alternate" hreflang="he" href="https://8b8t.com/he/privacy.html">
+    <link rel="alternate" hreflang="hi" href="https://8b8t.com/hi/privacy.html">
+    <link rel="alternate" hreflang="hu" href="https://8b8t.com/hu/privacy.html">
+    <link rel="alternate" hreflang="id" href="https://8b8t.com/id/privacy.html">
+    <link rel="alternate" hreflang="it" href="https://8b8t.com/it/privacy.html">
+    <link rel="alternate" hreflang="ja" href="https://8b8t.com/ja/privacy.html">
+    <link rel="alternate" hreflang="ko" href="https://8b8t.com/ko/privacy.html">
+    <link rel="alternate" hreflang="lt" href="https://8b8t.com/lt/privacy.html">
+    <link rel="alternate" hreflang="ms" href="https://8b8t.com/ms/privacy.html">
+    <link rel="alternate" hreflang="nl" href="https://8b8t.com/nl/privacy.html">
+    <link rel="alternate" hreflang="pl" href="https://8b8t.com/pl/privacy.html">
+    <link rel="alternate" hreflang="pt" href="https://8b8t.com/pt/privacy.html">
+    <link rel="alternate" hreflang="ro" href="https://8b8t.com/ro/privacy.html">
+    <link rel="alternate" hreflang="ru" href="https://8b8t.com/ru/privacy.html">
+    <link rel="alternate" hreflang="th" href="https://8b8t.com/th/privacy.html">
+    <link rel="alternate" hreflang="tr" href="https://8b8t.com/tr/privacy.html">
+    <link rel="alternate" hreflang="uk" href="https://8b8t.com/uk/privacy.html">
+    <link rel="alternate" hreflang="ur" href="https://8b8t.com/ur/privacy.html">
+    <link rel="alternate" hreflang="vi" href="https://8b8t.com/vi/privacy.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://8b8t.com/zh/privacy.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://8b8t.com/zh-tw/privacy.html">
+    <!-- /i18n:alternates -->
+</head>
+<body>
+    
+    <div id="header-placeholder"></div>
+    <main class="about-page-main">
+
+        <section class="about-hero outer">
+            <div class="about-hero-bg">
+                <picture>
+                    <source srcset="../assets/renders/2025-12-29_03.27.19.avif" type="image/avif">
+                    <img src="../assets/renders/2025-12-29_03.27.19.png" alt="8b8t tájkép">
+                </picture>
+                <div class="about-hero-overlay"></div>
+            </div>
+            <div class="inner about-hero-container">
+                <div class="about-hero-content">
+                    <span class="hero-badge">Jogi információk</span>
+                    <h1 class="about-hero-title">Adatvédelmi szabályzat</h1>
+                    <p class="about-hero-subtitle">Hogyan kezeli a XERA INC az adataidat, amikor a 8b8t szolgáltatásait használod.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="clean-content-section outer" id="more">
+            <div class="inner">
+                <div class="pp-wrap">
+
+                    <p class="pp-meta">Hatályos: 2026. február 21. &nbsp;·&nbsp; Üzemeltető: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Kanada</p>
+                <p class="pp-binding legal-binding">Ez a fordítás a kényelmedet szolgálja. Eltérés esetén kizárólag az <a href="../privacy.html">angol változat</a> kötelező érvényű.</p>
+
+                    <!-- Overview -->
+                    <div class="pp-card">
+                        <h2>Áttekintés</h2>
+                        <p>A 8b8t egy "Survival" Minecraft szerver, amelyet a kanadai Edmontonban (Alberta) bejegyzett és ott működő XERA INC üzemeltet és birtokol.</p>
+                        <p>Ez az Adatvédelmi szabályzat elmagyarázza, hogyan kezeljük az adatokat, amikor csatlakozol a szolgáltatásainkhoz vagy használod őket, beleértve a 8b8t Minecraft szervert (Java és Bedrock a <strong>8b8t.me</strong> címen), a weboldalunkat és a kapcsolódó funkciókat, mint a fiókregisztráció, a vásárlások és a játékon belüli hitelesítés.</p>
+                    </div>
+
+                    <div class="pp-card-note">
+                        <h2>Megközelítésünk</h2>
+                        <p>Elkötelezettek vagyunk a magánszférád védelme mellett, "Survival" szellemiségünkkel összhangban — minimális beavatkozás, maximális szabadság —, miközben védjük azt a kevés adatot, amelyet gyűjtünk. A játékosok IP-címeit semmilyen naplóban vagy adatbázisban nem rögzítjük és nem tároljuk.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- What we collect -->
+                    <div class="pp-card">
+                        <h2>Az általunk gyűjtött adatok</h2>
+                        <p>Csak a szerverélmény biztosításához szükséges minimális adatokat gyűjtjük:</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li><span><strong>Minecraft felhasználónév &amp; jelszó</strong> — Tároljuk a felhasználónevedet és a jelszavad hash-elt/titkosított változatát, kizárólag a szerveren történő hitelesítésedhez.</span></li>
+                            <li><span><strong>E-mail-cím</strong> — Csak ha önként megadod. Kizárólag 2FA-helyreállításhoz és a fiókkal kapcsolatos kommunikációhoz használjuk. Soha nem használjuk marketingre, és nem osztjuk meg harmadik felekkel.</span></li>
+                            <li><span><strong>Vásárlási / tranzakciós adatok</strong> — A CraftingStore, a PayPal és/vagy a Stripe gyűjti, amikor rangot vagy előnyöket vásárolsz. A teljes bankkártyaadatokat nem tároljuk; minden érzékeny feldolgozást ezek a szolgáltatók végeznek.</span></li>
+                            <li><span><strong>Játékon belüli naplók</strong> — Szokásos szervernaplók, beleértve a chatüzeneteket, a parancsokat és a játékosok utoljára rögzített koordinátáit. A szerver kezelésére és ritka viták esetén vizsgálatra használjuk.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-card">
+                        <h2>Amit nem gyűjtünk</h2>
+                        <ul class="pp-list">
+                            <li>A játékosok IP-címeit naplókban vagy adatbázisokban.</li>
+                            <li>A fent felsoroltakon túli személyes azonosítókat.</li>
+                            <li>Helyadatokat, böngészési előzményeket, eszközadatokat vagy a szerver alapvető működéséhez nem kapcsolódó analitikai követést.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Children -->
+                    <div class="pp-card">
+                        <h2>Gyermekek adatvédelme (COPPA-megfelelés)</h2>
+                        <p>Tudatosan nem gyűjtünk személyes adatokat 13 év alatti gyermekektől. A 8b8t-t és a kapcsolódó szolgáltatásokat nem 13 év alatti gyermekeknek szánjuk, és nem ösztönözzük a 13 év alatti felhasználókat a szerverhez való csatlakozásra vagy annak használatára.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Korhatár</h2>
+                        <p>A szerver felnőtteknek szóló témákat és korlátozás nélküli játékosviselkedést tartalmaz (beleértve a griefelést, a PvP-t és a chatet). <strong>13 éves és idősebb</strong> játékosoknak szól. Ha tudomást szerzünk arról, hogy 13 év alatti gyermektől gyűjtöttünk személyes adatot, azt haladéktalanul töröljük.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- How we use -->
+                    <div class="pp-card">
+                        <h2>Hogyan használjuk az adataidat</h2>
+                        <p>Adataidat kizárólag a következőkre használjuk:</p>
+                        <ul class="pp-list" style="margin-top: 14px;">
+                            <li>Hitelesítés és hozzáférés biztosítása a 8b8t szerverhez.</li>
+                            <li>Fiók-helyreállítás e-mailben (ha megadtad).</li>
+                            <li>Adományok és rang- vagy előnyvásárlások feldolgozása.</li>
+                            <li>Szervernaplók vezetése a stabil működés, a hibakeresés és (kivételes esetekben) fiókspecifikus problémák kivizsgálása érdekében.</li>
+                        </ul>
+                        <p style="margin-top: 14px;">Nem elemezzük, nem profilozzuk, nem adjuk el és nem osztjuk meg az adataidat reklám, marketing vagy bármilyen, a szerver működtetésén túli kereskedelmi célból.</p>
+                    </div>
+
+                    <!-- Data sharing -->
+                    <div class="pp-card">
+                        <h2>Adatmegosztás &amp; harmadik felek</h2>
+                        <ul class="pp-list">
+                            <li>A fizetési adatokat a CraftingStore, a PayPal és/vagy a Stripe dolgozza fel, amelyeknek saját adatvédelmi szabályzatuk és biztonsági szabványaik vannak.</li>
+                            <li>A felhasználónevedet, a jelszavad hash-ét, az e-mail-címedet vagy a naplókat nem osztjuk meg más harmadik felekkel, kivéve ha a törvény előírja.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Law enforcement -->
+                    <div class="pp-card">
+                        <h2>Együttműködés a bűnüldöző szervekkel</h2>
+                        <p>Felhasználói adatokat a bűnüldöző szerveknek vagy állami hatóságoknak csak <strong style="color: #d4d4d8;">bíró által aláírt érvényes bírósági végzés</strong> vagy szabályosan kibocsátott idézés alapján adunk ki. Nem teljesítünk informális kéréseket, bírói felügyelet nélküli parancsokat vagy nem bírói szervek követeléseit.</p>
+                        <p>Kizárólag az <strong style="color: #d4d4d8;">Egyesült Államok vagy Kanada hatóságainak</strong> érvényes jogi megkereséseire válaszolunk. Más joghatóságok kéréseit általában nem teljesítjük, kivéve ha megfelelő MLAT eljárás vagy azzal egyenértékű nemzetközi jogi kényszer kíséri őket.</p>
+                        <p>Minden adatközlés szigorúan a jogilag előírtra korlátozódik, és csak akkor adunk ki adatot, ha az állított jogsértés megalapozott, és a kérés minden jogi érvényességi követelménynek megfelel.</p>
+                    </div>
+
+                    <!-- GDPR -->
+                    <div class="pp-card">
+                        <h2>Jogaid &amp; GDPR</h2>
+                        <p>A 8b8t-t egy kanadai vállalat (XERA INC) üzemelteti, és nem célozza meg kifejezetten az Európai Unióban élő személyeket, illetve nem kínál nekik szolgáltatást olyan módon, amely kiterjedt GDPR-kötelezettségeket keletkeztetne. A GDPR szerinti érintetti kérelmeket (például hozzáférési, törlési vagy hordozhatósági kérelmeket) nem teljesítjük. Az ilyen kérelmeket figyelmen kívül hagyjuk.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Security -->
+                    <div class="pp-card">
+                        <h2>Biztonság</h2>
+                        <p>Észszerű intézkedéseket teszünk a nálunk tárolt kevés adat védelmére, beleértve a jelszavak titkosítását és hash-elését, a biztonságos adatbázis-gyakorlatokat és a sebezhetőségek folyamatos figyelését.</p>
+                    </div>
+
+                    <div class="pp-card-warn">
+                        <h2>Nincs garancia</h2>
+                        <p>Egyetlen rendszer sem 100%-ban biztonságos — különösen egy "Survival" környezetben, ahol gyakoriak a támadások. Folyamatosan dolgozunk a védelem javításán, beleértve a DDoS-védelmet és a hálózat megerősítését.</p>
+                    </div>
+
+                    <div class="pp-divider"></div>
+
+                    <!-- Contact -->
+                    <div class="pp-card">
+                        <h2>Kapcsolat</h2>
+                        <p>Ha kérdésed van ezzel az Adatvédelmi szabályzattal vagy adatkezelési gyakorlatunkkal kapcsolatban:</p>
+                        <div class="pp-contacts">
+                            <div class="pp-contact-row">
+                                <span class="label">8b8t szerverrel kapcsolatos kérdések</span>
+                                <span class="addr"><a href="mailto:contact@8b8t.me">contact@8b8t.me</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">Jogi ügyek &amp; bűnüldözés</span>
+                                <span class="addr"><a href="mailto:legal@xera.ca">legal@xera.ca</a></span>
+                            </div>
+                            <div class="pp-contact-row">
+                                <span class="label">XERA INC céges ügyek</span>
+                                <span class="addr"><a href="mailto:contact@xera.ca">contact@xera.ca</a></span>
+                            </div>
+                            <p class="pp-footer-note">A 8b8t használatával elismered, hogy elolvastad és megértetted ezt az Adatvédelmi szabályzatot.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                    
+                    <div id="footer-placeholder"></div>
+                        <script>window.I18N = {"lang": "hu", "locale": "hu-HU", "strings": {"Home": "Főoldal", "Chat": "Chat", "About": "Rólunk", "Stats": "Statisztikák", "Commands": "Parancsok", "Shop": "Bolt", "Vote": "Szavazás", "Blog": "Blog", "Terms": "Feltételek", "Community": "Közösség", "Telegram": "Telegram", "Videos": "Videók", "Vote for Server": "Szavazz a szerverre", "Server": "Szerver", "Track Site": "Követőoldal", "Server Status": "Szerverállapot", "Legal & Support": "Jogi ügyek és support", "Terms of Service": "Felhasználási feltételek", "Privacy Policy": "Adatvédelmi szabályzat", "Contact Us": "Kapcsolat", "Operated by XERA INC": "Üzemelteti: XERA INC", "Language": "Nyelv", "Loading the latest news…": "Legfrissebb hírek betöltése…", "No blog posts are available.": "Nincsenek elérhető blogbejegyzések.", "Untitled post": "Cím nélküli bejegyzés", "Read the latest update.": "Olvasd el a legfrissebb frissítést.", "Read": "Olvasás", "min read": "perc olvasás", "Unable to load the latest news.": "Nem sikerült betölteni a legfrissebb híreket.", "Copied IP:": "IP kimásolva:", "World Generation": "Világgenerálás", "Secure Seed Technology": "Biztonságos seed technológia", "The world is unique and cannot be cracked. We feature custom world generation to ensure fair exploration for everyone.": "A világ egyedi és nem lehet feltörni. Saját világgenerálásunk mindenkinek tisztességes felfedezést biztosít.", "Fair Play": "Tisztességes játék", "Custom Anti-Cheat": "Saját anti-cheat", "We have our own anti-cheat designed specifically for \"Survival\" gameplay. No generic, cancer ACs like NCP or Grim that ruin the experience.": "Saját anti-cheatünk van, kifejezetten \"Survival\" játékra tervezve. Nincsenek általános, rákos AC-k, mint az NCP vagy a Grim, amelyek tönkreteszik az élményt.", "Combat Evolved": "A harc fejlődése", "Spear PvP Meta": "Lándzsás PvP meta", "We have multitasking and Spear PVP meta. While Crystal PvP is vanilla, spears offer a superior air advantage when paired with elytrafly.": "Nálunk van multitasking és lándzsás PvP meta. Bár a Crystal PvP vanilla, a lándzsák elytraflyjal kombinálva komoly légi előnyt adnak.", "Gameplay": "Játékmenet", "20+ Custom Commands": "20+ saját parancs", "We have dozens of commands that improve the quality of life drastically. Designed to make the server less tedious.": "Több tucat parancsunk van, amelyek drasztikusan javítják a játékélményt. Úgy terveztük őket, hogy a szerver kevésbé legyen fárasztó.", "Updates": "Frissítések", "Latest Minecraft Version": "Legújabb Minecraft verzió", "We are always up to date. Version 26.2 is recommended so you can enjoy the newest blocks and features.": "Mindig naprakészek vagyunk. A 26.2-es verzió ajánlott, hogy élvezhesd a legújabb blokkokat és funkciókat.", "Kills": "Ölések", "Deaths": "Halálok", "Mob Kills": "Megölt mobok", "Time Played": "Játékidő", "Blocks Broken": "Kitört blokkok", "TNT Used": "Felhasznált TNT", "Obsidian Mined": "Kibányászott obszidián", "Netherite Blocks Mined": "Kibányászott netherit blokkok", "Player Not Found": "Játékos nem található", "This player has no recorded stats or has never joined 8b8t.": "Ennek a játékosnak nincsenek rögzített statisztikái, vagy soha nem csatlakozott a 8b8t-hez.", "Connection Error": "Kapcsolódási hiba", "Unable to reach the stats server. Try again in a moment.": "A statisztikai szerver nem érhető el. Próbáld újra egy kicsit később.", "players": "játékos", "players online": "játékos online", "status unavailable": "állapot nem elérhető", "Top 5 players": "Top 5 játékos", "Unavailable": "Nem elérhető", "Unknown": "Ismeretlen", "This translation is provided for convenience. If anything differs, the <a href=\"__EN__\">English version<\/a> is the only binding one.": "Ez a fordítás a kényelmedet szolgálja. Eltérés esetén kizárólag az <a href=\"__EN__\">angol változat<\/a> kötelező érvényű."}};</script>
+<script src="../assets/components.js?v=20261208-langpicker"></script>
+    <script src="../assets/script.js?v=20261207-lang"></script>
+                </body>
+                </html>

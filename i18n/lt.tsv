@@ -1,0 +1,412 @@
+# Lithuanian (lt). id<TAB>translation, ids from i18n/en.tsv.
+33438e97	8b8t - "Survival" nuo 2016 m.
+a6766067	8b8t yra nuolatinis Minecraft "Survival" serveris, įkurtas 2016 m. Jokių atstatymų, jokių taisyklių, grynas išgyvenimo kelių žaidėjų režimas. Prisijunk šiandien prie seniausio ne vanilla "Survival" serverio.
+2c91c243	8b8t - "Survival" nuo 2016 m.
+b74076c6	8b8t kraštovaizdis
+9bbbff03	8b8t logotipas
+11f432af	SENIAUSIAS NE VANILLA IŠGYVENIMO SERVERIS
+99c40509	Nuolatinis Minecraft išgyvenimo kelių žaidėjų režimas. Įkurtas 2016 m. Jokių atstatymų. Milžiniškas mastas.
+caa91536	Java &amp; Bedrock IP: 8b8t.me
+b1b685b4	žaidėjų prisijungę dabar
+d3fa4661	Kodėl žaisti 8b8t?
+a8e60869	Dešimtmetis istorijos, nuolatinis pasaulis ir pačių sukurta infrastruktūra, skirta didelio masto išgyvenimo kelių žaidėjų režimui.
+b03907e0	Saugus seed
+da81f6f1	Savas pasaulio generavimas, kurio neįmanoma nulaužti.
+999648ba	Savas anti-cheat
+eae8b179	Sukurtas specialiai išgyvenimui, o ne koks nors bendras šlamštas.
+5ad68fc6	Ieties PvP meta
+3bf4eed0	Unikali kovos mechanika, kurioje dominuoja ietis.
+e179b0e1	20+ patogumo komandų
+f08e1e54	Gerokai pagerina išgyvenimo patirtį.
+2a2e9c3f	Naujausia versija
+fad913b1	Visada atnaujinta iki naujausių Minecraft versijų.
+78474ad8	Funkcijos paveikslėlis
+a48e4651	Pasaulio generavimas
+ad6bbc73	Saugaus seed technologija
+e662a8df	Pasaulis yra unikalus ir jo neįmanoma nulaužti. Savas pasaulio generavimas užtikrina sąžiningą tyrinėjimą visiems.
+1fba773e	Iš 8b8t tinklaraščio
+4e115e2b	Naujausios naujienos
+84ef0f9f	Serverio atnaujinimai, bendruomenės akcentai ir kūrimo užrašai.
+77966641	Visos naujienos
+9a271849	Įkeliamos naujausios naujienos…
+5a626736	8b8t galerija
+a29cb641	Žvilgsnis už dykvietės ribų – į statinius ir mūsų 6 metų žemėlapio istoriją.
+d790b402	Dažniausiai užduodami klausimai
+0abdadc1	Naujas serveryje? Štai ką reikia žinoti.
+ddc562c7	Kas yra 8b8t?
+abae26fc	8b8t yra žaidėjų valdomas išgyvenimo kelių žaidėjų serveris. Skirtingai nei daugelyje Minecraft serverių, žaidimas beveik neribojamas, o komanda kišasi minimaliai. Žaidėjai laisvai tyrinėja, stato, varžosi ir savo veiksmais keičia pasaulį.
+e2ffd2cc	Kiek metų 8b8t?
+14febae1	8b8t kaip projektas gyvuoja beveik 10 metų. Jo pradžia – 0b0t, kurį iš pradžių sukūrė 8ut; Leeewith3Es tapo savininku 2016 m. gruodį, nusipirkęs domeną. 2019 m. kovą serveris pervadintas į 6b9t, o 2019 m. birželį – į 6b6t. Originalus 2016 m. 0b0t žemėlapis išsaugotas archyvui, bet nėra viešas. <br> Dabartinis veikiantis pasaulis yra maždaug 5 metų. Jis sugeneruotas 2020 m. rugpjūtį kaip laikinas žemėlapis ir paleistas 2021 m. sausį, pakeitus ankstesnį 6b6t žemėlapį, kuris buvo atstatytas dėl sugadintų duomenų. Nuo tada serveris vadinasi 8b8t. <br> Kad toks atstatymas niekada nepasikartotų, kasdien darome pasaulio atsargines kopijas. Jei kada nors duomenys būtų sugadinti ar prarasti, galime atkurti naujausią kopiją, o ne prarasti žemėlapį.
+0922a3d5	Kodėl 8b8t.org nukreipia mane į kitą serverį?
+40ca2de3	Domenas 8b8t.org <b>nėra</b> mūsų. Jį nusipirko kito serverio savininkai, kad žaidėjai manytų, jog jungiasi prie tikrojo 8b8t. Taip nėra – o 8b8t.org nuo tada Mojang užblokavo. Tikrasis 8b8t IP adresas yra <b>8b8t.me</b> (arba mūsų alternatyvos <b>8b8t.ca</b> ir <b>8b8t.net</b>). Veikiame nuo 2016 m. ir esame originalus 8b8t. Jei nenaudojai vieno iš šių adresų, esi ne tikrajame serveryje.
+d0ac916f	Ar yra alternatyvių IP adresų?
+5bb70829	Taip. Be <b>8b8t.me</b>, gali prisijungti per <b>8b8t.ca</b> arba <b>8b8t.net</b>. Visi trys veda į tą patį serverį tiek Java, tiek Bedrock, tad naudok tą, kuris tau veikia geriausiai. Tai vieninteliai mūsų oficialūs adresai.
+eaa9cc95	Kaip dubliuoti daiktus?
+74c10eab	Naudok Lava Dupe. Žiūrėk <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe pamoką</a>. Atmink, kad dubliavimo mechanikoms reikia balsuoti.
+66d499ba	Kaip pranešti apie klaidą?
+97550565	Pranešimus apie klaidas ar pasiūlymus siųsk adresu <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>. Paprastai atsakome per 48–72 valandas.
+31fb8d1d	Ar tai 2b2t alternatyva?
+731de4b3	Esame savarankiška bendruomenė. Skirtingai nei dabartinis 2b2t ar Constantiam, griežtai laikomės išgyvenimo kelių žaidėjų režimo principų ir neribojame žaidimo.
+a29316c1	Ar 8b8t yra Pay-to-Win (P2W)?
+3ad63cce	Nors rėmėjams suteikiame privalumų, pagrindinis žaidimas subalansuotas. Gali lengvai klestėti ir varžytis neišleidęs nė cento.
+30d41c45	Galerijos paveikslėlis
+cc94f8dd	Apie mus - 8b8t "Survival"
+1b4d907f	Sužinok apie 8b8t – seniausią ne vanilla Minecraft "Survival" išgyvenimo serverį. Įkurtas 2016 m., be atstatymų ir milžiniško masto.
+717c3647	Apie mus - 8b8t "Survival"
+059083ac	Nuolatinis išgyvenimo serveris · Įkurtas 2016 m.
+d6f6f6a3	Apie 8b8t
+10567e6f	Seniausias ne vanilla išgyvenimo serveris. Pasaulis, kurį visą parašė jo žaidėjai.
+32e9a894	Sukurtas ištverti laiką.
+95cf793c	8b8t veikia su <strong>minimaliu administracijos kišimusi</strong>, leisdamas pasauliui keistis per žaidėjų veiksmus. Žaidimą valdo žaidėjai, ribojimų mažai – nuolatinis pasaulis, kurį laikui bėgant formuoja bendruomenė.
+dfe5822c	Veikia nuo
+ae5b5d0e	Dešimtmetis veiklos
+874a0591	Unikalūs žaidėjai
+e4284b16	Ir vis daugėja
+4a260b32	Dabartinis žemėlapis
+a6b1f2fe	Nepaliestas nuo rugpj. 18 d.
+85fe1668	Vienas pasaulis.<br>Kelios epochos.
+d429e726	Dešimtmetis išgyvenimo, trys pavadinimai, viena tapatybė.
+01a34dc6	Gimęs kaip 0b0t
+b142ab90	Leee sukūrė jį kaip ne vanilla išgyvenimo alternatyvą 2b2t ir jo begalinėms eilėms.
+e50fd5cc	Pervadintas į 6b6t
+667971a9	Praradus originalų domeną, serveris gavo naują pavadinimą. Jo žemėlapis veikė nuo 2019 m. kovo 3 d. iki 2020 m. balandžio.
+255196ee	Naujas pasaulis
+69bde71c	Dėl aparatinės įrangos gedimo senasis žemėlapis tapo nepasiekiamas. Dabartinis pasaulis sukurtas 2020 m. rugpjūčio 18 d. – ir nuo tada nebuvo atstatytas.
+debd9fb8	8b8t šiandien
+d5be6b6d	Atgimęs kaip 8b8t, serveris tęsia tą patį pasaulį – šešeri metai žaidėjų istorijos ir toliau.
+91ba162b	Po gaubtu
+17fb7245	8b8t veikia su labai pritaikytu <strong>Folia forku</strong>, kurio daugiagijo našumo įprasti serveriai negali prilygti. Mūsų pagrindinis įskiepis <strong>8b8tCore</strong> yra pažangiausia kada nors sukurta nelegalių daiktų prevencijos sistema – ji saugo serverį bitų srauto lygiu.
+b74d0d4b	Procesorius
+89c8a285	Atmintis
+9e092dda	Saugykla
+301aacf9	14,6 TB įmoninių SSD RAID 0 masyve
+d219c681	Vieta
+1efc1e8a	Edmontonas, Albertos provincija, Kanada
+b97a0881	Ar 8b8t.me leidžiama naudoti hakus?
+7a4e838a	Taip. Kliento pusės modai/hakai leidžiami, bet naudojame anti-cheat, kad serveris išliktų stabilus ir būtų mažiau lago dėl išnaudojamų klientų.
+6acbeab8	Kodėl vyksta nelegalių daiktų renginiai?
+44a9017a	Nelegalių daiktų renginiai – tai būdas užsidirbti pinigų serveryje. Mes iš savo serverio pelno negauname, o mūsų nelegalių daiktų prevencijos sistema leidžia po renginio atšaukti daiktus.
+14ed0659	Kodėl yra /homes, /tpa ir pan.?
+42f31cb3	Būdami pirmuoju ne vanilla išgyvenimo serveriu, supaprastinome daugumą varginančių užduočių. Dauguma mūsų žaidėjų mėgsta tokias komandas, nes su mažiau žmonių lengviau statyti milžiniškus statinius.
+50e69387	Koks yra 8b8t seed?
+3b9e02d6	Seed užšifruotas Blake3 Digest algoritmu – tai vienakryptė funkcija, sauganti pasaulio reljefą nuo piktnaudžiavimo, pavyzdžiui, blokų pasukimo, bedrock ir reljefo analizės. Druską laikome paslaptyje.
+92c89dda	Ar galiu prisijungti prie 8b8t per Bedrock?
+b7b2e6db	Taip, palaikome Bedrock Edition tuo pačiu IP adresu kaip Java, <strong>8b8t.me</strong>, su prievadu <strong>19132</strong>.
+428f7572	Taip. Be <strong>8b8t.me</strong>, gali prisijungti per <strong>8b8t.ca</strong> arba <strong>8b8t.net</strong>. Visi trys veda į tą patį serverį tiek Java, tiek Bedrock, tad naudok tą, kuris tau veikia geriausiai. Tai vieninteliai mūsų oficialūs adresai.
+73e43047	Pagrindinis būdas – <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe</a>.
+2f7d5fc3	Kam priklauso 8b8t?
+1dbd38c8	8b8t priklauso ir jį valdo nedidelė <strong>XERA INC</strong> komanda. Rašyk mums <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
+00ff3ef1	Serverį valdo &amp; jam priklauso XERA INC. Rašyk mums <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> arba prisijunk prie <a href="http://telegram.8b8t.me/">Telegram serverio</a>.
+059fa88f	Komandos - 8b8t "Survival"
+c1b45d5d	Visas 8b8t Minecraft "Survival" serveryje prieinamų komandų sąrašas.
+53d0bf40	Komandos - 8b8t "Survival"
+21efbfe8	Žaidėjo žinynas
+d7f388ce	Serverio komandos
+9f248415	Visos šiuo metu 8b8t prieinamos komandos. Kai kurioms komandoms reikia rango iš <a href="https://shop.8b8t.me">parduotuvės</a> arba balsuojant gautos prieigos.
+8901895f	Komanda
+55f8ebc8	Aprašymas
+29814c6e	Reikalingas rangas
+c86c7ec6	Teleportuoja pas kitą žaidėją
+409fcadf	Žaidėjai, neturintys 100 valandų žaidimo laiko ar rango, negalės to naudoti spawn zonoje.
+75f52718	Nemokamai
+596fc414	Teleportuoja žaidėją pas tave
+0b686ca2	Priima teleportacijos prašymą
+fe33a3e9	Atmeta teleportacijos prašymą
+7a6f8c78	Atšaukia laukiantį teleportacijos prašymą
+0c1bddaf	Grąžina į paskutinę tavo vietą
+91100f78	Teleportuoja į hotspot
+827e9949	Teleportuoja į nustatytus namus
+4ee521b5	Ištrina išsaugotus namus
+519cf9c5	Nustato namus
+9b0a3d85	Pakeičia tavo skin į bet kurio Minecraft vartotojo
+eef82f27	Nuoroda į balsavimo puslapį (sena komanda)
+63552609	Parodo Discord informaciją (sena komanda)
+9505aa70	Nužudo tavo veikėją
+5e1eb9cc	Ignoruoja žaidėją
+e5918639	Nustoja ignoruoti žaidėją
+a59cacd8	Parodo tavo ignoruojamųjų sąrašą
+25c856a4	Siunčia žinutę žaidėjui
+7fe54200	Pakeičia tavo slaptažodį (tik cracked žaidėjams)
+0a945a29	Parodo pasaulio dydį ir bendrą prisijungusių žaidėjų skaičių
+ed78953a	Parodo tavo regiono TPS informaciją
+2525edb4	Įjungia/išjungia fantomų atsiradimą End pasaulyje
+06fbb86c	Įjungia/išjungia kitų žaidėjų pasiekimus pokalbyje
+792a8867	Įjungia/išjungia žaidėjų mirties žinutes
+b6e4b56d	Parodo žaidėjo prisijungimo datą
+f2b43f3e	Parodo, kada žaidėjas paskutinį kartą prisijungė
+992c6796	Perjungia tarp vanilla ir savos 8b8t lyderių lentelės
+bb09b18b	Įjungia/išjungia žaidėjų prisijungimo žinutes
+574e9a75	Įjungia/išjungia pokalbį
+dbc27a4d	Sukuria svetainės pokalbio paskyros nustatymo nuorodą
+dd48a114	Rangas
+e2921c2b	Sukuria svetainės pokalbio paskyros slaptažodžio atkūrimo nuorodą
+3d5f7c62	Įjungia/išjungia pranešimus
+c36351ce	Balsavęs/Rangas
+cbe62d02	Pakeičia tavo slapyvardį
+a1df01d3	Pakeičia daikto spalvą
+5abc9835	Įjungia/išjungia tavo [rango] žymę
+56128862	Pervadina daiktą
+4e65c559	Atidaro tavo Ender skrynią
+0ff3ca0c	Sukuria hotspot
+cdf79215	Ultra rangas
+d8f71af7	Pakeičia tavo titulo spalvą
+41406c3d	Individualus rangas
+bb3df19c	Balsuok - 8b8t "Survival"
+94060b8d	Balsuok už 8b8t Minecraft "Survival" serverį serverių sąrašuose ir gauk prizų.
+4363330a	Balsuok - 8b8t "Survival"
+3d781545	Paremk serverį
+dec9a1bd	Balsuok už 8b8t
+e1b10ccb	Padėk daugiau žaidėjų atrasti šį pasaulį ir už jo esančią bendruomenę.
+04ebc48e	Pasirink platformą.
+50ebe44e	Naudojimo sąlygos - 8b8t
+16f68683	8b8t Minecraft "Survival" serverio naudojimo sąlygos.
+902c91d9	Teisinė informacija
+0c8a9a95	Naudojimo sąlygos
+acb04f9e	Taisyklės ir teisinės sąlygos, taikomos naudojantis 8b8t paslaugomis.
+d9a70fda	Paskutinį kartą atnaujinta · 2026 m. lapkričio 4 d.
+0efc2e6b	Apžvalga
+4f095a02	8b8t yra nuolatinis išgyvenimo kelių žaidėjų serveris, paremtas žaidėjų valdomu žaidimu ir minimaliu administracijos kišimusi. Žaidėjai gali tyrinėti, statyti, varžytis, bendrauti ir savo veiksmais formuoti pasaulį, laikydamiesi šių Naudojimo sąlygų ir taikomų įstatymų.
+3a42a356	Serveryje gali pasitaikyti tokių žaidimo veiksmų kaip griefinimas, kovos tarp žaidėjų, modifikuotų klientų naudojimas ir šiurkšti kalba. Tačiau draudžiamas elgesys, susijęs su neteisėtu turiniu, žala realiame pasaulyje, grasinimais, išnaudojimu, piktnaudžiavimu infrastruktūra ar kitais šių Sąlygų pažeidimais.
+8835666c	8b8t gerbia teisėtą saviraišką. Niekas šiose Sąlygose neleidžia neteisėto elgesio, neatleidžia vartotojo nuo atsakomybės už savo veiksmus ir neriboja mūsų teisės apsaugoti paslaugą, jos vartotojus ir XERA INC.
+d1f25f95	Įstatymų laikymasis
+7e2192be	Privalai laikytis visų tau ir tavo naudojimuisi paslaugomis taikomų įstatymų ir teisės aktų, įskaitant taikomą Kanados teisę. Neteisėta veikla mūsų paslaugose ar per jas draudžiama ir gali lemti prieigos apribojimą, susijusių įrašų išsaugojimą ir pranešimą atitinkamoms institucijoms, kai to reikalauja ar leidžia įstatymai.
+a7ea5220	Nulinė tolerancija vaikų seksualinės prievartos medžiagai (CSAM)
+f208a9fe	8b8t taiko nulinės tolerancijos politiką vaikų seksualinės prievartos medžiagai (CSAM) ir bet kokiam turiniui, vaizduojančiam, propaguojančiam ar palengvinančiam seksualinę prievartą prieš nepilnamečius ar jų išnaudojimą. Tai apima, be kita ko:
+f65d83b0	Vaizdus, vaizdo įrašus, tekstus, aprašymus, nuorodas ar užuominas į vaikų seksualinį išnaudojimą bet kokia forma.
+79243706	Neteisėtus mapartus, lenteles, knygas, pokalbio žinutes, inventoriaus ar ender skrynios turinį ar bet kokią kitą žaidimo laikmeną, kurioje yra tokia medžiaga arba nuoroda į ją.
+ad6640f3	Viliojimą (grooming), kurstymą ar bet kokį parengiamąjį elgesį, susijusį su vaikų išnaudojimu.
+782d32f9	Draudžiami veiksmai
+f0273a41	CSAM įkėlimas, saugojimas, nuorodų į ją pateikimas, prašymas, dalijimasis, platinimas ar turėjimas bet kokia forma.
+cdf0868b	Nuorodų, privačių žinučių ar kito turinio, kuriame yra CSAM, kuris palengvina prieigą prie jos ar jos prašo, siuntimas.
+c995e61b	Bandymas pranešti apie įtariamą CSAM dalijantis medžiaga, darant jos ekrano kopijas, ją atgaminant, persiunčiant ar įkeliant iš naujo.
+3651f87a	Pranešimas apie įtariamą CSAM
+52188763	Jei aptiksi įtariamą CSAM, atlik šiuos veiksmus:
+54466fba	Nesąveikauk su turiniu, nežiūrėk jo pakartotinai, neišsaugok, nedaryk ekrano kopijų, nesidalink ir nepersiųsk.
+ca38cafc	Nesiųsk medžiagos 8b8t komandai ir neskelbk jos jokiame serveryje, Discord, Telegram, pagalbos užklausoje, el. laiške ar kitame ryšio kanale.
+1fe439da	Nedelsdamas pranešk apie tai tiesiogiai atitinkamoms institucijoms.
+cc394c63	<strong>Kanada:</strong> Canadian Centre for Child Protection — <a href="https://www.cybertip.ca/" target="_blank">cybertip.ca</a>
+fbdade94	Jei esi ne Kanadoje, kreipkis į vietos teisėsaugą.
+bdc7b166	Komandos politika dėl CSAM
+a9c67e29	8b8t komanda ir administratoriai nėra pasirengę gauti, peržiūrėti, saugoti ar tirti įtariamos CSAM. Nesiųsk komandai pačios medžiagos, ekrano kopijų, kopijų ar tiesioginių nuorodų. Paskyros, kurios per bet kurią XERA INC paslaugą perduoda ar platina tokią medžiagą, gali būti visam laikui apribotos ir apie jas pranešta atitinkamoms institucijoms.
+6fe87d84	Ši politika skirta apsaugoti vartotojus ir komandą bei užtikrinti, kad pranešimai pasiektų organizacijas ir institucijas, išmokytas juos saugiai tvarkyti.
+c2570371	Kitas draudžiamas elgesys
+c4bf3d68	Toliau nurodytas elgesys draudžiamas serveryje, svetainėje, parduotuvėje, pagalbos kanaluose ir susijusiose bendruomenės paslaugose:
+9b4359a6	Dalijimasis neteisėtu turiniu, jo platinimas, prašymas ar nuorodų į jį pateikimas.
+777428b2	Doxxing, swatting, tikėtini grasinimai smurtu realiame pasaulyje, turto prievartavimas, persekiojimas ar neteisėtas priekabiavimas.
+4feddf72	Turinys ar elgesys, kuris išnaudoja, seksualizuoja, vilioja ar kitaip kenkia nepilnamečiams.
+90da7284	Apsimetinėjimas XERA INC ar 8b8t komanda siekiant sukčiauti, pavogti paskyras ar kitų žalingų tikslų.
+10319fb4	Paslaugų naudojimas koordinuoti atakas prieš žmones, paskyras, sistemas ar infrastruktūrą.
+725377b5	Pažeidimai, susiję su žala realiame pasaulyje ar sunkiu neteisėtumu, gali lemti nedelsiant taikomus apribojimus, nuolatinį prieigos atėmimą, paskyros duomenų pašalinimą ir (arba) pranešimą institucijoms.
+a21caa94	Religinių vertybių, LGBTQ+ aktyvizmo ir politinio turinio politika
+701b929c	8b8t valdo krikščioniška įmonė XERA INC, vadovaudamasi Biblija ir tradicinėmis krikščioniškomis vertybėmis grindžiamais valdymo principais.
+8c0167c6	8b8t oficialiai nepritaria, neremia ir nepatvirtina LGBTQ+ judėjimų, tos pačios lyties asmenų santuokų, translytiškumo ideologijos, islamo religinių ideologijų ar politinio aktyvizmo, prieštaraujančio mūsų bibliniams principams.
+bcbeda2c	Pasiliekame teisę apriboti, nutildyti, sustabdyti ar visam laikui užblokuoti vartotojus, kurie naudoja mūsų Minecraft serverį ar oficialias bendruomenės platformas propaguoti politines ar ideologines žinutes, kurios, vadovybės nuomone, prieštarauja mūsų krikščioniškiems įsitikinimams ir bibliniams principams.
+f1c3927e	Tai apima aktyvizmą, susijusį su LGBTQ+ klausimais, lytine tapatybe, pageidaujamais įvardžiais, tos pačios lyties asmenų santuokomis, islamo religiniais mokymais, ir politinius judėjimus ar ideologijas, kurias vadovybė laiko nesuderinamomis su Biblijos mokymu.
+f64c3cf8	Šios taisyklės reglamentuoja elgesį ir aktyvizmą mūsų bendruomenėje. Žaidėjo seksualinė orientacija, lytinė tapatybė, religija ar politinė priklausomybė savaime nėra pažeidimas.
+74bf0b91	8b8t ir XERA INC pasilieka visišką diskreciją aiškinti ir taikyti šią politiką, laikydamiesi taikomų įstatymų.
+c6c9b43a	Serverio vientisumas
+eac5cbb7	Negalima tyčia kenkti paslaugų saugumui, prieinamumui ar stabilumui. Draudžiama veikla, be kita ko, apima neteisėtą prieigą prie paskyrų, prisijungimo duomenų vagystę, paslaugos trikdymo (DoS) atakas, piktavališką spragų išnaudojimą, techninių apribojimų apėjimą ar tyčinį perteklinės apkrovos kūrimą serveriui, proxy, svetainei, duomenų bazei ar tinklo infrastruktūrai.
+ffac57ce	Automatizuotos sistemos, neigiamai veikiančios serverio našumą, žaidimo sąžiningumą ar infrastruktūrą, gali būti apribotos. Tai apima automatizuotą daiktų ar rinkinių dalijimą, žalingus botų tinklus, perteklinį automatizuotą keliavimą, tyčinį masinį chunkų generavimą ar automatizavimą, skirtą trikdyti kitus vartotojus ar išeikvoti išteklius.
+bd926a60	XERA INC gali taikyti techninius apribojimus, pašalinti žalingą automatizavimą, apriboti prieigą ar imtis kitų pagrįstų priemonių paslaugos prieinamumui ir saugumui apsaugoti.
+dd44e133	Vartotojų sukurtas turinys
+a9f24a93	Pokalbio žinutės, statiniai, map art, knygos, lentelės, vartotojų vardai, skinai ir kita vartotojų pateikta ar sukurta medžiaga yra vartotojų sukurtas turinys. Vartotojai yra visiškai atsakingi už turinį, kurį kuria, įkelia, saugo, perduoda ar kuriuo dalijasi.
+26ea3b9f	XERA INC reguliariai iš anksto netikrina viso vartotojų sukurto turinio. Pasiliekame teisę pašalinti ar apriboti turinį ir paskyras, kai pagrįstai manome, kad jie pažeidžia šias Sąlygas, taikomus įstatymus, platformų reikalavimus ar kelia grėsmę paslaugų saugumui ir veikimui.
+b6619080	Pateikdamas turinį paslaugoms, suteiki XERA INC neišimtinę, pasaulinę, neatlygintiną licenciją talpinti, saugoti, atgaminti, rodyti ir apdoroti šį turinį tik tiek, kiek pagrįstai būtina paslaugoms teikti, apsaugoti, prižiūrėti, populiarinti ir tobulinti.
+41138f8c	Prieigos ir paskyros sąlygos
+fc199d32	Esi atsakingas už savo paskyros, vartotojo vardo, prisijungimo duomenų ir susietų paslaugų kontrolę.
+87409a1c	Prieiga prie serverio, svetainės, parduotuvės, pokalbio, pagalbos ar susijusių paslaugų gali būti apribota, sustabdyta ar nutraukta, kai to reikia šioms Sąlygoms įgyvendinti, paslaugoms apsaugoti, įstatymams laikytis ar saugumo ir veiklos rizikoms valdyti.
+f21e1cfe	Rangai ir privalumai gali būti atimti, jei jie susiję su sukčiavimu, mokėjimų atšaukimais (chargeback), piktnaudžiavimu ar šių Sąlygų pažeidimais.
+336d9d76	XERA INC bet kada gali keisti, pakeisti, sustabdyti ar nutraukti paslaugos funkcijas, rangus, privalumus, pasaulius, domenus ar integracijas.
+37a7430d	Visi pirkimai galutiniai — Pinigų grąžinimo politika
+c746aa89	<strong>Visi pirkimai yra galutiniai. XERA INC dėl jokios priežasties savanoriškai negrąžina pinigų.</strong> Tai taikoma rangams, patobulinimams, prenumeratoms, virtualiems daiktams, valiutoms, paketams ir visiems kitiems skaitmeniniams pirkiniams, nepriklausomai nuo to, ar įsigyti privalumai buvo panaudoti.
+cf7be78e	Savanoriškai negrąžinsime pinigų, nekeisime, nesuteiksime kredito ar kompensacijos dėl serverio prastovų, techninės priežiūros, blokavimų, paskyros apribojimų, privalumų pakeitimų, paslaugos nutraukimo, pasaulio atstatymų, namų ar kitų žaidėjo duomenų praradimo, aparatinės įrangos gedimų, atsarginių kopijų nesėkmių ar nuo mūsų nepriklausančių įvykių.
+bdd3ef79	Ši politika taikoma visame pasaulyje tiek, kiek leidžia įstatymai. Niekas šiose Sąlygose nepanaikina ir neriboja privalomų vartotojų apsaugos priemonių, įstatyminių teisių gynimo būdų ar teisėtų mokėjimo ginčų, kurių pagal taikomus įstatymus negalima atsisakyti.
+9dfd8090	Mokėjimų atšaukimai ir mokėjimo ginčai
+0e5105c1	Apgaulingi ar piktnaudžiaujantys mokėjimo ginčai gali lemti įsigytų privalumų atėmimą, paskyros apribojimus, susijusių įrašų pateikimą mokėjimų tvarkytojui ar kitus teisėtus veiksmus. XERA INC nebaudžia klientų vien už tai, kad jie naudojasi neatsisakomomis įstatyminėmis teisėmis ar sąžiningai pateikia teisėtą ginčą.
+0c237a5d	Pasaulio atstatymai, techniniai gedimai ir duomenų praradimas
+8b4460aa	<strong>XERA INC bet kada, su išankstiniu pranešimu ar be jo, gali atstatyti, pakeisti, iš naujo sugeneruoti, keisti ar ištrinti bet kurį 8b8t serverio pasaulį, dimensiją, duomenų bazę ar susijusius žaidėjų duomenis tiek, kiek leidžia taikomi įstatymai.</strong> Serverio nuolatinio pasaulio žaidimo modelis negarantuoja, kad bet kuris pasaulis ar žaidėjo pažanga bus išsaugoti neribotą laiką.
+a47c7dda	Atstatymai ar duomenų praradimas gali įvykti dėl veiklos sprendimų, techninių problemų, programinės įrangos klaidų, duomenų bazės sugadinimo, SSD ar HDD gedimo, RAID gedimo, atsarginių kopijų ar atkūrimo klaidų, kibernetinių atakų, elektros ar tinklo sutrikimų, prieglobos pertrūkių, žmogiškosios klaidos ar nuo mūsų pagrįstai nepriklausančių įvykių, įskaitant stichines nelaimes ir kitas nenugalimos jėgos (force majeure) aplinkybes.
+f4f358ff	XERA INC negarantuoja nuolatinio inventorių, ender skrynių, išsaugotų namų, teleportacijos vietų, bazių, statinių, struktūrų, statistikos, pasiekimų, žaidėjų pažangos, virtualių balansų ar kitų žaidimo duomenų prieinamumo, vientisumo ar atkuriamumo. Atsarginės kopijos gali būti daromos, tačiau negarantuojama, kad jos bus išsamios, naujausios ar atkuriamos.
+23752fbf	Įvykus atstatymui ar duomenų praradimui, XERA INC neprivalo atkurti prarastų pasaulių, atkurti žaidėjų informacijos, pakeisti virtualių daiktų ar suteikti savanoriško pinigų grąžinimo ar kompensacijos, išskyrus atvejus, kai to reikalauja taikomi įstatymai.
+6831b233	Teisinis pranešimas
+ccd672fc	Šios Sąlygos sudaro susitarimą tarp tavęs ir XERA INC dėl naudojimosi paslaugomis. Jei kuri nors nuostata pripažįstama negaliojančia ar neįgyvendinama, likusios nuostatos lieka galioti tiek, kiek leidžia įstatymai.
+e55785ed	Paslaugos teikiamos principu „tokios, kokios yra“ ir „tokios, kokios prieinamos“, be garantijų dėl nepertraukiamo prieinamumo, veikimo be klaidų, duomenų išsaugojimo, suderinamumo ar tinkamumo konkrečiam tikslui, kiek tai leidžia įstatymai.
+77b0c180	Kiek tai leidžia įstatymai, XERA INC neprisiima atsakomybės už prarastus daiktus, prarastus statinius, pasaulio atstatymus, prastovas, paslaugų sutrikimus, paskyros praradimą, duomenų praradimą ir netiesioginę, atsitiktinę, specialiąją ar pasekminę žalą, kylančią dėl naudojimosi paslaugomis. Niekas šiose Sąlygose neriboja atsakomybės ar teisių gynimo būdų, kurių teisiškai negalima pašalinti.
+0d44c7ce	Teisiniais klausimais ar norėdamas pranešti apie neteisėtą veiklą (išskyrus CSAM — žr. aukščiau): <a href="mailto:legal@xera.ca">legal@xera.ca</a>
+b6624a35	Paslaugų apimtis
+5644790a	Šios Sąlygos taikomos visoms XERA INC paslaugoms, įskaitant, be kita ko:
+972cdc4d	8b8t Minecraft serverius ir susijusias žaidimų paslaugas
+0a772b5d	8b8t.me, 8b8t.ca, 8b8t.net ir kitas XERA INC svetaines bei domenus
+7ec295a3	XERA INC valdomas parduotuves, pagalbos sistemas, API, proxy, autentifikavimo paslaugas ir bendruomenės platformas
+0f2c4cda	Kartais galime atnaujinti šias Sąlygas. Atnaujinta versija įsigalioja ją paskelbus, nebent nurodyta vėlesnė įsigaliojimo data. Toliau naudodamasis paslaugomis po atnaujinimo sutinki su pakeistomis Sąlygomis.
+c8fee8ea	Sutikimas
+700c08a3	Prisijungdamas prie bet kurios XERA INC paslaugos ar ja naudodamasis patvirtini, kad perskaitei šias Sąlygas ir su jomis sutinki. Jei nesutinki, turi nustoti naudotis paslaugomis. Pažeidimai gali lemti turinio pašalinimą, rangų ar privalumų praradimą, prieigos apribojimus, paskyros panaikinimą, susijusių įrašų išsaugojimą ar perdavimą atitinkamoms institucijoms.
+d450d932	Privatumo politika - 8b8t "Survival"
+443c8d03	8b8t Minecraft "Survival" serverio privatumo politika.
+e6f7cc09	Privatumo politika - 8b8t "Survival"
+9db108ba	Privatumo politika
+ae8d6b44	Kaip XERA INC tvarko tavo duomenis, kai naudojiesi 8b8t paslaugomis.
+aaa14bba	Įsigalioja: 2026 m. vasario 21 d. &nbsp;·&nbsp; Valdytojas: XERA INC &nbsp;·&nbsp; Edmontonas, Albertos provincija, Kanada
+f4e4d350	8b8t yra "Survival" Minecraft serveris, kurį valdo ir kuris priklauso XERA INC – įmonei, registruotai ir įsikūrusiai Edmontone, Albertos provincijoje, Kanadoje.
+956faba3	Ši Privatumo politika paaiškina, kaip tvarkome informaciją, kai jungiesi prie mūsų paslaugų ar jomis naudojiesi, įskaitant 8b8t Minecraft serverį (Java ir Bedrock adresu <strong>8b8t.me</strong>), mūsų svetainę ir susijusias funkcijas, tokias kaip paskyros registracija, pirkimai ir autentifikavimas žaidime.
+99e7df1c	Mūsų požiūris
+7aa92e90	Esame įsipareigoję saugoti tavo privatumą, laikydamiesi savo "Survival" dvasios – minimalus kišimasis, maksimali laisvė, – ir saugome tą nedidelį duomenų kiekį, kurį renkame. Nerašome ir nesaugome žaidėjų IP adresų jokiuose žurnaluose ar duomenų bazėse.
+6370b2ff	Kokią informaciją renkame
+e1c396ed	Renkame tik minimalius duomenis, būtinus serverio veikimui užtikrinti:
+8c7cff08	<span><strong>Minecraft vartotojo vardas &amp; slaptažodis</strong> — Saugome tavo vartotojo vardą ir maišos funkcija apdorotą/užšifruotą slaptažodžio versiją, naudojamą tik tavo autentifikavimui serveryje.</span>
+595b7912	<span><strong>El. pašto adresas</strong> — Tik jei pateiki savanoriškai. Naudojamas tik 2FA atkūrimui ir su paskyra susijusiam bendravimui. Niekada nenaudojamas rinkodarai ir neperduodamas trečiosioms šalims.</span>
+f7f21e37	<span><strong>Pirkimų / sandorių informacija</strong> — Renkama per CraftingStore, PayPal ir (arba) Stripe, kai perki rangus ar privalumus. Nesaugome visų mokėjimo kortelės duomenų; visą jautrų apdorojimą atlieka šie paslaugų teikėjai.</span>
+bf212ba1	<span><strong>Žaidimo žurnalai</strong> — Standartiniai serverio žurnalai, įskaitant pokalbio žinutes, komandas ir paskutines užfiksuotas žaidėjų koordinates. Naudojami serverio valdymui ir retais ginčų atvejais – tyrimams.</span>
+a314c784	Ko nerenkame
+3e6e104f	Žaidėjų IP adresų žurnaluose ar duomenų bazėse.
+ea297955	Jokių asmens identifikatorių, išskyrus aukščiau nurodytus.
+043e917f	Buvimo vietos duomenų, naršymo istorijos, įrenginio informacijos ar analitinio sekimo, nesusijusio su pagrindiniu serverio veikimu.
+a863a678	Vaikų privatumas (COPPA atitiktis)
+5042db41	Sąmoningai nerenkame asmeninės informacijos iš jaunesnių nei 13 metų vaikų. 8b8t ir susijusios paslaugos nėra skirtos jaunesniems nei 13 metų vaikams, ir neskatiname jaunesnių nei 13 metų vartotojų jungtis prie serverio ar juo naudotis.
+9feccd77	Amžiaus apribojimas
+df989ad0	Serveryje yra suaugusiesiems skirtų temų ir neriboto žaidėjų elgesio (įskaitant griefinimą, PvP ir pokalbius). Jis skirtas <strong>13 metų ir vyresniems</strong> žaidėjams. Jei sužinosime, kad surinkome asmeninės informacijos iš jaunesnio nei 13 metų vaiko, nedelsdami ją ištrinsime.
+aa8d1492	Kaip naudojame tavo informaciją
+f504c174	Tavo duomenys naudojami tik tam, kad:
+57af9faa	Autentifikuotume tave ir suteiktume prieigą prie 8b8t serverio.
+36ea6b35	Būtų galima atkurti paskyrą el. paštu (jei jį pateikei).
+33c6fe73	Apdorotume aukas ir rangų ar privalumų pirkimus.
+36a9e889	Tvarkytume serverio žurnalus stabiliam veikimui, klaidų taisymui ir (išimtiniais atvejais) konkrečių paskyrų problemų tyrimui.
+75dff9d7	Neanalizuojame, neprofiliuojame, neparduodame ir neperduodame tavo duomenų reklamai, rinkodarai ar jokiems komerciniams tikslams, išskyrus serverio veikimą.
+87542713	Duomenų perdavimas &amp; trečiosios šalys
+3f4b0293	Mokėjimo duomenis apdoroja CraftingStore, PayPal ir (arba) Stripe, turintys savo privatumo politikas ir saugumo standartus.
+6e2797c9	Tavo vartotojo vardo, slaptažodžio maišos, el. pašto ar žurnalų neperduodame jokioms kitoms trečiosioms šalims, nebent to reikalauja įstatymai.
+7f4c555e	Bendradarbiavimas su teisėsauga
+b932cb33	Vartotojų duomenis teisėsaugai ar valstybės institucijoms atskleisime tik pagal <strong style="color: #d4d4d8;">galiojančią teisėjo pasirašytą teismo nutartį</strong> arba tinkamai išduotą šaukimą. Nevykdysime neoficialių prašymų, orderių be teisminės priežiūros ar ne teisminių institucijų reikalavimų.
+d2c26cda	Atsakome tik į galiojančius teisinius <strong style="color: #d4d4d8;">Jungtinių Valstijų ar Kanados institucijų</strong> prašymus. Kitų jurisdikcijų prašymai paprastai nebus vykdomi, nebent juos lydi atitinkamos MLAT procedūros ar lygiavertė tarptautinė teisinė prievolė.
+3a23a632	Bet koks atskleidimas bus griežtai ribojamas tuo, ko reikalauja įstatymai, ir duomenis perduosime tik tada, jei tariamas įstatymo pažeidimas yra pagrįstas ir prašymas atitinka visus teisinio galiojimo reikalavimus.
+57758b19	Tavo teisės &amp; BDAR
+21ccfb2f	8b8t valdo Kanados įmonė (XERA INC), kuri specialiai nesitaiko į asmenis Europos Sąjungoje ir neteikia jiems paslaugų taip, kad atsirastų plačios BDAR (GDPR) prievolės. Nevykdome BDAR duomenų subjektų prašymų (pavyzdžiui, prieigos, ištrynimo ar perkeliamumo prašymų). Tokie prašymai bus ignoruojami.
+f25ce1b8	Saugumas
+76ef9ae1	Imamės pagrįstų priemonių, kad apsaugotume nedidelį turimų duomenų kiekį, įskaitant slaptažodžių šifravimą ir maišą, saugią duomenų bazių praktiką ir nuolatinę pažeidžiamumų stebėseną.
+c4aa1d20	Jokių garantijų
+664ad436	Jokia sistema nėra 100 % saugi – ypač "Survival" aplinkoje, kur atakos dažnos. Nuolat dirbame gerindami apsaugą, įskaitant DDoS atakų švelninimą ir tinklo stiprinimą.
+9ad0ccff	Susisiek su mumis
+1d43a49b	Jei turi klausimų apie šią Privatumo politiką ar mūsų duomenų tvarkymo praktiką:
+5c0777d0	Klausimai apie 8b8t serverį
+e505b277	Teisiniai klausimai &amp; teisėsauga
+2309ca53	XERA INC įmonės reikalai
+f0b135e8	Naudodamasis 8b8t patvirtini, kad perskaitei ir supratai šią Privatumo politiką.
+7bc83d70	Statistika - 8b8t
+634854ba	8b8t Minecraft "Survival" serverio statistika realiuoju laiku. Žaidėjų skaičius, žemėlapio dydis ir našumo rodikliai.
+7fe93575	8b8t / serverio indeksas
+7c76dbd8	Žaidėjų statistika
+01821525	Nuolat atnaujinamas įrašas apie tuos, kurie palieka pėdsaką.
+142a2586	žaidėjų prisijungę
+7def48ae	Įvesk vartotojo vardą...
+bce06414	Ieškoti
+aa72b6c5	Dabartiniai lyderiai
+fd509aac	Skaičiais.
+045ec7f4	Penki geriausi žaidėjai kiekvienoje kategorijoje, atnaujinami pagal serverio duomenis realiuoju laiku.
+b52b36b7	Atgal
+8f57bd61	Skin
+43a1c626	Prisijungė
+56462f81	Paskutinį kartą matytas
+4b11e02d	nužudymai
+cbd430d0	mirtys
+9ec34025	Nužudymai
+41cd883d	Mirtys
+72a1cbee	Nužudyti mobai
+25fa47c8	Žaidimo laikas
+5d37818b	Sunaikinti blokai
+05121fdd	Panaudota TNT
+e3a49a26	Iškastas obsidianas
+2bd8474b	Iškasti neterito blokai
+08a3c8a4	Panaudoti elitrai
+da15390b	Panaudoti totemai
+61a66ec4	Iššautos strėlės
+d9dd45ad	Nueitas atstumas
+4193b1c1	Įkeliami žaidėjo duomenys...
+7f2f6a15	Klaida
+bee54c9c	Kažkas nutiko ne taip.
+7c2c63c4	Atgal į lyderių lentelę
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+f9dfa748	Informacija apie 8b8t Legacy Console Edition palaikymą.
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
+dedc5add	8b8t LCE kraštovaizdis
+6e42dd6a	Grynas vanilla "Survival" nutekintoje Legacy Console Edition versijoje. Originali patirtis, veikianti taip, kaip turėjo.
+3c9f0f6f	8b8t Legacy Console Edition (LCE) veikia su nutekintu Minecraft Legacy Console Edition išeities kodu. Vanilla, be jokių pakeitimų. Ir tikrai nulis taisyklių.
+123a7f2f	Platforma
+2da600bf	Versija
+11f51070	IP adresas
+bae7d5be	Būsena
+a733b809	Aktyvus
+4e01055c	Žemėlapio amžius
+c3ba2e52	Nuo 2026 m. (seniausias LCE Minecraft)
+9424db05	Žaidimo režimas
+9c653c1f	Grynas vanilla
+fc338f87	Ypatybės
+a8e77c8f	4J Studios variklis
+20d3c13b	Veikia tuo pačiu 4J Studios varikliu, kurį naudoja konsolės. Tai originalus ir geriausias kada nors sukurtas Minecraft.
+7251d176	Jokių įskiepių, jokių patogumo pataisų. Tai LCE kaip visiškai vanilla "Survival" išgyvenimas.
+bfd58ee3	Bendruomenė
+8b1dc6ac	Esame pats pirmasis LCE serveris. Esame seniausias Legacy Console Edition serveris Minecraft.
+5b035734	Jokių taisyklių
+8aa3d879	Tikrai jokių taisyklių, ta pati filosofija kaip pagrindiniame serveryje, bet dar mažiau žodžio laisvės ribojimų.
+959da975	Kaip prisijungti
+bbbe7586	<strong>Konsolė:</strong> atidaryk kelių žaidėjų meniu Legacy Console Edition ir, norėdamas prisijungti, įvesk serverio IP <code>lce.8b8t.me</code>.
+d72c79be	Susikompiliuok pats
+47464f8f	LCE paremtas nutekintu Minecraft Legacy Console Edition išeities kodu ir kompiliuojamas iš <a href="https://github.com/MCLCE/MinecraftConsoles" target="_blank">MinecraftConsoles saugyklos</a>. Gali jį susikompiliuoti pats naudodamas Visual Studio.
+6bac23c6	1 žingsnis
+4d23a9b0	Klonuok saugyklą
+aefbadf9	2 žingsnis
+01ef6f07	Įdiek Visual Studio 2022
+27030a62	3 žingsnis
+a3ec3892	Atidaryk MinecraftConsoles.sln
+94a57066	4 žingsnis
+286cb5c4	Kompiliuok &amp; paleisk (Debug / Windows64)
+a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f0a; margin-right: 10px;"></i>Kompiliavimo pastabos</strong>
+0888c246	Nustatyk <code>Minecraft.Client</code> kaip paleidimo projektą ir pasirink taikinį <strong>Windows64</strong>. Naudok Debug režimą — Release režime yra žinomų atvaizdavimo klaidų. Kitoms platformoms skirti build'ai nėra išbandyti ir greičiausiai neveikia.
+54b85996	Turi klausimų apie LCE ar reikia pagalbos prisijungiant?
+2b920b84	Rašyk mums <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
+70f8bb9a	Pradžia
+2ced57f1	Pokalbis
+6b21fb79	Apie mus
+be763e9a	Statistika
+45e5f3f7	Komandos
+55de8870	Parduotuvė
+64f87291	Balsuok
+0b9d2b23	Tinklaraštis
+a55a275a	Sąlygos
+edbea9ff	Telegram
+56b71e89	Vaizdo įrašai
+04b7ac08	Balsuok už serverį
+cb0cb170	Serveris
+530c3779	Stebėjimo svetainė
+fd709421	Serverio būsena
+58985bf3	Teisė ir pagalba
+265b513a	Valdo XERA INC
+89b86ab0	Kalba
+842d6794	Įkeliamos naujausios naujienos…
+c2636192	Tinklaraščio įrašų nėra.
+983f0706	Įrašas be pavadinimo
+f956c385	Perskaityk naujausią atnaujinimą.
+852b438f	Skaityti
+2bf93931	min. skaitymo
+f0fd45f9	Nepavyko įkelti naujausių naujienų.
+1015609a	IP nukopijuotas:
+87f91aab	Sąžiningas žaidimas
+b52d28c2	Turime savo anti-cheat, sukurtą specialiai "Survival" žaidimui. Jokių bendrų, šlamštinių AC kaip NCP ar Grim, kurie gadina patirtį.
+e07d002f	Kovos evoliucija
+b9325bb8	Turime daugiafunkcinį veikimą ir ieties PvP metą. Nors Crystal PvP yra vanilla, ietys kartu su elytrafly suteikia pranašumą ore.
+e04c712a	Žaidimas
+0407c16e	20+ savų komandų
+f7192e3a	Turime dešimtis komandų, kurios labai pagerina žaidimo patogumą. Sukurtos tam, kad serveris būtų mažiau varginantis.
+c76d1807	Atnaujinimai
+b14d707c	Naujausia Minecraft versija
+68ab77cd	Visada esame atnaujinti. Rekomenduojama 26.2 versija, kad galėtum mėgautis naujausiais blokais ir funkcijomis.
+bbe179ea	Nužudyti mobai
+23536397	Žaidėjas nerastas
+ff6c8540	Šis žaidėjas neturi užfiksuotos statistikos arba niekada nebuvo prisijungęs prie 8b8t.
+aca851b5	Ryšio klaida
+58c00584	Nepavyko pasiekti statistikos serverio. Bandyk dar kartą po akimirkos.
+2912fa5e	žaidėjai
+af1b1335	būsena nepasiekiama
+ae400f3f	5 geriausi žaidėjai
+2c9c1f79	Nepasiekiama
+bc7819b3	Nežinoma
+abf51a07	Šis vertimas pateikiamas patogumui. Jei kas nors skiriasi, privaloma yra tik <a href="__EN__">angliška versija</a>.

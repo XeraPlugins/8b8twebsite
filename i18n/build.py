@@ -29,6 +29,8 @@ LANGS = {
     "ru": ("ru", "ru-RU", "ru_RU", "ltr"), "th": ("th", "th-TH", "th_TH", "ltr"), "tr": ("tr", "tr-TR", "tr_TR", "ltr"),
     "uk": ("uk", "uk-UA", "uk_UA", "ltr"), "ur": ("ur", "ur-PK", "ur_PK", "rtl"), "vi": ("vi", "vi-VN", "vi_VN", "ltr"),
     "zh": ("zh-CN", "zh-CN", "zh_CN", "ltr"), "zh-tw": ("zh-TW", "zh-TW", "zh_TW", "ltr"),
+    "bg": ("bg", "bg-BG", "bg_BG", "ltr"), "hu": ("hu", "hu-HU", "hu_HU", "ltr"),
+    "lt": ("lt", "lt-LT", "lt_LT", "ltr"), "ro": ("ro", "ro-RO", "ro_RO", "ltr"),
 }
 TRANSLATABLE_ATTRS = re.compile(r'\s(?:alt|title|aria-label|data-tooltip|placeholder)="[^"]*"')
 

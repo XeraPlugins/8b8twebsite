@@ -1,0 +1,412 @@
+# Romanian (ro). id<TAB>translation, ids from i18n/en.tsv.
+33438e97	8b8t - "Survival" din 2016
+a6766067	8b8t este un server Minecraft "Survival" permanent, înființat în 2016. Fără resetări, fără reguli, supraviețuire multiplayer pură. Intră azi pe cel mai vechi server "Survival" non-vanilla.
+2c91c243	8b8t - "Survival" din 2016
+b74076c6	Peisaj 8b8t
+9bbbff03	Logo 8b8t
+11f432af	CEL MAI VECHI SERVER DE SUPRAVIEȚUIRE NON-VANILLA
+99c40509	Supraviețuire multiplayer Minecraft permanentă. Înființat în 2016. Fără resetări. La scară uriașă.
+caa91536	IP Java &amp; Bedrock: 8b8t.me
+b1b685b4	jucători online acum
+d3fa4661	De ce să joci pe 8b8t?
+a8e60869	Un deceniu de istorie, o lume permanentă și o infrastructură construită de la zero pentru supraviețuire multiplayer la scară mare.
+b03907e0	Seed securizat
+da81f6f1	Generare proprie a lumii, care nu poate fi spartă.
+999648ba	Anti-cheat propriu
+eae8b179	Creat special pentru supraviețuire, nu vreo porcărie generică.
+5ad68fc6	Meta PvP cu sulița
+3bf4eed0	Mecanici de luptă unice, în care sulița domină.
+e179b0e1	Peste 20 de comenzi utile
+f08e1e54	Îmbunătățesc considerabil experiența de supraviețuire.
+2a2e9c3f	Cea mai nouă versiune
+fad913b1	Mereu actualizat la cele mai noi versiuni de Minecraft.
+78474ad8	Imagine funcție
+a48e4651	Generarea lumii
+ad6bbc73	Tehnologie de seed securizat
+e662a8df	Lumea este unică și nu poate fi spartă. Avem generare proprie a lumii, ca să asigurăm o explorare corectă pentru toți.
+1fba773e	De pe blogul 8b8t
+4e115e2b	Ultimele știri
+84ef0f9f	Actualizări ale serverului, momente din comunitate și note de dezvoltare.
+77966641	Toate știrile
+9a271849	Se încarcă ultimele știri…
+5a626736	Galerie 8b8t
+a29cb641	O privire dincolo de pustiu, la construcții și la istoria hărții noastre de 6 ani.
+d790b402	Întrebări frecvente
+0abdadc1	Ești nou pe server? Iată ce trebuie să știi.
+ddc562c7	Ce este 8b8t?
+abae26fc	8b8t este un server de supraviețuire multiplayer condus de jucători. Spre deosebire de multe servere Minecraft, jocul este în mare parte fără restricții, iar echipa intervine minim. Jucătorii sunt liberi să exploreze, să construiască, să concureze și să modeleze lumea prin propriile acțiuni.
+e2ffd2cc	Câți ani are 8b8t?
+14febae1	8b8t există ca proiect de aproape 10 ani. Își are originile în 0b0t, creat inițial de 8ut; Leeewith3Es a preluat conducerea în decembrie 2016, după ce a cumpărat domeniul. Serverul a fost redenumit 6b9t în martie 2019, apoi 6b6t în iunie 2019. Harta originală 0b0t din 2016 este păstrată în arhivă, dar nu este publică. <br> Lumea activă actuală are aproximativ 5 ani. A fost generată în august 2020 ca hartă temporară și a fost lansată în ianuarie 2021, înlocuind harta 6b6t anterioară după ce aceasta a fost resetată din cauza datelor corupte. De atunci, serverul se numește 8b8t. <br> Ca o astfel de resetare să nu se mai întâmple niciodată, facem zilnic backup-uri ale lumii. Dacă vreodată apar date corupte sau pierderi de date, putem restaura un backup recent în loc să pierdem harta.
+0922a3d5	De ce mă duce 8b8t.org pe alt server?
+40ca2de3	Domeniul 8b8t.org <b>nu</b> este al nostru. A fost cumpărat de proprietarii altui server ca să-i facă pe jucători să creadă că se conectează la adevăratul 8b8t. Nu este așa — iar 8b8t.org a fost între timp interzis de Mojang. IP-ul real al 8b8t este <b>8b8t.me</b> (sau alternativele noastre <b>8b8t.ca</b> și <b>8b8t.net</b>). Funcționăm din 2016 și suntem 8b8t-ul original. Dacă nu ai folosit una dintre aceste adrese, nu ești pe serverul real.
+d0ac916f	Există IP-uri alternative?
+5bb70829	Da. Pe lângă <b>8b8t.me</b>, poți intra folosind <b>8b8t.ca</b> sau <b>8b8t.net</b>. Toate trei te duc pe același server, atât pe Java, cât și pe Bedrock, așa că folosește-o pe cea care merge cel mai bine pentru tine. Acestea sunt singurele noastre adrese oficiale.
+eaa9cc95	Cum fac dupe?
+74c10eab	Folosește Lava Dupe. Urmărește <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">tutorialul 8b8t Lava Dupe</a>. Reține că trebuie să votezi ca să poți folosi mecanicile de dupe.
+66d499ba	Cum raportez un bug?
+97550565	Trimite rapoartele de bug-uri sau sugestiile la <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>. De obicei răspundem în 48–72 de ore.
+31fb8d1d	Este o alternativă la 2b2t?
+731de4b3	Suntem o comunitate separată. Spre deosebire de 2b2t-ul de azi sau de Constantiam, respectăm cu strictețe principiile supraviețuirii multiplayer, fără să impunem restricții de joc.
+a29316c1	Este 8b8t Pay-to-Win (P2W)?
+3ad63cce	Deși oferim avantaje susținătorilor, jocul de bază este echilibrat. Poți progresa și concura ușor fără să cheltui un ban.
+30d41c45	Imagine din galerie
+cc94f8dd	Despre - 8b8t "Survival"
+1b4d907f	Află despre 8b8t, cel mai vechi server Minecraft "Survival" de supraviețuire non-vanilla. Înființat în 2016, fără resetări și la scară uriașă.
+717c3647	Despre - 8b8t "Survival"
+059083ac	Un server de supraviețuire permanent · Din 2016
+d6f6f6a3	Despre 8b8t
+10567e6f	Cel mai vechi server de supraviețuire non-vanilla. O lume scrisă în întregime de jucătorii ei.
+32e9a894	Construit să reziste timpului.
+95cf793c	8b8t funcționează cu <strong>intervenție administrativă minimă</strong>, lăsând lumea să evolueze prin acțiunile jucătorilor. Jocul este condus de jucători, cu puține restricții — o lume permanentă, modelată de comunitate de-a lungul timpului.
+dfe5822c	Online din
+ae5b5d0e	Un deceniu de funcționare
+874a0591	Jucători unici
+e4284b16	Și numărul crește
+4a260b32	Harta actuală
+a6b1f2fe	Neatinsă din 18 aug.
+85fe1668	O singură lume.<br>Mai multe ere.
+d429e726	Un deceniu de supraviețuire, trei nume, o singură identitate.
+01a34dc6	Născut ca 0b0t
+b142ab90	Creat de Leee ca alternativă de supraviețuire non-vanilla la 2b2t și la cozile sale nesfârșite.
+e50fd5cc	Redenumit 6b6t
+667971a9	După pierderea domeniului original, serverul a primit un nume nou. Harta sa a funcționat între 3 martie 2019 și aprilie 2020.
+255196ee	O lume nouă
+69bde71c	O defecțiune hardware a scos din funcțiune vechea hartă. Lumea actuală a fost creată pe 18 august 2020 — și nu a mai fost resetată de atunci.
+debd9fb8	8b8t azi
+d5be6b6d	Renăscut ca 8b8t, serverul duce mai departe aceeași lume — șase ani de istorie a jucătorilor și continuă.
+91ba162b	Sub capotă
+17fb7245	8b8t rulează pe un <strong>fork Folia</strong> puternic personalizat, cu performanță multi-thread pe care serverele tradiționale nu o pot egala. Pluginul nostru principal, <strong>8b8tCore</strong>, este cel mai avansat sistem anti-iteme ilegale creat vreodată — protejează serverul la nivel de flux de biți.
+b74d0d4b	Procesor
+89c8a285	Memorie
+9e092dda	Stocare
+301aacf9	14,6 TB SSD enterprise în RAID 0
+d219c681	Locație
+1efc1e8a	Edmonton, Alberta, Canada
+b97a0881	Sunt permise hack-urile pe 8b8t.me?
+7a4e838a	Da. Modurile/hack-urile pe partea de client sunt permise, dar folosim anti-cheat ca serverul să rămână stabil și să reducem lag-ul cauzat de clienții care exploatează bug-uri.
+6acbeab8	De ce există evenimente cu iteme ilegale?
+44a9017a	Evenimentele cu iteme ilegale sunt o modalitate de a câștiga bani pe server. Noi nu facem profit din serverul nostru, iar sistemul nostru anti-iteme ilegale ne permite să anulăm itemele după eveniment.
+14ed0659	De ce există /homes, /tpa etc.?
+42f31cb3	Fiind primul server de supraviețuire non-vanilla, am simplificat majoritatea sarcinilor plictisitoare. Majoritatea jucătorilor noștri preferă astfel de comenzi, pentru că fac mai ușoară realizarea unor construcții uriașe cu mai puțini oameni.
+50e69387	Care este seed-ul 8b8t?
+3b9e02d6	Seed-ul este hash-uit cu algoritmul Blake3 Digest — o funcție unidirecțională care protejează terenul lumii împotriva exploatării, cum ar fi rotațiile blocurilor, bedrock-ul și relieful. Păstrăm salt-ul secret.
+92c89dda	Pot intra pe 8b8t de pe Bedrock?
+b7b2e6db	Da, avem suport pentru Bedrock Edition pe același IP ca Java, <strong>8b8t.me</strong>, cu portul <strong>19132</strong>.
+428f7572	Da. Pe lângă <strong>8b8t.me</strong>, poți intra folosind <strong>8b8t.ca</strong> sau <strong>8b8t.net</strong>. Toate trei te duc pe același server, atât pe Java, cât și pe Bedrock, așa că folosește-o pe cea care merge cel mai bine pentru tine. Acestea sunt singurele noastre adrese oficiale.
+73e43047	Metoda principală este <a href="https://www.youtube.com/watch?v=HWZhoD5ANrY" target="_blank" rel="noopener noreferrer">8b8t Lava Dupe</a>.
+2f7d5fc3	Cine deține 8b8t?
+1dbd38c8	8b8t este deținut și administrat de o echipă mică de la <strong>XERA INC</strong>. Contactează-ne la <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>.
+00ff3ef1	Serverul este administrat &amp; deținut de XERA INC. Contactează-ne la <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> sau intră pe <a href="http://telegram.8b8t.me/">serverul de Telegram</a>.
+059fa88f	Comenzi - 8b8t "Survival"
+c1b45d5d	Lista completă a comenzilor disponibile pe serverul Minecraft "Survival" 8b8t.
+53d0bf40	Comenzi - 8b8t "Survival"
+21efbfe8	Ghidul jucătorului
+d7f388ce	Comenzile serverului
+9f248415	Toate comenzile disponibile momentan pe 8b8t. Unele comenzi necesită un rang din <a href="https://shop.8b8t.me">magazin</a> sau acces obținut prin vot.
+8901895f	Comandă
+55f8ebc8	Descriere
+29814c6e	Rang necesar
+c86c7ec6	Te teleportează la alt jucător
+409fcadf	Jucătorii care nu au 100 de ore de joc sau un rang nu vor putea folosi asta la spawn.
+75f52718	Gratuit
+596fc414	Teleportează un jucător la locația ta
+0b686ca2	Acceptă o cerere de teleportare
+fe33a3e9	Refuză o cerere de teleportare
+7a6f8c78	Anulează o cerere de teleportare în așteptare
+0c1bddaf	Te întoarce la ultima ta locație
+91100f78	Te teleportează la un hotspot
+827e9949	Te teleportează la o casă setată
+4ee521b5	Șterge o casă salvată
+519cf9c5	Setează o casă
+9b0a3d85	Îți schimbă skin-ul cu al oricărui utilizator Minecraft
+eef82f27	Link către pagina de vot (comandă veche)
+63552609	Afișează informațiile despre Discord (comandă veche)
+9505aa70	Îți omoară personajul
+5e1eb9cc	Ignoră un jucător
+e5918639	Nu mai ignoră un jucător
+a59cacd8	Afișează lista ta de ignorați
+25c856a4	Trimite un mesaj unui jucător
+7fe54200	Îți schimbă parola (doar pentru jucătorii cracked)
+0a945a29	Afișează dimensiunea lumii și numărul total de jucători intrați
+ed78953a	Afișează informațiile TPS din regiunea ta
+2525edb4	Activează/dezactivează apariția fantomelor în End
+06fbb86c	Activează/dezactivează realizările altor jucători în chat
+792a8867	Activează/dezactivează mesajele de moarte ale jucătorilor
+b6e4b56d	Afișează data intrării unui jucător
+f2b43f3e	Afișează când a intrat ultima dată un jucător
+992c6796	Comută între clasamentul vanilla și cel personalizat 8b8t
+bb09b18b	Activează/dezactivează mesajele de intrare ale jucătorilor
+574e9a75	Activează/dezactivează chatul
+dbc27a4d	Creează linkul de configurare a contului de chat de pe site
+dd48a114	Rang
+e2921c2b	Creează un link de resetare a parolei pentru contul de chat de pe site
+3d5f7c62	Activează/dezactivează anunțurile
+c36351ce	Votant/Rang
+cbe62d02	Îți schimbă porecla
+a1df01d3	Schimbă culoarea unui item
+5abc9835	Activează/dezactivează eticheta ta [rang]
+56128862	Redenumește un item
+4e65c559	Îți deschide cufărul ender
+0ff3ca0c	Creează un hotspot
+cdf79215	Rang Ultra
+d8f71af7	Schimbă culoarea titlului tău
+41406c3d	Rang Custom
+bb3df19c	Votează - 8b8t "Survival"
+94060b8d	Votează serverul Minecraft "Survival" 8b8t pe listele de servere și primește recompense.
+4363330a	Votează - 8b8t "Survival"
+3d781545	Susține serverul
+dec9a1bd	Votează pentru 8b8t
+e1b10ccb	Ajută mai mulți jucători să descopere lumea și comunitatea din spatele ei.
+04ebc48e	Alege o platformă.
+50ebe44e	Termeni și condiții - 8b8t
+16f68683	Termenii și condițiile serverului Minecraft "Survival" 8b8t.
+902c91d9	Informații legale
+0c8a9a95	Termeni și condiții
+acb04f9e	Regulile și condițiile legale care se aplică atunci când folosești serviciile 8b8t.
+d9a70fda	Ultima actualizare · 4 noiembrie 2026
+0efc2e6b	Prezentare generală
+4f095a02	8b8t este un server de supraviețuire multiplayer permanent, construit în jurul unui joc condus de jucători și al unei intervenții administrative minime. Jucătorii pot explora, construi, concura, comunica și modela lumea prin propriile acțiuni, cu respectarea acestor Termeni și condiții și a legii aplicabile.
+3a42a356	Pe server pot avea loc acțiuni de joc precum grieful, luptele între jucători, folosirea clienților modificați și limbajul dur. Totuși, comportamentul care implică conținut ilegal, prejudicii în lumea reală, amenințări, exploatare, abuz asupra infrastructurii sau alte încălcări ale acestor Termeni este interzis.
+8835666c	8b8t respectă exprimarea legală. Nimic din acești Termeni nu permite comportamente ilegale, nu înlătură responsabilitatea unui utilizator pentru acțiunile sale și nu limitează dreptul nostru de a proteja serviciul, utilizatorii săi și XERA INC.
+d1f25f95	Respectarea legii
+7e2192be	Trebuie să respecți toate legile și reglementările care se aplică ție și modului în care folosești serviciile, inclusiv legislația canadiană aplicabilă. Activitatea ilegală desfășurată pe serviciile noastre sau prin intermediul lor este interzisă și poate duce la restricționarea accesului, păstrarea înregistrărilor relevante și sesizarea autorităților competente, atunci când legea o cere sau o permite.
+a7ea5220	Toleranță zero față de materialele cu abuz sexual asupra copiilor (CSAM)
+f208a9fe	8b8t are o politică de toleranță zero față de materialele cu abuz sexual asupra copiilor (CSAM) și față de orice conținut care înfățișează, promovează sau facilitează abuzul sexual ori exploatarea minorilor. Aceasta include, fără a se limita la:
+f65d83b0	Imagini, videoclipuri, texte, descrieri, linkuri sau referințe la exploatarea sexuală a copiilor, sub orice formă.
+79243706	Maparturi ilegale, panouri, cărți, mesaje în chat, conținutul inventarului sau al cufărului ender ori orice alt mediu din joc care conține astfel de materiale sau trimite către ele.
+ad6640f3	Grooming, instigare sau orice comportament pregătitor legat de exploatarea copiilor.
+782d32f9	Acțiuni interzise
+f0273a41	Încărcarea, stocarea, distribuirea de linkuri, solicitarea, partajarea, răspândirea sau deținerea de CSAM, sub orice formă.
+cdf0868b	Trimiterea de linkuri, mesaje private sau alt conținut care conține CSAM, facilitează accesul la acesta sau îl solicită.
+c995e61b	Încercarea de a raporta un presupus CSAM prin partajarea, capturarea de ecran, reproducerea, redirecționarea sau reîncărcarea materialului.
+3651f87a	Raportarea unui presupus CSAM
+52188763	Dacă dai peste un presupus CSAM, urmează acești pași:
+54466fba	Nu interacționa cu conținutul, nu-l vizualiza în mod repetat, nu-l salva, nu face capturi de ecran, nu-l partaja și nu-l redirecționa.
+ca38cafc	Nu trimite materialul echipei 8b8t și nu-l posta pe niciun server, Discord, Telegram, tichet de suport, e-mail sau alt canal de comunicare.
+1fe439da	Raportează-l imediat direct autorităților competente.
+cc394c63	<strong>Canada:</strong> Canadian Centre for Child Protection — <a href="https://www.cybertip.ca/" target="_blank">cybertip.ca</a>
+fbdade94	Dacă te afli în afara Canadei, contactează poliția locală.
+bdc7b166	Politica echipei privind CSAM
+a9c67e29	Echipa și administratorii 8b8t nu sunt pregătiți să primească, să examineze, să stocheze sau să investigheze un presupus CSAM. Nu trimite echipei materialul în sine, capturi de ecran, copii sau linkuri directe. Conturile care transmit sau distribuie astfel de materiale prin orice serviciu XERA INC pot fi restricționate permanent și raportate autorităților competente.
+6fe87d84	Această politică are scopul de a proteja utilizatorii și echipa și de a se asigura că sesizările ajung la organizațiile și autoritățile pregătite să le gestioneze în siguranță.
+c2570371	Alte comportamente interzise
+c4bf3d68	Următoarele comportamente sunt interzise pe server, pe site, în magazin, pe canalele de suport și în serviciile comunitare asociate:
+9b4359a6	Partajarea, distribuirea, solicitarea de conținut ilegal sau trimiterea de linkuri către acesta.
+777428b2	Doxxing, swatting, amenințări credibile cu violență în lumea reală, extorcare, urmărire sau hărțuire ilegală.
+4feddf72	Conținut sau comportament care exploatează, sexualizează, face grooming sau altfel dăunează minorilor.
+90da7284	Uzurparea identității XERA INC sau a echipei 8b8t în scop de fraudă, furt de conturi sau alte scopuri dăunătoare.
+10319fb4	Folosirea serviciilor pentru a coordona atacuri împotriva persoanelor, conturilor, sistemelor sau infrastructurii.
+725377b5	Încălcările care implică prejudicii în lumea reală sau ilegalități grave pot duce la restricții imediate, refuzarea permanentă a accesului, ștergerea datelor contului și/sau sesizarea autorităților.
+a21caa94	Politica privind valorile religioase, activismul LGBTQ+ și conținutul politic
+701b929c	8b8t este administrat de o companie creștină, XERA INC, după principii de conducere inspirate de Biblie și de valorile creștine tradiționale.
+8c0167c6	8b8t nu aprobă, nu susține și nu afirmă în mod oficial mișcările LGBTQ+, căsătoria între persoane de același sex, ideologia transgender, ideologiile religioase islamice sau activismul politic care contravine principiilor noastre biblice.
+bcbeda2c	Ne rezervăm dreptul de a restricționa, a da mute, a suspenda sau a bana permanent utilizatorii care folosesc serverul nostru Minecraft sau platformele oficiale ale comunității pentru a promova mesaje politice sau ideologice pe care conducerea le consideră contrare credințelor noastre creștine și valorilor biblice.
+f1c3927e	Aceasta include activismul privind problemele LGBTQ+, identitatea de gen, pronumele preferate, căsătoria între persoane de același sex, învățăturile religioase islamice și mișcările sau ideologiile politice pe care conducerea le consideră incompatibile cu învățăturile biblice.
+f64c3cf8	Aceste reguli guvernează comportamentul și activismul din comunitatea noastră. Orientarea sexuală, identitatea de gen, religia sau afilierea politică a unui jucător nu constituie, în sine, o încălcare.
+74bf0b91	8b8t și XERA INC își păstrează deplina libertate de a interpreta și aplica această politică, cu respectarea legii aplicabile.
+c6c9b43a	Integritatea serverului
+eac5cbb7	Nu ai voie să compromiți intenționat securitatea, disponibilitatea sau stabilitatea serviciilor. Activitățile interzise includ accesul neautorizat la conturi, furtul datelor de autentificare, atacurile de tip denial-of-service, exploatarea rău-intenționată a vulnerabilităților, ocolirea restricțiilor tehnice sau crearea intenționată a unei încărcări excesive asupra serverului, proxy-ului, site-ului, bazei de date sau infrastructurii de rețea.
+ffac57ce	Sistemele automatizate care afectează negativ performanța serverului, integritatea jocului sau infrastructura pot fi restricționate. Aceasta include distribuirea automată de iteme sau kituri, rețelele de boți dăunătoare, deplasarea automată excesivă, generarea intenționată în masă de chunk-uri sau automatizarea concepută să-i deranjeze pe alți utilizatori ori să epuizeze resursele.
+bd926a60	XERA INC poate aplica limitări tehnice, poate elimina automatizarea dăunătoare, poate restricționa accesul sau poate lua alte măsuri rezonabile pentru a proteja disponibilitatea și securitatea serviciului.
+dd44e133	Conținut generat de utilizatori
+a9f24a93	Mesajele din chat, construcțiile, map art-urile, cărțile, panourile, numele de utilizator, skin-urile și alte materiale trimise sau create de utilizatori reprezintă conținut generat de utilizatori. Utilizatorii sunt singurii responsabili pentru conținutul pe care îl creează, încarcă, stochează, transmit sau partajează.
+26ea3b9f	XERA INC nu verifică în prealabil, în mod obișnuit, tot conținutul generat de utilizatori. Ne rezervăm dreptul de a elimina sau restricționa conținutul și conturile atunci când considerăm în mod rezonabil că încalcă acești Termeni, legea aplicabilă, cerințele platformelor sau securitatea și funcționarea serviciilor.
+b6619080	Prin trimiterea de conținut către servicii, îi acorzi XERA INC o licență neexclusivă, mondială și fără redevențe de a găzdui, stoca, reproduce, afișa și procesa acel conținut, doar în măsura în care este rezonabil necesar pentru operarea, securizarea, întreținerea, promovarea și îmbunătățirea serviciilor.
+41138f8c	Condiții privind accesul și contul
+fc199d32	Ești responsabil să păstrezi controlul asupra contului, numelui de utilizator, datelor de autentificare și serviciilor conectate.
+87409a1c	Accesul la server, site, magazin, chat, suport sau serviciile asociate poate fi limitat, suspendat sau încetat atunci când este necesar pentru aplicarea acestor Termeni, protejarea serviciilor, respectarea legii sau gestionarea riscurilor de securitate și operaționale.
+f21e1cfe	Rangurile și avantajele pot fi retrase atunci când sunt asociate cu fraude, chargeback-uri, abuzuri sau încălcări ale acestor Termeni.
+336d9d76	XERA INC poate modifica, înlocui, suspenda sau întrerupe oricând funcții ale serviciului, ranguri, avantaje, lumi, domenii sau integrări.
+37a7430d	Toate vânzările sunt finale — Politica de rambursare
+c746aa89	<strong>Toate achizițiile sunt finale. XERA INC nu oferă rambursări voluntare din niciun motiv.</strong> Aceasta se aplică rangurilor, upgrade-urilor, abonamentelor, itemelor virtuale, monedelor, pachetelor și tuturor celorlalte achiziții digitale, indiferent dacă avantajele cumpărate au fost folosite sau nu.
+cf7be78e	Nu se vor acorda rambursări voluntare, schimburi, credite sau compensații din cauza întreruperilor serverului, mentenanței, banurilor, restricțiilor de cont, modificării avantajelor, întreruperii serviciului, resetării lumii, pierderii caselor sau altor date ale jucătorilor, defecțiunilor hardware, eșecului backup-urilor sau unor evenimente aflate în afara controlului nostru.
+bdd3ef79	Această politică se aplică la nivel mondial, în măsura maximă permisă de lege. Nimic din acești Termeni nu exclude sau restrânge protecțiile obligatorii ale consumatorilor, căile legale de atac sau disputele legitime privind plățile, la care nu se poate renunța conform legii aplicabile.
+9dfd8090	Chargeback-uri și dispute privind plățile
+0e5105c1	Disputele frauduloase sau abuzive privind plățile pot duce la retragerea avantajelor cumpărate, restricții de cont, transmiterea înregistrărilor relevante către procesatorul de plăți sau alte măsuri legale. XERA INC nu va penaliza clienții doar pentru că își exercită drepturile legale la care nu se poate renunța sau pentru că deschid cu bună-credință o dispută legitimă.
+0c237a5d	Resetări ale lumii, defecțiuni tehnice și pierderi de date
+8b4460aa	<strong>XERA INC poate oricând, cu sau fără notificare prealabilă, să reseteze, să înlocuiască, să regenereze, să modifice sau să șteargă orice lume, dimensiune, bază de date a serverului 8b8t sau datele asociate ale jucătorilor, în măsura permisă de legea aplicabilă.</strong> Modelul de joc cu lume permanentă al serverului nu garantează că vreo lume sau progresul vreunui jucător vor fi păstrate pe termen nelimitat.
+a47c7dda	Resetările sau pierderile de date pot avea loc din cauza unor decizii operaționale, probleme tehnice, defecte software, corupția bazei de date, defectarea SSD-urilor sau HDD-urilor, defecțiuni RAID, erori de backup sau restaurare, atacuri cibernetice, întreruperi de curent sau de rețea, întreruperi ale găzduirii, erori umane sau evenimente aflate în afara controlului rezonabil, inclusiv dezastre naturale și alte cazuri de forță majoră.
+f4f358ff	XERA INC nu garantează disponibilitatea continuă, integritatea sau posibilitatea de recuperare a inventarelor, cuferelor ender, caselor salvate, locațiilor de teleportare, bazelor, construcțiilor, structurilor, statisticilor, realizărilor, progresului jucătorilor, soldurilor virtuale sau altor date de joc. Se pot face backup-uri, dar nu este garantat că vor fi complete, actuale sau recuperabile.
+23752fbf	În cazul unei resetări sau pierderi de date, XERA INC nu este obligată să reconstruiască lumile pierdute, să restaureze informațiile jucătorilor, să înlocuiască itemele virtuale sau să ofere rambursări ori compensații voluntare, cu excepția cazului în care legea aplicabilă o cere.
+6831b233	Notificare legală
+ccd672fc	Acești Termeni constituie acordul dintre tine și XERA INC privind utilizarea serviciilor. Dacă vreo prevedere este considerată nevalidă sau inaplicabilă, celelalte prevederi rămân în vigoare în măsura maximă permisă de lege.
+e55785ed	Serviciile sunt oferite „ca atare” și „în funcție de disponibilitate”, fără garanții privind disponibilitatea neîntreruptă, funcționarea fără erori, păstrarea datelor, compatibilitatea sau adecvarea pentru un anumit scop, în măsura permisă de lege.
+77b0c180	În măsura maximă permisă de lege, XERA INC își declină răspunderea pentru itemele pierdute, construcțiile pierdute, resetările lumii, întreruperile, perturbările serviciului, pierderea contului, pierderea datelor și pentru daunele indirecte, incidentale, speciale sau consecutive rezultate din utilizarea serviciilor. Nimic din acești Termeni nu limitează răspunderea sau căile de atac care nu pot fi excluse legal.
+0d44c7ce	Pentru întrebări legale sau pentru a raporta activități ilegale (cu excepția CSAM — vezi mai sus): <a href="mailto:legal@xera.ca">legal@xera.ca</a>
+b6624a35	Domeniul serviciilor
+5644790a	Acești Termeni se aplică tuturor serviciilor XERA INC, inclusiv, dar fără a se limita la:
+972cdc4d	Serverele Minecraft 8b8t și serviciile de joc asociate
+0a772b5d	8b8t.me, 8b8t.ca, 8b8t.net și alte site-uri și domenii XERA INC
+7ec295a3	Magazinele, sistemele de suport, API-urile, proxy-urile, serviciile de autentificare și platformele comunitare administrate de XERA INC
+0f2c4cda	Putem actualiza periodic acești Termeni. Versiunea actualizată intră în vigoare la publicare, cu excepția cazului în care este menționată o dată ulterioară. Folosirea în continuare a serviciilor după o actualizare înseamnă acceptarea Termenilor revizuiți.
+c8fee8ea	Acord
+700c08a3	Accesând sau folosind orice serviciu XERA INC, confirmi că ai citit acești Termeni și că ești de acord cu ei. Dacă nu ești de acord, trebuie să încetezi să folosești serviciile. Încălcările pot duce la eliminarea conținutului, pierderea rangurilor sau avantajelor, restricționarea accesului, închiderea contului, păstrarea înregistrărilor relevante sau sesizarea autorităților competente.
+d450d932	Politica de confidențialitate - 8b8t "Survival"
+443c8d03	Politica de confidențialitate a serverului Minecraft "Survival" 8b8t.
+e6f7cc09	Politica de confidențialitate - 8b8t "Survival"
+9db108ba	Politica de confidențialitate
+ae8d6b44	Cum gestionează XERA INC informațiile tale atunci când folosești serviciile 8b8t.
+aaa14bba	În vigoare din: 21 februarie 2026 &nbsp;·&nbsp; Operator: XERA INC &nbsp;·&nbsp; Edmonton, Alberta, Canada
+f4e4d350	8b8t este un server Minecraft "Survival" administrat și deținut de XERA INC, o companie înregistrată și cu sediul în Edmonton, Alberta, Canada.
+956faba3	Această Politică de confidențialitate explică modul în care gestionăm informațiile atunci când te conectezi la serviciile noastre sau le folosești, inclusiv serverul Minecraft 8b8t (Java și Bedrock la <strong>8b8t.me</strong>), site-ul nostru și funcțiile asociate, precum înregistrarea contului, achizițiile și autentificarea în joc.
+99e7df1c	Abordarea noastră
+7aa92e90	Ne angajăm să-ți protejăm confidențialitatea în spiritul filozofiei noastre "Survival" — intervenție minimă, libertate maximă — și să securizăm puținele date pe care le colectăm. Nu înregistrăm și nu stocăm adresele IP ale jucătorilor în niciun log sau bază de date.
+6370b2ff	Informațiile pe care le colectăm
+e1c396ed	Colectăm doar datele minime necesare pentru a oferi experiența de pe server:
+8c7cff08	<span><strong>Numele de utilizator Minecraft &amp; parola</strong> — Stocăm numele tău de utilizator și o versiune hash-uită/criptată a parolei, folosite exclusiv pentru autentificarea ta pe server.</span>
+595b7912	<span><strong>Adresa de e-mail</strong> — Doar dacă o oferi voluntar. Folosită exclusiv pentru recuperarea 2FA și comunicările legate de cont. Nu este folosită niciodată pentru marketing și nu este partajată cu terți.</span>
+f7f21e37	<span><strong>Informații despre achiziții / tranzacții</strong> — Colectate prin CraftingStore, PayPal și/sau Stripe atunci când cumperi ranguri sau avantaje. Nu stocăm datele complete ale cardurilor de plată; toată procesarea sensibilă este făcută de acești furnizori.</span>
+bf212ba1	<span><strong>Log-uri din joc</strong> — Log-uri standard ale serverului, inclusiv mesajele din chat, comenzile și ultimele coordonate înregistrate ale jucătorilor. Folosite pentru administrarea serverului și pentru investigații în cazurile rare de dispută.</span>
+a314c784	Ce nu colectăm
+3e6e104f	Adresele IP ale jucătorilor în log-uri sau baze de date.
+ea297955	Orice identificatori personali în afara celor enumerați mai sus.
+043e917f	Date de geolocalizare, istoric de navigare, informații despre dispozitiv sau urmărire analitică fără legătură cu funcționarea de bază a serverului.
+a863a678	Confidențialitatea copiilor (conformitate COPPA)
+5042db41	Nu colectăm în mod conștient informații personale de la copii sub 13 ani. Nu adresăm 8b8t sau serviciile asociate copiilor sub 13 ani și nu încurajăm utilizatorii sub 13 ani să intre pe server sau să-l folosească.
+9feccd77	Restricție de vârstă
+df989ad0	Serverul conține teme pentru adulți și comportament nerestricționat al jucătorilor (inclusiv grief, PvP și chat). Este destinat jucătorilor <strong>cu vârsta de 13 ani sau mai mult</strong>. Dacă aflăm că am colectat informații personale de la un copil sub 13 ani, le vom șterge imediat.
+aa8d1492	Cum folosim informațiile tale
+f504c174	Datele tale sunt folosite doar pentru:
+57af9faa	Autentificarea și oferirea accesului la serverul 8b8t.
+36ea6b35	Recuperarea contului prin e-mail (dacă l-ai furnizat).
+33c6fe73	Procesarea donațiilor și a achizițiilor de ranguri sau avantaje.
+36a9e889	Păstrarea log-urilor serverului pentru stabilitate operațională, depanare și (în cazuri excepționale) investigarea problemelor legate de anumite conturi.
+75dff9d7	Nu analizăm, nu creăm profiluri, nu vindem și nu partajăm datele tale pentru publicitate, marketing sau orice alt scop comercial în afara funcționării serverului.
+87542713	Partajarea datelor &amp; terți
+3f4b0293	Datele de plată sunt procesate de CraftingStore, PayPal și/sau Stripe, care au propriile politici de confidențialitate și standarde de securitate.
+6e2797c9	Nu partajăm numele tău de utilizator, hash-ul parolei, e-mailul sau log-urile cu alți terți, cu excepția cazului în care legea o cere.
+7f4c555e	Cooperarea cu autoritățile de aplicare a legii
+b932cb33	Vom divulga date ale utilizatorilor autorităților de aplicare a legii sau autorităților guvernamentale doar pe baza unei <strong style="color: #d4d4d8;">hotărâri judecătorești valide, semnate de un judecător</strong>, sau a unei citații emise corespunzător. Nu vom da curs cererilor informale, mandatelor fără control judiciar sau solicitărilor din partea unor entități nejudiciare.
+d2c26cda	Răspundem doar la cereri legale valide din partea <strong style="color: #d4d4d8;">autorităților din Statele Unite sau din Canada</strong>. Cererile din alte jurisdicții nu vor fi, în general, onorate, decât dacă sunt însoțite de procedurile MLAT corespunzătoare sau de o constrângere juridică internațională echivalentă.
+3a23a632	Orice divulgare va fi limitată strict la ceea ce cere legea, iar datele vor fi predate doar dacă presupusa încălcare a legii este fundamentată și cererea îndeplinește toate cerințele de validitate juridică.
+57758b19	Drepturile tale &amp; GDPR
+21ccfb2f	8b8t este administrat de o companie canadiană (XERA INC) și nu vizează în mod specific persoane din Uniunea Europeană și nici nu le oferă servicii într-un mod care ar genera obligații extinse conform GDPR. Nu dăm curs cererilor persoanelor vizate conform GDPR (cum ar fi cererile de acces, ștergere sau portabilitate). Astfel de cereri vor fi ignorate.
+f25ce1b8	Securitate
+76ef9ae1	Luăm măsuri rezonabile pentru a securiza puținele date pe care le deținem, inclusiv criptarea și hash-uirea parolelor, practici sigure pentru bazele de date și monitorizarea continuă a vulnerabilităților.
+c4aa1d20	Fără garanții
+664ad436	Niciun sistem nu este 100% sigur — mai ales într-un mediu "Survival", unde atacurile sunt frecvente. Lucrăm continuu la îmbunătățirea protecțiilor, inclusiv atenuarea atacurilor DDoS și consolidarea rețelei.
+9ad0ccff	Contactează-ne
+1d43a49b	Dacă ai întrebări despre această Politică de confidențialitate sau despre practicile noastre privind datele:
+5c0777d0	Întrebări despre serverul 8b8t
+e505b277	Aspecte legale &amp; aplicarea legii
+2309ca53	Probleme corporative XERA INC
+f0b135e8	Folosind 8b8t, confirmi că ai citit și ai înțeles această Politică de confidențialitate.
+7bc83d70	Statistici - 8b8t
+634854ba	Statistici live pentru serverul Minecraft "Survival" 8b8t. Număr de jucători, dimensiunea hărții și indicatori de performanță.
+7fe93575	8b8t / index server
+7c76dbd8	Statisticile jucătorilor
+01821525	Un registru continuu al celor care lasă o urmă.
+142a2586	jucători online
+7def48ae	Introdu un nume de utilizator...
+bce06414	Caută
+aa72b6c5	Liderii actuali
+fd509aac	În cifre.
+045ec7f4	Primii cinci jucători din fiecare categorie, actualizați din datele live ale serverului.
+b52b36b7	Înapoi
+8f57bd61	Skin
+43a1c626	S-a alăturat
+56462f81	Văzut ultima dată
+4b11e02d	ucideri
+cbd430d0	morți
+9ec34025	Ucideri
+41cd883d	Morți
+72a1cbee	Mobi uciși
+25fa47c8	Timp jucat
+5d37818b	Blocuri sparte
+05121fdd	TNT folosit
+e3a49a26	Obsidian minat
+2bd8474b	Blocuri de netherite minate
+08a3c8a4	Elytre folosite
+da15390b	Totemuri folosite
+61a66ec4	Săgeți trase
+d9dd45ad	Distanță parcursă
+4193b1c1	Se încarcă datele jucătorului...
+7f2f6a15	Eroare
+bee54c9c	Ceva n-a mers bine.
+7c2c63c4	Înapoi la clasament
+e00cc52f	Legacy Console Edition - 8b8t "Survival"
+f9dfa748	Informații despre suportul 8b8t pentru Legacy Console Edition.
+e9075aa9	Legacy Console Edition - 8b8t "Survival"
+dedc5add	Peisaj 8b8t LCE
+6e42dd6a	"Survival" vanilla pur pe Legacy Console Edition scursă. Experiența originală, rulând așa cum trebuia.
+3c9f0f6f	8b8t Legacy Console Edition (LCE) rulează pe codul sursă scurs al Minecraft Legacy Console Edition. Vanilla, fără modificări. Și cu adevărat zero reguli.
+123a7f2f	Platformă
+2da600bf	Versiune
+11f51070	Adresă IP
+bae7d5be	Stare
+a733b809	Activ
+4e01055c	Vârsta hărții
+c3ba2e52	Din 2026 (cel mai vechi LCE din Minecraft)
+9424db05	Mod de joc
+9c653c1f	Vanilla pur
+fc338f87	Caracteristici
+a8e77c8f	Motorul 4J Studios
+20d3c13b	Rulează același motor 4J Studios pe care îl folosesc consolele. Acesta este Minecraft-ul original și cel mai bun făcut vreodată.
+7251d176	Fără pluginuri, fără patch-uri de confort. Acesta este LCE ca supraviețuire "Survival" complet vanilla.
+bfd58ee3	Comunitate
+8b1dc6ac	Suntem primul server LCE. Suntem cel mai vechi server Legacy Console Edition din Minecraft.
+5b035734	Fără reguli
+8aa3d879	Cu adevărat fără reguli, aceeași filozofie ca pe serverul principal, dar cu și mai puține restricții asupra libertății de exprimare.
+959da975	Cum te conectezi
+bbbe7586	<strong>Consolă:</strong> deschide meniul multiplayer din Legacy Console Edition și introdu IP-ul serverului <code>lce.8b8t.me</code> ca să te conectezi.
+d72c79be	Compilează-l singur
+47464f8f	LCE se bazează pe codul sursă scurs al Minecraft Legacy Console Edition și este compilat din <a href="https://github.com/MCLCE/MinecraftConsoles" target="_blank">repository-ul MinecraftConsoles</a>. Îl poți compila singur folosind Visual Studio.
+6bac23c6	Pasul 1
+4d23a9b0	Clonează repository-ul
+aefbadf9	Pasul 2
+01ef6f07	Instalează Visual Studio 2022
+27030a62	Pasul 3
+a3ec3892	Deschide MinecraftConsoles.sln
+94a57066	Pasul 4
+286cb5c4	Compilează &amp; rulează (Debug / Windows64)
+a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f0a; margin-right: 10px;"></i>Note de compilare</strong>
+0888c246	Setează <code>Minecraft.Client</code> ca proiect de pornire și alege ținta <strong>Windows64</strong>. Folosește modul Debug — Release are bug-uri de randare cunoscute. Build-urile pentru alte platforme nu sunt testate și probabil nu funcționează.
+54b85996	Ai întrebări despre LCE sau ai nevoie de ajutor la conectare?
+2b920b84	Scrie-ne la <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
+70f8bb9a	Acasă
+2ced57f1	Chat
+6b21fb79	Despre
+be763e9a	Statistici
+45e5f3f7	Comenzi
+55de8870	Magazin
+64f87291	Votează
+0b9d2b23	Blog
+a55a275a	Termeni
+edbea9ff	Telegram
+56b71e89	Videoclipuri
+04b7ac08	Votează serverul
+cb0cb170	Server
+530c3779	Site de monitorizare
+fd709421	Starea serverului
+58985bf3	Legal și suport
+265b513a	Administrat de XERA INC
+89b86ab0	Limbă
+842d6794	Se încarcă ultimele știri…
+c2636192	Nu există articole pe blog.
+983f0706	Articol fără titlu
+f956c385	Citește ultima actualizare.
+852b438f	Citește
+2bf93931	min de citit
+f0fd45f9	Ultimele știri nu au putut fi încărcate.
+1015609a	IP copiat:
+87f91aab	Joc corect
+b52d28c2	Avem propriul anti-cheat, creat special pentru jocul "Survival". Fără AC-uri generice și proaste precum NCP sau Grim, care strică experiența.
+e07d002f	Lupta a evoluat
+b9325bb8	Avem multitasking și meta PvP cu sulița. Deși Crystal PvP este vanilla, sulițele combinate cu elytrafly oferă un avantaj superior în aer.
+e04c712a	Gameplay
+0407c16e	Peste 20 de comenzi proprii
+f7192e3a	Avem zeci de comenzi care îmbunătățesc drastic experiența de joc. Create ca serverul să fie mai puțin plictisitor.
+c76d1807	Actualizări
+b14d707c	Cea mai nouă versiune de Minecraft
+68ab77cd	Suntem mereu la zi. Versiunea 26.2 este recomandată, ca să te bucuri de cele mai noi blocuri și funcții.
+bbe179ea	Mobi uciși
+23536397	Jucătorul nu a fost găsit
+ff6c8540	Acest jucător nu are statistici înregistrate sau nu a intrat niciodată pe 8b8t.
+aca851b5	Eroare de conexiune
+58c00584	Serverul de statistici nu poate fi accesat. Încearcă din nou peste puțin timp.
+2912fa5e	jucători
+af1b1335	stare indisponibilă
+ae400f3f	Top 5 jucători
+2c9c1f79	Indisponibil
+bc7819b3	Necunoscut
+abf51a07	Această traducere este oferită pentru comoditate. Dacă există diferențe, doar <a href="__EN__">versiunea în engleză</a> are valoare obligatorie.
