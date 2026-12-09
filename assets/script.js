@@ -1515,25 +1515,132 @@ function copyToClipboard(text) {
   alert(t("Copied IP:") + " " + text);
 }
 
-function updatePlayerCount() {
-  const counter = document.getElementById("player-count");
-  if (!counter) return;
+// Live player count on the home page (every language uses this same script).
+// Two public status APIs are asked in parallel. A node that cannot reach the
+// backend answers with CraftProxy's placeholder status (version "CraftProxy",
+// 0/0 players), so that answer is ignored rather than shown as 0 players.
+const PLAYER_COUNT_REFRESH_MS = 30000;
+const PLAYER_COUNT_TIMEOUT_MS = 6000;
+const PLAYER_COUNT_STORE_KEY = "8b8t.playerCount";
+const PLAYER_COUNT_SOURCES = [
+  {
+    // Cached for 60 s server-side.
+    url: "https://api.mcstatus.io/v2/status/java/8b8t.me",
+    read: (d) => ({
+      online: d.online === true,
+      players: d.players && d.players.online,
+      max: d.players && d.players.max,
+      version: (d.version && (d.version.name_clean || d.version.name_raw)) || "",
+    }),
+  },
+  {
+    // Cached for 5 min server-side, so it is only the backup.
+    url: "https://api.mcsrvstat.us/3/8b8t.me",
+    read: (d) => ({
+      online: d.online === true,
+      players: d.players && d.players.online,
+      max: d.players && d.players.max,
+      version: d.version || "",
+    }),
+  },
+];
 
-  fetch("https://api.mcsrvstat.us/2/8b8t.me")
-    .then((res) => res.json())
-    .then((data) => {
-      if (data.online && data.players) {
-        counter.textContent = data.players.online;
-      } else {
-        counter.textContent = "...";
-      }
+let playerCountTimer = null;
+let playerCountBusy = false;
+
+function playerCountUsable(r) {
+  return (
+    r &&
+    r.online &&
+    Number.isInteger(r.players) &&
+    r.players >= 0 &&
+    Number.isInteger(r.max) &&
+    r.max > 0 &&
+    String(r.version).trim() !== "CraftProxy"
+  );
+}
+
+function showPlayerCount(counter, value) {
+  let text;
+  try {
+    text = new Intl.NumberFormat(document.documentElement.lang || undefined).format(value);
+  } catch (e) {
+    text = String(value);
+  }
+  counter.textContent = text;
+  counter.dataset.value = String(value);
+}
+
+function fetchPlayerCountFrom(source) {
+  const ctrl = typeof AbortController === "function" ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), PLAYER_COUNT_TIMEOUT_MS) : null;
+  return fetch(source.url, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+    .then((res) => {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
     })
-    .catch(() => {
-      counter.textContent = "...";
+    .then((data) => {
+      const r = source.read(data || {});
+      if (!playerCountUsable(r)) throw new Error("unusable status");
+      return r.players;
+    })
+    .finally(() => {
+      if (timer) clearTimeout(timer);
     });
 }
 
-updatePlayerCount();
+function updatePlayerCount() {
+  const counter = document.getElementById("player-count");
+  if (!counter || playerCountBusy) return;
+  playerCountBusy = true;
+
+  // First usable answer in source order wins; a failing source never blanks
+  // the number that is already on screen.
+  const attempts = PLAYER_COUNT_SOURCES.map((s) => fetchPlayerCountFrom(s).then(
+    (v) => ({ ok: true, v }),
+    () => ({ ok: false })
+  ));
+  Promise.all(attempts)
+    .then((results) => {
+      const hit = results.find((r) => r.ok);
+      if (hit) {
+        showPlayerCount(counter, hit.v);
+        try {
+          sessionStorage.setItem(PLAYER_COUNT_STORE_KEY, JSON.stringify({ v: hit.v, t: Date.now() }));
+        } catch (e) {}
+      }
+    })
+    .finally(() => {
+      playerCountBusy = false;
+    });
+}
+
+function startPlayerCount() {
+  const counter = document.getElementById("player-count");
+  if (!counter) return;
+
+  // Show the last count from this tab straight away (e.g. after switching language).
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(PLAYER_COUNT_STORE_KEY) || "null");
+    if (saved && Number.isInteger(saved.v) && Date.now() - saved.t < 5 * 60000) {
+      showPlayerCount(counter, saved.v);
+    }
+  } catch (e) {}
+
+  updatePlayerCount();
+  playerCountTimer = setInterval(() => {
+    if (!document.hidden) updatePlayerCount();
+  }, PLAYER_COUNT_REFRESH_MS);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) updatePlayerCount();
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", startPlayerCount);
+} else {
+  startPlayerCount();
+}
 
 document.addEventListener("DOMContentLoaded", () => {
   const faqItems = document.querySelectorAll(".faq-item");
