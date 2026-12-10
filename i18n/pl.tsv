@@ -137,9 +137,7 @@ f2b43f3e	Pokazuje, kiedy gracz był ostatnio na serwerze
 992c6796	Przełącza między tabelą wyników vanilla a własną tabelą 8b8t
 bb09b18b	Włącza/wyłącza wiadomości o dołączeniu graczy
 574e9a75	Włącza/wyłącza czat
-dbc27a4d	Tworzy link do konfiguracji konta czatu na stronie
 dd48a114	Ranga
-e2921c2b	Tworzy link do zresetowania hasła konta czatu na stronie
 3d5f7c62	Włącza/wyłącza ogłoszenia
 c36351ce	Głosujący/Ranga
 cbe62d02	Zmienia twój nick
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Pytania o LCE albo potrzebujesz pomocy z połączeniem?
 2b920b84	Napisz do nas na <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Start
-2ced57f1	Czat
 6b21fb79	O serwerze
 be763e9a	Statystyki
 45e5f3f7	Komendy

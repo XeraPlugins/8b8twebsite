@@ -137,9 +137,7 @@ f2b43f3e	顯示玩家上次加入的時間
 992c6796	在原版和 8b8t 自訂計分板之間切換
 bb09b18b	切換玩家加入訊息
 574e9a75	切換聊天
-dbc27a4d	產生在網站上設定聊天帳號的連結
 dd48a114	等級
-e2921c2b	產生在網站上重設聊天帳號密碼的連結
 3d5f7c62	切換公告
 c36351ce	投票者/等級
 cbe62d02	變更你的暱稱
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	對 LCE 有疑問或需要連線協助？
 2b920b84	請透過 <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> 聯絡我們
 70f8bb9a	首頁
-2ced57f1	聊天
 6b21fb79	關於
 be763e9a	統計
 45e5f3f7	指令

@@ -137,9 +137,7 @@ f2b43f3e	Afișează când a intrat ultima dată un jucător
 992c6796	Comută între clasamentul vanilla și cel personalizat 8b8t
 bb09b18b	Activează/dezactivează mesajele de intrare ale jucătorilor
 574e9a75	Activează/dezactivează chatul
-dbc27a4d	Creează linkul de configurare a contului de chat de pe site
 dd48a114	Rang
-e2921c2b	Creează un link de resetare a parolei pentru contul de chat de pe site
 3d5f7c62	Activează/dezactivează anunțurile
 c36351ce	Votant/Rang
 cbe62d02	Îți schimbă porecla
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Ai întrebări despre LCE sau ai nevoie de ajutor la conectare?
 2b920b84	Scrie-ne la <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Acasă
-2ced57f1	Chat
 6b21fb79	Despre
 be763e9a	Statistici
 45e5f3f7	Comenzi

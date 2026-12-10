@@ -137,9 +137,7 @@ f2b43f3e	Affiche la dernière connexion d'un joueur
 992c6796	Bascule entre le classement vanilla et le classement personnalisé de 8b8t
 bb09b18b	Active/désactive les messages de connexion des joueurs
 574e9a75	Active/désactive le chat
-dbc27a4d	Crée ton lien de configuration du compte de chat du site
 dd48a114	Grade
-e2921c2b	Crée un lien de réinitialisation du mot de passe de ton compte de chat du site
 3d5f7c62	Active/désactive les annonces
 c36351ce	Votant/Grade
 cbe62d02	Change ton pseudo
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Des questions sur LCE ou besoin d'aide pour te connecter ?
 2b920b84	Écris-nous à <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Accueil
-2ced57f1	Chat
 6b21fb79	À propos
 be763e9a	Statistiques
 45e5f3f7	Commandes

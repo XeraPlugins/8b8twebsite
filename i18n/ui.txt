@@ -1,7 +1,6 @@
 # Interface text used by assets/components.js, assets/script.js and the stats page script.
 # One English string per line; translations go in i18n/<language>.tsv like the page text.
 Home
-Chat
 About
 Stats
 Commands

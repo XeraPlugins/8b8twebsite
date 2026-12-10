@@ -137,9 +137,7 @@ f2b43f3e	Ipakita kung kailan huling sumali ang manlalaro
 992c6796	Magpalit sa pagitan ng vanilla at custom na scoreboard ng 8b8t
 bb09b18b	I-toggle ang mga mensahe ng pagsali ng manlalaro
 574e9a75	I-toggle ang chat
-dbc27a4d	Gumawa ng link para i-set up ang chat account sa website
 dd48a114	Rank
-e2921c2b	Gumawa ng link para i-reset ang password ng chat account sa website
 3d5f7c62	I-toggle ang mga anunsyo
 c36351ce	Botante/Rank
 cbe62d02	Palitan ang iyong nickname
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	May tanong tungkol sa LCE o kailangan ng tulong sa pagkonekta?
 2b920b84	Makipag-ugnayan sa amin sa <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Home
-2ced57f1	Chat
 6b21fb79	Tungkol
 be763e9a	Stats
 45e5f3f7	Mga command

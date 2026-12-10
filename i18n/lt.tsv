@@ -137,9 +137,7 @@ f2b43f3e	Parodo, kada žaidėjas paskutinį kartą prisijungė
 992c6796	Perjungia tarp vanilla ir savos 8b8t lyderių lentelės
 bb09b18b	Įjungia/išjungia žaidėjų prisijungimo žinutes
 574e9a75	Įjungia/išjungia pokalbį
-dbc27a4d	Sukuria svetainės pokalbio paskyros nustatymo nuorodą
 dd48a114	Rangas
-e2921c2b	Sukuria svetainės pokalbio paskyros slaptažodžio atkūrimo nuorodą
 3d5f7c62	Įjungia/išjungia pranešimus
 c36351ce	Balsavęs/Rangas
 cbe62d02	Pakeičia tavo slapyvardį
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Turi klausimų apie LCE ar reikia pagalbos prisijungiant?
 2b920b84	Rašyk mums <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Pradžia
-2ced57f1	Pokalbis
 6b21fb79	Apie mus
 be763e9a	Statistika
 45e5f3f7	Komandos

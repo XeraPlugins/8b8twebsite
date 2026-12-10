@@ -137,9 +137,7 @@ f2b43f3e	Toont wanneer een speler het laatst joinde
 992c6796	Wisselt tussen het vanilla- en het eigen 8b8t-scorebord
 bb09b18b	Zet joinberichten van spelers aan/uit
 574e9a75	Zet de chat aan/uit
-dbc27a4d	Maakt je instellink voor je chataccount op de website
 dd48a114	Rang
-e2921c2b	Maakt een link om het wachtwoord van je chataccount op de website te resetten
 3d5f7c62	Zet aankondigingen aan/uit
 c36351ce	Stemmer/Rang
 cbe62d02	Verandert je bijnaam
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Vragen over LCE of hulp nodig bij verbinden?
 2b920b84	Mail ons via <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Home
-2ced57f1	Chat
 6b21fb79	Over ons
 be763e9a	Statistieken
 45e5f3f7	Commando's

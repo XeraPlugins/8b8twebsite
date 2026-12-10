@@ -137,9 +137,7 @@ f2b43f3e	Hiển thị lần cuối người chơi tham gia
 992c6796	Chuyển giữa bảng điểm vanilla và bảng điểm riêng của 8b8t
 bb09b18b	Bật/tắt tin nhắn người chơi tham gia
 574e9a75	Bật/tắt chat
-dbc27a4d	Tạo liên kết để thiết lập tài khoản chat trên trang web
 dd48a114	Cấp bậc
-e2921c2b	Tạo liên kết để đặt lại mật khẩu tài khoản chat trên trang web
 3d5f7c62	Bật/tắt thông báo
 c36351ce	Người bình chọn/Cấp bậc
 cbe62d02	Đổi biệt danh của bạn
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Có câu hỏi về LCE hoặc cần trợ giúp kết nối?
 2b920b84	Liên hệ chúng tôi qua <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Trang chủ
-2ced57f1	Chat
 6b21fb79	Giới thiệu
 be763e9a	Thống kê
 45e5f3f7	Lệnh

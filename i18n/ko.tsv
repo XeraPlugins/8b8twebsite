@@ -137,9 +137,7 @@ f2b43f3e	플레이어가 마지막으로 접속한 시간 표시
 992c6796	바닐라와 8b8t 자체 스코어보드 전환
 bb09b18b	플레이어 접속 메시지 켜기/끄기
 574e9a75	채팅 켜기/끄기
-dbc27a4d	웹사이트에서 채팅 계정을 설정하는 링크 생성
 dd48a114	등급
-e2921c2b	웹사이트에서 채팅 계정 비밀번호를 재설정하는 링크 생성
 3d5f7c62	공지 켜기/끄기
 c36351ce	투표자/등급
 cbe62d02	닉네임 변경
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	LCE에 관해 궁금한 점이 있거나 접속에 도움이 필요하신가요?
 2b920b84	<a href="mailto:contact@8b8t.me">contact@8b8t.me</a>로 연락해 주세요
 70f8bb9a	홈
-2ced57f1	채팅
 6b21fb79	소개
 be763e9a	통계
 45e5f3f7	명령어

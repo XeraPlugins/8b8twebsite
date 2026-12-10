@@ -138,14 +138,12 @@ f2b43f3e	Shows when a player last joined
 992c6796	Switches between the vanilla and custom 8b8t leaderboard
 bb09b18b	Toggles player join messages on/off
 574e9a75	Turns chat on/off
-dbc27a4d	Creates your website chat bridge account setup link
-dd48a114	Rank
-e2921c2b	Creates a password reset link for your website chat bridge account
 3d5f7c62	Toggle announcements
 c36351ce	Voter/Rank
 cbe62d02	Changes your nickname
 a1df01d3	Changes item color
 5abc9835	Toggles your [rank] tag
+dd48a114	Rank
 56128862	Renames an item
 4e65c559	Opens your Ender Chest
 0ff3ca0c	Creates a hotspot
@@ -365,7 +363,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Questions about LCE or need help connecting?
 2b920b84	Reach us at <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Home
-2ced57f1	Chat
 6b21fb79	About
 be763e9a	Stats
 45e5f3f7	Commands

@@ -137,9 +137,7 @@ f2b43f3e	Mostra quando um jogador entrou pela última vez
 992c6796	Alterna entre o ranking vanilla e o ranking personalizado do 8b8t
 bb09b18b	Liga/desliga as mensagens de entrada dos jogadores
 574e9a75	Liga/desliga o chat
-dbc27a4d	Cria o link de configuração da sua conta do chat do site
 dd48a114	Rank
-e2921c2b	Cria um link para redefinir a senha da sua conta do chat do site
 3d5f7c62	Liga/desliga os anúncios
 c36351ce	Votante/Rank
 cbe62d02	Troca seu apelido
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Dúvidas sobre o LCE ou precisa de ajuda para se conectar?
 2b920b84	Fale com a gente em <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Início
-2ced57f1	Chat
 6b21fb79	Sobre
 be763e9a	Estatísticas
 45e5f3f7	Comandos

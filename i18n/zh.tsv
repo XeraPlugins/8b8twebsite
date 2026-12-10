@@ -137,9 +137,7 @@ f2b43f3e	显示玩家上次加入的时间
 992c6796	在原版和 8b8t 自定义计分板之间切换
 bb09b18b	开关玩家加入消息
 574e9a75	开关聊天
-dbc27a4d	生成在网站上设置聊天账户的链接
 dd48a114	等级
-e2921c2b	生成在网站上重置聊天账户密码的链接
 3d5f7c62	开关公告
 c36351ce	投票者/等级
 cbe62d02	修改你的昵称
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	对 LCE 有疑问或需要连接帮助？
 2b920b84	请通过 <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> 联系我们
 70f8bb9a	首页
-2ced57f1	聊天
 6b21fb79	关于
 be763e9a	统计
 45e5f3f7	指令

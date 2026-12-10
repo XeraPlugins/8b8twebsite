@@ -109,7 +109,7 @@ const LANGUAGES = [
     { code: "zh-tw", name: "繁體中文" }
 ];
 const LANGUAGE_CODES = LANGUAGES.map(language => language.code);
-// Pages that exist in every language. Other pages (chat, shop, ...) are English only.
+// Pages that exist in every language. Other pages (shop, ...) are English only.
 const TRANSLATED_PAGES = ["about", "commands", "index", "lce", "privacy", "stats", "terms", "vote"];
 
 // Strings for this page's language, written into the page by i18n/build.py. English pages have none.
@@ -202,7 +202,6 @@ function chooseLanguage(language) {
 
 header = {
     home: t("Home"),
-    chat: t("Chat"),
     about: t("About"),
     stats: t("Stats"),
     commands: t("Commands"),
@@ -251,7 +250,6 @@ const headerHTML = `
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
-                <li><a href="/chat">${header.chat}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                  <li><a href="vote.html">${header.vote}</a></li>
                  <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
@@ -279,7 +277,6 @@ const headerHTML = `
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
-                <li><a href="/chat">${header.chat}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                 <li><a href="vote.html">${header.vote}</a></li>
                 <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>

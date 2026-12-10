@@ -137,9 +137,7 @@ f2b43f3e	Bir oyuncunun en son ne zaman katıldığını gösterir
 992c6796	Vanilla ve özel 8b8t skor tablosu arasında geçiş yapar
 bb09b18b	Oyuncu katılma mesajlarını açar/kapatır
 574e9a75	Sohbeti açar/kapatır
-dbc27a4d	Web sitesinde sohbet hesabı kurmak için bağlantı oluşturur
 dd48a114	Rütbe
-e2921c2b	Web sitesinde sohbet hesabı şifresini sıfırlamak için bağlantı oluşturur
 3d5f7c62	Duyuruları açar/kapatır
 c36351ce	Oy veren/Rütbe
 cbe62d02	Takma adını değiştirir
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	LCE hakkında sorun mu var ya da bağlanmak için yardım mı lazım?
 2b920b84	Bize <a href="mailto:contact@8b8t.me">contact@8b8t.me</a> adresinden ulaş
 70f8bb9a	Ana sayfa
-2ced57f1	Sohbet
 6b21fb79	Hakkında
 be763e9a	İstatistikler
 45e5f3f7	Komutlar

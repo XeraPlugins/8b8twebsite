@@ -137,9 +137,7 @@ f2b43f3e	Tampilkan kapan pemain terakhir bergabung
 992c6796	Beralih antara scoreboard vanilla dan scoreboard khusus 8b8t
 bb09b18b	Nyalakan/matikan pesan pemain bergabung
 574e9a75	Nyalakan/matikan chat
-dbc27a4d	Buat tautan untuk mengatur akun chat di situs web
 dd48a114	Rank
-e2921c2b	Buat tautan untuk mereset kata sandi akun chat di situs web
 3d5f7c62	Nyalakan/matikan pengumuman
 c36351ce	Voter/Rank
 cbe62d02	Ganti nickname-mu
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Ada pertanyaan tentang LCE atau butuh bantuan untuk terhubung?
 2b920b84	Hubungi kami di <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Beranda
-2ced57f1	Chat
 6b21fb79	Tentang
 be763e9a	Statistik
 45e5f3f7	Perintah

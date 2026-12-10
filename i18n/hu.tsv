@@ -137,9 +137,7 @@ f2b43f3e	Megmutatja, mikor csatlakozott utoljára egy játékos
 992c6796	Váltás a vanilla és a saját 8b8t ranglista között
 bb09b18b	Csatlakozási üzenetek be/kikapcsolása
 574e9a75	Chat be/kikapcsolása
-dbc27a4d	Link létrehozása a weboldali chat fiókod beállításához
 dd48a114	Rang
-e2921c2b	Jelszó-visszaállító link létrehozása a weboldali chat fiókodhoz
 3d5f7c62	Bejelentések be/kikapcsolása
 c36351ce	Szavazó/Rang
 cbe62d02	A beceneved megváltoztatása
@@ -364,7 +362,6 @@ a2b2af17	<strong><i class="fa-solid fa-triangle-exclamation" style="color: #ff9f
 54b85996	Kérdésed van az LCE-ről, vagy segítség kell a csatlakozáshoz?
 2b920b84	Írj nekünk: <a href="mailto:contact@8b8t.me">contact@8b8t.me</a>
 70f8bb9a	Főoldal
-2ced57f1	Chat
 6b21fb79	Rólunk
 be763e9a	Statisztikák
 45e5f3f7	Parancsok
