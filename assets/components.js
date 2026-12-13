@@ -204,6 +204,7 @@ header = {
     home: t("Home"),
     about: t("About"),
     stats: t("Stats"),
+    track: t("Track"),
     commands: t("Commands"),
     shop: t("Shop"),
     vote: t("Vote"),
@@ -228,6 +229,12 @@ footer = {
     language: t("Language")
 };
 
+/** The tracker, opened in this page's language. */
+function trackUrl() {
+    const lang = currentPageLanguage();
+    return "https://track.8b8t.me/" + (lang === "en" ? "" : "?lang=" + lang);
+}
+
 const languageOptions = LANGUAGES.map(language =>
     `<option value="${language.code}"${language.code === currentPageLanguage() ? " selected" : ""}>${language.name}</option>`
 ).join("");
@@ -249,6 +256,7 @@ const headerHTML = `
                 <li><a href="index.html">${header.home}</a></li>
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
+                <li><a href="${trackUrl()}">${header.track}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                  <li><a href="vote.html">${header.vote}</a></li>
@@ -276,6 +284,7 @@ const headerHTML = `
                 <li><a href="index.html">${header.home}</a></li>
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
+                <li><a href="${trackUrl()}">${header.track}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                 <li><a href="vote.html">${header.vote}</a></li>
@@ -303,7 +312,7 @@ const footerHTML = `
                 <div class="footer-column">
                     <h4>${footer.server}</h4>
                     <ul class="footer-links">
-                        <li><a href="https://track.8b8t.me/">${footer.track}</a></li>
+                        <li><a href="${trackUrl()}">${footer.track}</a></li>
                         <li><a href="https://status.xera.ca">${footer.status}</a></li>
                         <li><a href="/shop.html">${footer.shop}</a></li>
                      </ul>

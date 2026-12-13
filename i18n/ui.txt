@@ -3,6 +3,7 @@
 Home
 About
 Stats
+Track
 Commands
 Shop
 Vote
