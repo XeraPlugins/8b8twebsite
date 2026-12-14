@@ -268,10 +268,10 @@ const headerHTML = `
                 <li><a href="${trackUrl()}">${header.track}</a></li>
                 <li><a href="${feedbackUrl()}">${header.feedback}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
+                <li><a href="vote.html">${header.vote}</a></li>
+                <li><a href="terms.html">${header.terms}</a></li>
+                <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
-                 <li><a href="vote.html">${header.vote}</a></li>
-                 <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
-                 <li><a href="terms.html">${header.terms}</a></li>
 
              </ul>
  
@@ -297,10 +297,10 @@ const headerHTML = `
                 <li><a href="${trackUrl()}">${header.track}</a></li>
                 <li><a href="${feedbackUrl()}">${header.feedback}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
-                <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                 <li><a href="vote.html">${header.vote}</a></li>
-                <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
                 <li><a href="terms.html">${header.terms}</a></li>
+                <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
+                <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
              </ul>
          </div>
      </nav>
