@@ -265,6 +265,7 @@ const headerHTML = `
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
                 <li><a href="${trackUrl()}">${header.track}</a></li>
+                <li><a href="${feedbackUrl()}">${header.feedback}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                  <li><a href="vote.html">${header.vote}</a></li>
