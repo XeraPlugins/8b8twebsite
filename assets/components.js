@@ -205,6 +205,7 @@ header = {
     about: t("About"),
     stats: t("Stats"),
     track: t("Track"),
+    feedback: t("Feedback"),
     commands: t("Commands"),
     shop: t("Shop"),
     vote: t("Vote"),
@@ -219,6 +220,7 @@ footer = {
     server: t("Server"),
     blog: t("Blog"),
     track: t("Track Site"),
+    feedback: t("Feedback"),
     status: t("Server Status"),
     shop: t("Shop"),
     legalSupport: t("Legal & Support"),
@@ -233,6 +235,12 @@ footer = {
 function trackUrl() {
     const lang = currentPageLanguage();
     return "https://track.8b8t.me/" + (lang === "en" ? "" : "?lang=" + lang);
+}
+
+/** The bug and issue report site, opened in this page's language. */
+function feedbackUrl() {
+    const lang = currentPageLanguage();
+    return "https://feedback.8b8t.me/" + (lang === "en" ? "" : "?lang=" + lang);
 }
 
 const languageOptions = LANGUAGES.map(language =>
@@ -285,6 +293,7 @@ const headerHTML = `
                 <li><a href="about.html">${header.about}</a></li>
                 <li><a href="stats.html">${header.stats}</a></li>
                 <li><a href="${trackUrl()}">${header.track}</a></li>
+                <li><a href="${feedbackUrl()}">${header.feedback}</a></li>
                 <li><a href="commands.html">${header.commands}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
                 <li><a href="vote.html">${header.vote}</a></li>
@@ -323,6 +332,7 @@ const footerHTML = `
                     <ul class="footer-links">
                         <li><a href="terms.html">${footer.termsOfService}</a></li>
                         <li><a href="privacy.html">${footer.privacyPolicy}</a></li>
+                        <li><a href="${feedbackUrl()}">${footer.feedback}</a></li>
                         <li><a href="mailto:contact@8b8t.me">${footer.contactUs}</a></li>
                     </ul>
                 </div>
