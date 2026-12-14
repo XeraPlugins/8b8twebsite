@@ -2244,11 +2244,13 @@ body::-webkit-scrollbar {
     cursor: pointer;
     text-decoration: none;
     position: relative;
-    clip-path: inset(0 round 12px);
-    -webkit-clip-path: inset(0 round 12px);
+    /* overflow + isolation keep the shine inside the rounded edge. A clip-path on a
+       backdrop-filter layer made Chromium re-blur it every frame, which flickered. */
+    overflow: hidden;
+    isolation: isolate;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-    will-change: transform, clip-path;
     transform: translateZ(0);
+    backface-visibility: hidden;
 }
 
 .gh-head-button::before {
@@ -2349,6 +2351,10 @@ body::-webkit-scrollbar {
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4),
         inset 0 0 1px 1px rgba(255, 255, 255, 0.05);
     margin-top: -12px;
+    /* Keep the pulse ring inside the pill, so it never animates over the IP box. */
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
 }
 
 .live-stats span#player-count {
@@ -2372,6 +2378,7 @@ body::-webkit-scrollbar {
     inset: -10px;
     border: 1px solid rgba(50, 215, 75, 0.4);
     border-radius: 50%;
+    will-change: transform, opacity;
     animation: statPulse 4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
 }
 
