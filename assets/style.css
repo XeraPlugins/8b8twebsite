@@ -1477,6 +1477,11 @@ body::-webkit-scrollbar {
     font-weight: 700 !important;
 }
 
+.mobile-nav-links li.nav-current a {
+    color: #fff !important;
+    font-weight: 700 !important;
+}
+
 .hamburger {
     display: none !important;
     background: none !important;

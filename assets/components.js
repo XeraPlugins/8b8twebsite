@@ -386,7 +386,9 @@ document.addEventListener('DOMContentLoaded', () => {
         navLinks.forEach(link => {
             const href = link.getAttribute('href') || '';
             if (!href.startsWith('http') && pageKey(href) === currentPage) {
-                link.classList.add('nav-current');
+                // The class goes on the <li>, which is what the stylesheet (and Track/Feedback) use.
+                link.parentElement.classList.add('nav-current');
+                link.setAttribute('aria-current', 'page');
             }
         });
 
