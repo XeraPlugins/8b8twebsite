@@ -16,6 +16,7 @@ Vote for Server
 Server
 Track Site
 Feedback
+Wiki
 Server Status
 Legal & Support
 Terms of Service

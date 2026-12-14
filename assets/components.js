@@ -221,6 +221,7 @@ footer = {
     blog: t("Blog"),
     track: t("Track Site"),
     feedback: t("Feedback"),
+    wiki: t("Wiki"),
     status: t("Server Status"),
     shop: t("Shop"),
     legalSupport: t("Legal & Support"),
@@ -314,6 +315,7 @@ const footerHTML = `
                     <ul class="footer-links">
                         <li><a href="https://telegram.8b8t.me">${footer.telegram}</a></li>
                         <li><a href="https://videos.8b8t.me/">${footer.videos}</a></li>
+                        <li><a href="https://wiki.8b8t.me">${footer.wiki}</a></li>
                         <li><a href="vote.html">${footer.voteForServer}</a></li>
                         <li><a href="https://blog.8b8t.me/">${footer.blog}</a></li>
                     </ul>
