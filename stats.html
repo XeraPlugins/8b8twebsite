@@ -302,6 +302,11 @@
                 showError(t('Connection Error'), t('Unable to reach the stats server. Try again in a moment.'));
             }
         });
+
+        const player = new URLSearchParams(window.location.search).get('player');
+        if (player && /^[A-Za-z0-9_.]{1,20}$/.test(player) && /[A-Za-z0-9_]/.test(player)) {
+            searchPlayer(player);
+        }
     });
 
     async function loadServerStatus() {
