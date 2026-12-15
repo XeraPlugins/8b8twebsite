@@ -210,7 +210,9 @@ header = {
     shop: t("Shop"),
     vote: t("Vote"),
     blog: t("Blog"),
-    terms: t("Terms")
+    terms: t("Terms"),
+    login: t("Log in"),
+    account: t("Account")
 };
 footer = {
     community: t("Community"),
@@ -274,6 +276,7 @@ const headerHTML = `
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
 
              </ul>
+             <a class="nav-account" id="nav-account" href="https://account.8b8t.me/login">${header.login}</a>
  
              <button class="hamburger" aria-label="Toggle menu">
                 <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -301,7 +304,8 @@ const headerHTML = `
                 <li><a href="terms.html">${header.terms}</a></li>
                 <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
                 <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
-             </ul>
+                 <li><a class="mobile-account" id="mobile-account" href="https://account.8b8t.me/login">${header.login}</a></li>
+            </ul>
          </div>
      </nav>
 `;
@@ -392,6 +396,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
+        showAccount(headerElement);
+
         const hamburger = headerElement.querySelector('.hamburger');
         const mobileMenu = headerElement.querySelector('.mobile-menu');
         const nav = headerElement.querySelector('.site-nav');
@@ -416,3 +422,30 @@ document.addEventListener('DOMContentLoaded', () => {
         footerElement.innerHTML = footerHTML;
     }
 });
+
+
+/** Shows who is logged in on account.8b8t.me (their head and name) in the header. */
+function showAccount(root) {
+    const button = root.querySelector('#nav-account');
+    const mobile = root.querySelector('#mobile-account');
+    fetch('https://account.8b8t.me/api/me', { credentials: 'include' })
+        .then(res => (res.ok ? res.json() : null))
+        .then(me => {
+            if (!me || typeof me.name !== 'string') return;
+            const head = document.createElement('img');
+            head.src = 'https://account.8b8t.me/api/head/' + encodeURIComponent(me.name) + '.png';
+            head.alt = '';
+            head.width = 24;
+            head.height = 24;
+            const name = document.createElement('span');
+            name.textContent = me.name;
+            button.replaceChildren(head, name);
+            button.href = 'https://account.8b8t.me/';
+            button.classList.add('signed-in');
+            if (mobile) {
+                mobile.textContent = (window.I18N && I18N.strings && I18N.strings['Account']) || 'Account';
+                mobile.href = 'https://account.8b8t.me/';
+            }
+        })
+        .catch(() => { /* account site unreachable: keep "Log in" */ });
+}

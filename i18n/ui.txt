@@ -66,3 +66,5 @@ Top 5 players
 Unavailable
 Unknown
 This translation is provided for convenience. If anything differs, the <a href="__EN__">English version</a> is the only binding one.
+Log in
+Account
