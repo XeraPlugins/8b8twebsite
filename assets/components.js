@@ -249,6 +249,8 @@ function feedbackUrl() {
 const languageOptions = LANGUAGES.map(language =>
     `<option value="${language.code}"${language.code === currentPageLanguage() ? " selected" : ""}>${language.name}</option>`
 ).join("");
+const SHOP_URL = "https://shop.8b8t.me";
+
 const headerHTML = `
     <!-- <div class="maintenance-banner" role="status">
         8b8t is back online and updated to 26.2! Illegal Items/Dupe Event ends on August 12! Join 8b8t.me now!
@@ -273,7 +275,7 @@ const headerHTML = `
                 <li><a href="vote.html">${header.vote}</a></li>
                 <li><a href="terms.html">${header.terms}</a></li>
                 <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
-                <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
+                <li><a href="${SHOP_URL}">${header.shop}</a></li>
 
              </ul>
              <a class="nav-account" id="nav-account" href="https://account.8b8t.me/login">${header.login}</a>
@@ -303,7 +305,7 @@ const headerHTML = `
                 <li><a href="vote.html">${header.vote}</a></li>
                 <li><a href="terms.html">${header.terms}</a></li>
                 <li><a href="https://blog.8b8t.me/">${header.blog}</a></li>
-                <li><a href="https://shop.8b8t.me/category/261032">${header.shop}</a></li>
+                <li><a href="${SHOP_URL}">${header.shop}</a></li>
                  <li><a class="mobile-account" id="mobile-account" href="https://account.8b8t.me/login">${header.login}</a></li>
             </ul>
          </div>
@@ -330,7 +332,7 @@ const footerHTML = `
                     <ul class="footer-links">
                         <li><a href="${trackUrl()}">${footer.track}</a></li>
                         <li><a href="https://status.xera.ca">${footer.status}</a></li>
-                        <li><a href="/shop.html">${footer.shop}</a></li>
+                        <li><a href="${SHOP_URL}">${footer.shop}</a></li>
                      </ul>
                  </div>
  
