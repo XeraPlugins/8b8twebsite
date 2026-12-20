@@ -259,9 +259,9 @@ const headerHTML = `
         <div class="nav-container">
             <a class="nav-logo" href="index.html">
                 <picture>
-                    <source srcset="/assets/img/8b8tTrans-1.avif" type="image/avif">
-                    <source srcset="/assets/img/8b8tTrans-1.webp" type="image/webp">
-                    <img src="/assets/img/8b8tTrans-1.png" alt="8b8t">
+                    <source srcset="/assets/img/8b8tTrans-1.avif?v=2027" type="image/avif">
+                    <source srcset="/assets/img/8b8tTrans-1.webp?v=2027" type="image/webp">
+                    <img src="/assets/img/8b8tTrans-1.png?v=2027" alt="8b8t">
                 </picture>
             </a>
 
@@ -350,9 +350,9 @@ const footerHTML = `
             <div class="footer-bottom">
                 <div class="footer-brand">
                     <picture>
-                        <source srcset="/assets/img/8b8tTrans-1.avif" type="image/avif">
-                        <source srcset="/assets/img/8b8tTrans-1.webp" type="image/webp">
-                        <img class="footer-logo" src="/assets/img/8b8tTrans-1.png" alt="8b8t">
+                        <source srcset="/assets/img/8b8tTrans-1.avif?v=2027" type="image/avif">
+                        <source srcset="/assets/img/8b8tTrans-1.webp?v=2027" type="image/webp">
+                        <img class="footer-logo" src="/assets/img/8b8tTrans-1.png?v=2027" alt="8b8t">
                     </picture>
                     <span class="copyright">© 2026 8b8t Network</span>
                 </div>
