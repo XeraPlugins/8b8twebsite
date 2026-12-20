@@ -164,3 +164,9 @@ a.support-card:hover .support-card-arrow { color: var(--info-blue); transform: t
     .join-tip { min-height: 0; padding: 17px; }
     .join-tip-icon { margin-bottom: 18px; }
 }
+
+/* Vote rewards notice */
+.vote-rewards { display: flex; gap: 14px; align-items: flex-start; margin-top: 18px; padding: 14px 18px; border: 1px solid rgba(76,163,255,.35); border-radius: 10px; background: rgba(76,163,255,.07); }
+.vote-rewards > i { flex: none; margin-top: 4px; color: var(--info-blue); font-size: 18px; }
+.vote-rewards p { margin: 0; color: var(--info-text); font-size: 15.5px; line-height: 1.6; }
+.vote-rewards strong { color: var(--info-blue); font-weight: 650; }
