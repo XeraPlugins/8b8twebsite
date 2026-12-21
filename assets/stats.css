@@ -291,6 +291,12 @@
     padding: 6px 0;
 }
 .lb-card-row {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: start;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -427,3 +433,8 @@
 /* Long single words (e.g. German, Dutch) must wrap instead of overflowing on phones */
 .stats-page-title, .stats-page-sub { overflow-wrap: anywhere; hyphens: auto; min-width: 0; }
 .stats-hero-text { min-width: 0; max-width: 100%; }
+
+.lb-card-row:focus-visible {
+    outline: 2px solid #2997ff;
+    outline-offset: -2px;
+}

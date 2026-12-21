@@ -383,10 +383,15 @@ function renderPagination() {
   paginationContainer.innerHTML = "";
 
   for (let i = 1; i <= totalPages; i++) {
-    const btn = document.createElement("div");
+    const btn = document.createElement("button");
+    btn.type = "button";
     btn.className = `pagination-item ${i === currentPage ? "active" : ""}`;
     btn.textContent = i;
-    btn.onclick = () => goToPage(i);
+    if (i === currentPage) btn.setAttribute("aria-current", "page");
+    btn.onclick = () => {
+      goToPage(i);
+      paginationContainer.querySelector(".active").focus();
+    };
     paginationContainer.appendChild(btn);
   }
 }
@@ -1679,18 +1684,16 @@ function initCommunitySwitcher() {
 
 function initFAQV3() {
   const faqItems = document.querySelectorAll(".faq-v3-item");
-  if (faqItems.length === 0) return;
-
   faqItems.forEach((item) => {
     const header = item.querySelector(".faq-v3-header");
     header.addEventListener("click", () => {
-      const isActive = item.classList.contains("active");
-
-      faqItems.forEach((other) => other.classList.remove("active"));
-
-      if (!isActive) {
-        item.classList.add("active");
-      }
+      const expand = !item.classList.contains("active");
+      faqItems.forEach((other) => {
+        const active = other === item && expand;
+        other.classList.toggle("active", active);
+        other.querySelector(".faq-v3-header").setAttribute("aria-expanded", String(active));
+        other.querySelector(".faq-v3-content").inert = !active;
+      });
     });
   });
 }
