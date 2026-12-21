@@ -188,3 +188,33 @@ async fn test_import_refresh_errors_and_indexes() {
     state.db.close().await;
     std::fs::remove_dir_all(temp).unwrap();
 }
+
+#[tokio::test]
+async fn test_populated_folders_arriving_after_startup() {
+    let temp = std::env::temp_dir().join(format!(
+        "tensor-api-folders-{}-{}", std::process::id(),
+        std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_nanos()
+    ));
+    let players = temp.join("0b0t/players");
+    std::fs::create_dir_all(&players).unwrap();
+    let db = sqlx::sqlite::SqlitePoolOptions::new().max_connections(1)
+        .connect("sqlite::memory:").await.unwrap();
+    init_db(&db).await.unwrap();
+    let state = AppState { db, server_path: temp.to_str().unwrap().into() };
+    assert!(sync_all_players(&state).await.starts_with("Error reading stats dir"));
+    let staged = temp.join("staged");
+    let uuid = "5b3a39be-24cc-3861-b90a-619502c73562";
+    for (folder, extension) in [("stats", "json"), ("data", "dat")] {
+        std::fs::create_dir(&staged).unwrap();
+        std::fs::copy(format!("{TEST_DATA}/0b0t/players/{folder}/{uuid}.{extension}"),
+            staged.join(format!("{uuid}.{extension}"))).unwrap();
+        let destination = players.join(folder);
+        std::fs::rename(&staged, &destination).unwrap();
+        sync_changed_path(&state, &destination).await;
+        let (status, Json(result)) = get_player(State(state.clone()), axum::extract::Path(uuid.into())).await;
+        assert_eq!(status, StatusCode::OK);
+        assert_eq!(result.data.unwrap().name, if folder == "stats" { uuid } else { "MindComplexity" });
+    }
+    state.db.close().await;
+    std::fs::remove_dir_all(temp).unwrap();
+}

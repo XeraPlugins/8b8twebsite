@@ -279,6 +279,21 @@ async fn sync_all_players(state: &AppState) -> String {
     format!("Synced {synced} players")
 }
 
+async fn sync_changed_path(state: &AppState, path: &std::path::Path) {
+    let name = path.file_name().and_then(|s| s.to_str());
+    if path.is_dir() && matches!(name, Some("stats" | "data")) {
+        println!("Player folder changed: {}", sync_all_players(state).await);
+        return;
+    }
+    let extension = path.extension().and_then(|s| s.to_str());
+    let folder = path.parent().and_then(|p| p.file_name()).and_then(|s| s.to_str());
+    if matches!((folder, extension), (Some("stats"), Some("json")) | (Some("data"), Some("dat"))) {
+        if let Some(uuid) = path.file_stem().and_then(|s| s.to_str()) {
+            sync_single_player(state, uuid).await;
+        }
+    }
+}
+
 #[derive(sqlx::FromRow, Serialize, Clone)]
 struct PlayerQuery {
     uuid: String,
@@ -571,13 +586,7 @@ async fn main() {
                     if let Ok(event) = res {
                         if event.kind.is_modify() || event.kind.is_create() {
                             for path in event.paths {
-                                let extension = path.extension().and_then(|s| s.to_str());
-                                let folder = path.parent().and_then(|p| p.file_name()).and_then(|s| s.to_str());
-                                if matches!((folder, extension), (Some("stats"), Some("json")) | (Some("data"), Some("dat"))) {
-                                    if let Some(uuid) = path.file_stem().and_then(|s| s.to_str()) {
-                                        let _ = tx.blocking_send(uuid.to_string());
-                                    }
-                                }
+                                let _ = tx.blocking_send(path);
                             }
                         }
                     }
@@ -600,8 +609,8 @@ async fn main() {
             println!("Watching {} for player changes", watch_dir);
             println!("Startup sync complete: {}", sync_all_players(&state_clone).await);
 
-            while let Some(uuid) = rx.recv().await {
-                sync_single_player(&state_clone, &uuid).await;
+            while let Some(path) = rx.recv().await {
+                sync_changed_path(&state_clone, &path).await;
             }
         });
     });
