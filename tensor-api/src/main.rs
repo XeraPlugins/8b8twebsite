@@ -9,15 +9,12 @@ use serde::{Deserialize, Serialize};
 use sqlx::{sqlite::SqliteConnectOptions, SqlitePool};
 use std::str::FromStr;
 use std::collections::HashMap;
-use std::sync::Arc;
-use tokio::sync::RwLock;
-use std::time::{Duration, Instant};
+use std::time::Duration;
 use flate2::read::GzDecoder;
 use std::fs::File;
 use std::io::Read;
 use fastnbt::from_bytes;
 use notify::{RecommendedWatcher, RecursiveMode, Watcher, Event};
-use blake3::Hasher;
 
 fn is_safe_path(s: &str) -> bool {
     if s.is_empty() || s.len() > 64 {
@@ -32,10 +29,7 @@ fn is_safe_path(s: &str) -> bool {
 #[derive(Clone)]
 struct AppState {
     db: SqlitePool,
-    cache: Arc<RwLock<HashMap<String, (PlayerQuery, Instant)>>>,
     server_path: String,
-    block_hashes: Arc<RwLock<HashMap<u32, String>>>,
-    file_hashes: Arc<RwLock<HashMap<String, String>>>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -60,8 +54,6 @@ struct BukkitData {
 struct PaperData {
     #[serde(rename = "LastSeen", default)]
     last_seen: Option<i64>,
-    #[serde(rename = "LastLogin", default)]
-    last_login: Option<i64>,
 }
 
 fn read_player_dat(server_path: &str, uuid: &str) -> Option<(String, i64, i64, i64)> {
@@ -126,8 +118,6 @@ struct StatsData {
     used: HashMap<String, i32>,
     #[serde(rename = "minecraft:dropped", default)]
     dropped: HashMap<String, i32>,
-    #[serde(rename = "minecraft:picked_up", default)]
-    picked_up: HashMap<String, i32>,
 }
 
 struct PlayerStatsJson {
@@ -135,12 +125,12 @@ struct PlayerStatsJson {
     deaths: i32,
     kills: i32,
     mobs_killed: i32,
-    distance_travelled: i32,
+    distance_travelled: i64,
     tnt_used: i32,
     arrows_shot: i32,
-    items_dropped: i32,
+    items_dropped: i64,
     elytra_used: i32,
-    blocks_broken: i32,
+    blocks_broken: i64,
     obsidian_mined: i32,
     obsidian_placed: i32,
     netherite_mined: i32,
@@ -165,40 +155,19 @@ fn read_player_stats(server_path: &str, uuid: &str) -> Option<PlayerStatsJson> {
         deaths: *custom.get("minecraft:deaths").unwrap_or(&0),
         kills: *custom.get("minecraft:player_kills").unwrap_or(&0),
         mobs_killed: *custom.get("minecraft:mob_kills").unwrap_or(&0),
-        distance_travelled: custom.get("minecraft:walk_one_cm").unwrap_or(&0)
-            + custom.get("minecraft:sprint_one_cm").unwrap_or(&0)
-            + custom.get("minecraft:fly_one_cm").unwrap_or(&0),
+        distance_travelled: i64::from(*custom.get("minecraft:walk_one_cm").unwrap_or(&0))
+            + i64::from(*custom.get("minecraft:sprint_one_cm").unwrap_or(&0))
+            + i64::from(*custom.get("minecraft:fly_one_cm").unwrap_or(&0)),
         tnt_used: *used.get("minecraft:tnt").unwrap_or(&0),
         arrows_shot: *used.get("minecraft:bow").unwrap_or(&0),
-        items_dropped: dropped.values().sum(),
+        items_dropped: dropped.values().map(|&n| i64::from(n)).sum(),
         elytra_used: *used.get("minecraft:elytra").unwrap_or(&0),
-        blocks_broken: mined.values().sum(),
+        blocks_broken: mined.values().map(|&n| i64::from(n)).sum(),
         obsidian_mined: *mined.get("minecraft:obsidian").unwrap_or(&0),
         obsidian_placed: *used.get("minecraft:obsidian").unwrap_or(&0),
         netherite_mined: *mined.get("minecraft:netherite_block").unwrap_or(&0),
         totems_used: *used.get("minecraft:totem_of_undying").unwrap_or(&0),
     })
-}
-
-#[derive(Debug, Deserialize)]
-struct PlayerStats {
-    uuid: String,
-    name: String,
-    join_date: i64,
-    deaths: Option<i32>,
-    kills: Option<i32>,
-    mobs_killed: Option<i32>,
-    blocks_broken: Option<i32>,
-    time_played: Option<i32>,
-    tnt_used: Option<i32>,
-    arrows_shot: Option<i32>,
-    items_dropped: Option<i32>,
-    distance_travelled: Option<i32>,
-    obsidian_mined: Option<i32>,
-    obsidian_placed: Option<i32>,
-    netherite_mined: Option<i32>,
-    elytra_used: Option<i32>,
-    totems_used: Option<i32>,
 }
 
 #[derive(sqlx::FromRow, Serialize, Clone)]
@@ -210,12 +179,12 @@ struct PlayerResponse {
     deaths: i32,
     kills: i32,
     mobs_killed: i32,
-    blocks_broken: i32,
+    blocks_broken: i64,
     time_played: i32,
     tnt_used: i32,
     arrows_shot: i32,
-    items_dropped: i32,
-    distance_travelled: i32,
+    items_dropped: i64,
+    distance_travelled: i64,
     obsidian_mined: i32,
     obsidian_placed: i32,
     netherite_mined: i32,
@@ -231,32 +200,10 @@ struct ApiResponse {
     error: Option<String>,
 }
 
-fn get_file_hash(path: &str) -> Option<String> {
-    let content = std::fs::read(path).ok()?;
-    let mut hasher = Hasher::new();
-    hasher.update(&content);
-    Some(hasher.finalize().to_hex().to_string())
-}
-
 async fn sync_single_player(state: &AppState, uuid: &str) -> bool {
     if !is_safe_path(uuid) {
         return false;
     }
-    let stats_path = format!("{}/0b0t/players/stats/{}.json", state.server_path, uuid);
-    let file_hash = match get_file_hash(&stats_path) {
-        Some(h) => h,
-        None => return false,
-    };
-
-    {
-        let file_hashes = state.file_hashes.read().await;
-        if let Some(last_hash) = file_hashes.get(uuid) {
-            if file_hash == *last_hash {
-                return false;
-            }
-        }
-    }
-
     if let Some(stats) = read_player_stats(&state.server_path, uuid) {
         let (name, first_played, _last_played, last_seen) = resolve_player_info(&state.server_path, uuid);
 
@@ -304,238 +251,47 @@ async fn sync_single_player(state: &AppState, uuid: &str) -> bool {
         .execute(&state.db)
         .await;
 
-        if result.is_ok() {
-            let mut file_hashes = state.file_hashes.write().await;
-            file_hashes.insert(uuid.to_string(), file_hash);
-            return true;
+        match result {
+            Ok(_) => return true,
+            Err(error) => eprintln!("Could not sync player {uuid}: {error}"),
         }
     }
     false
 }
 
-async fn sync_from_files(State(state): State<AppState>) -> (StatusCode, Json<ApiResponse>) {
+async fn sync_all_players(state: &AppState) -> String {
     let stats_dir = format!("{}/0b0t/players/stats/", state.server_path);
-
     let entries = match std::fs::read_dir(&stats_dir) {
-        Ok(e) => e,
-        Err(e) => {
-            return (StatusCode::INTERNAL_SERVER_ERROR, Json(ApiResponse {
-                success: false,
-                data: None,
-                error: Some(format!("Error reading stats dir: {}", e)),
-            }));
-        }
+        Ok(entries) => entries,
+        Err(error) => return format!("Error reading stats dir: {error}"),
     };
-
     let mut synced = 0;
-
     for entry in entries.flatten() {
         let path = entry.path();
         if path.extension().and_then(|s| s.to_str()) == Some("json") {
             if let Some(uuid) = path.file_stem().and_then(|s| s.to_str()) {
-                if sync_single_player(&state, uuid).await {
+                if sync_single_player(state, uuid).await {
                     synced += 1;
                 }
             }
         }
     }
-
-    (StatusCode::OK, Json(ApiResponse {
-        success: true,
-        data: None,
-        error: Some(format!("Synced {} players from stats files", synced)),
-    }))
+    format!("Synced {synced} players")
 }
 
-const BLOCK_SIZE: usize = 400;
-
-fn get_block_hash(stats_dir: &str, start_idx: usize, uuids: &[String]) -> String {
-    let mut hasher = Hasher::new();
-    for uuid in uuids.iter().skip(start_idx).take(BLOCK_SIZE) {
-        let path = format!("{}/{}.json", stats_dir, uuid);
-        if let Ok(content) = std::fs::read(&path) {
-            hasher.update(&content);
+async fn sync_changed_path(state: &AppState, path: &std::path::Path) {
+    let name = path.file_name().and_then(|s| s.to_str());
+    if path.is_dir() && matches!(name, Some("stats" | "data")) {
+        println!("Player folder changed: {}", sync_all_players(state).await);
+        return;
+    }
+    let extension = path.extension().and_then(|s| s.to_str());
+    let folder = path.parent().and_then(|p| p.file_name()).and_then(|s| s.to_str());
+    if matches!((folder, extension), (Some("stats"), Some("json")) | (Some("data"), Some("dat"))) {
+        if let Some(uuid) = path.file_stem().and_then(|s| s.to_str()) {
+            sync_single_player(state, uuid).await;
         }
     }
-    hasher.finalize().to_hex().to_string()
-}
-
-async fn sync_blocks_on_startup(state: &AppState) -> String {
-    let stats_dir = format!("{}/0b0t/players/stats/", state.server_path);
-
-    let entries = match std::fs::read_dir(&stats_dir) {
-        Ok(e) => e,
-        Err(e) => return format!("Error reading stats dir: {}", e),
-    };
-
-    let all_uuids: Vec<String> = entries
-        .flatten()
-        .filter_map(|e| {
-            let path = e.path();
-            if path.extension().and_then(|s| s.to_str()) == Some("json") {
-                path.file_stem().and_then(|s| s.to_str()).map(|s| s.to_string())
-            } else {
-                None
-            }
-        })
-        .collect();
-
-    let total_players = all_uuids.len();
-    let total_blocks = (total_players + BLOCK_SIZE - 1) / BLOCK_SIZE;
-
-    let mut synced_players = 0;
-    let mut updated_blocks = 0;
-
-    let mut current_block_hashes = state.block_hashes.write().await;
-
-    for block_idx in 0..total_blocks {
-        let block_hash = get_block_hash(&stats_dir, block_idx * BLOCK_SIZE, &all_uuids);
-
-        let block_key = block_idx as u32;
-        if let Some(last_hash) = current_block_hashes.get(&block_key) {
-            if block_hash == *last_hash {
-                continue;
-            }
-        }
-
-        updated_blocks += 1;
-
-        let start = block_idx * BLOCK_SIZE;
-        for uuid in all_uuids.iter().skip(start).take(BLOCK_SIZE) {
-            if sync_single_player(state, uuid).await {
-                synced_players += 1;
-            }
-        }
-
-        current_block_hashes.insert(block_key, block_hash);
-    }
-
-    format!("Checked {} blocks, updated {} blocks, synced {} players out of {}", total_blocks, updated_blocks, synced_players, total_players)
-}
-
-async fn sync_blocks(State(state): State<AppState>) -> (StatusCode, Json<ApiResponse>) {
-    let stats_dir = format!("{}/0b0t/players/stats/", state.server_path);
-
-    let entries = match std::fs::read_dir(&stats_dir) {
-        Ok(e) => e,
-        Err(e) => {
-            return (StatusCode::INTERNAL_SERVER_ERROR, Json(ApiResponse {
-                success: false,
-                data: None,
-                error: Some(format!("Error reading stats dir: {}", e)),
-            }));
-        }
-    };
-
-    let all_uuids: Vec<String> = entries
-        .flatten()
-        .filter_map(|e| {
-            let path = e.path();
-            if path.extension().and_then(|s| s.to_str()) == Some("json") {
-                path.file_stem().and_then(|s| s.to_str()).map(|s| s.to_string())
-            } else {
-                None
-            }
-        })
-        .collect();
-
-    let total_players = all_uuids.len();
-    let total_blocks = (total_players + BLOCK_SIZE - 1) / BLOCK_SIZE;
-
-    let mut synced_players = 0;
-    let mut checked_blocks = 0;
-    let mut updated_blocks = 0;
-
-    let mut current_block_hashes = state.block_hashes.write().await;
-
-    for block_idx in 0..total_blocks {
-        let block_hash = get_block_hash(&stats_dir, block_idx * BLOCK_SIZE, &all_uuids);
-        checked_blocks += 1;
-
-        let block_key = block_idx as u32;
-        if let Some(last_hash) = current_block_hashes.get(&block_key) {
-            if block_hash == *last_hash {
-                continue;
-            }
-        }
-
-        updated_blocks += 1;
-
-        let start = block_idx * BLOCK_SIZE;
-        for uuid in all_uuids.iter().skip(start).take(BLOCK_SIZE) {
-            if sync_single_player(&state, uuid).await {
-                synced_players += 1;
-            }
-        }
-
-        current_block_hashes.insert(block_idx as u32, block_hash);
-    }
-
-    (StatusCode::OK, Json(ApiResponse {
-        success: true,
-        data: None,
-        error: Some(format!("Checked {} blocks, updated {} blocks, synced {} players out of {}", checked_blocks, updated_blocks, synced_players, total_players)),
-    }))
-}
-
-async fn sync_stats(
-    State(state): State<AppState>,
-    Json(players): Json<Vec<PlayerStats>>,
-) -> (StatusCode, Json<ApiResponse>) {
-    let mut synced = 0;
-
-    for player in players {
-        let result = sqlx::query(
-            "INSERT INTO player_stats (uuid, name, join_date, deaths, kills, mobs_killed, blocks_broken, time_played, tnt_used, arrows_shot, items_dropped, distance_travelled, obsidian_mined, obsidian_placed, netherite_mined, elytra_used, totems_used, updated_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
-             ON CONFLICT(uuid) DO UPDATE SET
-                name = excluded.name,
-                deaths = excluded.deaths,
-                kills = excluded.kills,
-                mobs_killed = excluded.mobs_killed,
-                blocks_broken = excluded.blocks_broken,
-                time_played = excluded.time_played,
-                tnt_used = excluded.tnt_used,
-                arrows_shot = excluded.arrows_shot,
-                items_dropped = excluded.items_dropped,
-                distance_travelled = excluded.distance_travelled,
-                obsidian_mined = excluded.obsidian_mined,
-                obsidian_placed = excluded.obsidian_placed,
-                netherite_mined = excluded.netherite_mined,
-                elytra_used = excluded.elytra_used,
-                totems_used = excluded.totems_used,
-                updated_at = CURRENT_TIMESTAMP"
-        )
-        .bind(&player.uuid)
-        .bind(&player.name)
-        .bind(player.join_date)
-        .bind(player.deaths.unwrap_or(0))
-        .bind(player.kills.unwrap_or(0))
-        .bind(player.mobs_killed.unwrap_or(0))
-        .bind(player.blocks_broken.unwrap_or(0))
-        .bind(player.time_played.unwrap_or(0))
-        .bind(player.tnt_used.unwrap_or(0))
-        .bind(player.arrows_shot.unwrap_or(0))
-        .bind(player.items_dropped.unwrap_or(0))
-        .bind(player.distance_travelled.unwrap_or(0))
-        .bind(player.obsidian_mined.unwrap_or(0))
-        .bind(player.obsidian_placed.unwrap_or(0))
-        .bind(player.netherite_mined.unwrap_or(0))
-        .bind(player.elytra_used.unwrap_or(0))
-        .bind(player.totems_used.unwrap_or(0))
-        .execute(&state.db)
-        .await;
-
-        if result.is_ok() {
-            synced += 1;
-        }
-    }
-
-    (StatusCode::OK, Json(ApiResponse {
-        success: true,
-        data: None,
-        error: Some(format!("Synced {} players", synced)),
-    }))
 }
 
 #[derive(sqlx::FromRow, Serialize, Clone)]
@@ -547,12 +303,12 @@ struct PlayerQuery {
     deaths: i32,
     kills: i32,
     mobs_killed: i32,
-    blocks_broken: i32,
+    blocks_broken: i64,
     time_played: i32,
     tnt_used: i32,
     arrows_shot: i32,
-    items_dropped: i32,
-    distance_travelled: i32,
+    items_dropped: i64,
+    distance_travelled: i64,
     obsidian_mined: i32,
     obsidian_placed: i32,
     netherite_mined: i32,
@@ -577,40 +333,6 @@ async fn get_player(
     }
 
     let search_key = name.to_lowercase();
-
-    {
-        let cache = state.cache.read().await;
-        if let Some((player, time)) = cache.get(&search_key) {
-            if time.elapsed() < Duration::from_secs(300) {
-                let response = PlayerResponse {
-                    uuid: player.uuid.clone(),
-                    name: player.name.clone(),
-                    join_date: player.join_date,
-                    last_seen: player.last_seen,
-                    deaths: player.deaths,
-                    kills: player.kills,
-                    mobs_killed: player.mobs_killed,
-                    blocks_broken: player.blocks_broken,
-                    time_played: player.time_played,
-                    tnt_used: player.tnt_used,
-                    arrows_shot: player.arrows_shot,
-                    items_dropped: player.items_dropped,
-                    distance_travelled: player.distance_travelled,
-                    obsidian_mined: player.obsidian_mined,
-                    obsidian_placed: player.obsidian_placed,
-                    netherite_mined: player.netherite_mined,
-                    elytra_used: player.elytra_used,
-                    totems_used: player.totems_used,
-                    skin_url: get_skin_url(&player.name),
-                };
-                return (StatusCode::OK, Json(ApiResponse {
-                    success: true,
-                    data: Some(response),
-                    error: None,
-                }));
-            }
-        }
-    }
 
     let result = sqlx::query_as::<_, PlayerQuery>(
          "SELECT uuid, name, join_date, last_seen, deaths, kills, mobs_killed, blocks_broken, time_played, tnt_used, arrows_shot, items_dropped, distance_travelled, obsidian_mined, obsidian_placed, netherite_mined, elytra_used, totems_used
@@ -645,20 +367,25 @@ async fn get_player(
                 skin_url: get_skin_url(&player.name),
             };
 
-            let mut cache = state.cache.write().await;
-            cache.insert(search_key, (player.clone(), Instant::now()));
-
             (StatusCode::OK, Json(ApiResponse {
                 success: true,
                 data: Some(response),
                 error: None,
             }))
         }
-        _ => {
+        Ok(None) => {
             (StatusCode::NOT_FOUND, Json(ApiResponse {
                 success: false,
                 data: None,
                 error: Some("Player not found".to_string()),
+            }))
+        }
+        Err(error) => {
+            eprintln!("Player lookup failed: {error}");
+            (StatusCode::INTERNAL_SERVER_ERROR, Json(ApiResponse {
+                success: false,
+                data: None,
+                error: Some("Database error".to_string()),
             }))
         }
     }
@@ -674,14 +401,14 @@ struct LeaderboardEntry {
     kills: i32,
     mobs_killed: i32,
     time_played: i32,
-    blocks_broken: i32,
+    blocks_broken: i64,
     tnt_used: i32,
     obsidian_mined: i32,
     netherite_mined: i32,
     elytra_used: i32,
     totems_used: i32,
     arrows_shot: i32,
-    distance_travelled: i32,
+    distance_travelled: i64,
     skin_url: String,
 }
 
@@ -768,21 +495,7 @@ async fn health() -> Json<serde_json::Value> {
     }))
 }
 
-#[tokio::main]
-async fn main() {
-    // The 8b8t server folder (contains 0b0t/). SERVER_PATH overrides it.
-    let server_path = std::env::var("SERVER_PATH")
-        .unwrap_or_else(|_| "/home/nate/SSDraid/volumes/164d1f8b-d2c5-4f99-84ab-7d3ccf914353".to_string());
-
-    let cwd = std::env::current_dir().expect("Failed to get current directory");
-    let db_path = cwd.join("tensor.db");
-
-    let db_url = format!("sqlite://{}", db_path.display());
-    let options = SqliteConnectOptions::from_str(&db_url)
-        .expect("Failed to parse DB URL")
-        .create_if_missing(true);
-    let db = SqlitePool::connect_with(options).await.unwrap();
-
+async fn init_db(db: &SqlitePool) -> Result<(), sqlx::Error> {
     sqlx::query(
         "CREATE TABLE IF NOT EXISTS player_stats (
             uuid TEXT PRIMARY KEY,
@@ -806,9 +519,34 @@ async fn main() {
             updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
         )"
     )
-    .execute(&db)
-    .await
-    .unwrap();
+    .execute(db)
+    .await?;
+
+    for column in ["LOWER(name)", "LOWER(uuid)", "kills", "deaths", "mobs_killed",
+        "time_played", "blocks_broken", "tnt_used", "obsidian_mined", "netherite_mined"] {
+        let index = column.replace(['(', ')'], "_");
+        sqlx::query(&format!("CREATE INDEX IF NOT EXISTS player_stats_{index} ON player_stats ({column})"))
+            .execute(db).await?;
+    }
+    Ok(())
+}
+
+#[tokio::main]
+async fn main() {
+    // The 8b8t server folder (contains 0b0t/). SERVER_PATH overrides it.
+    let server_path = std::env::var("SERVER_PATH")
+        .unwrap_or_else(|_| "/home/nate/SSDraid/volumes/164d1f8b-d2c5-4f99-84ab-7d3ccf914353".to_string());
+
+    let cwd = std::env::current_dir().expect("Failed to get current directory");
+    let db_path = cwd.join("tensor.db");
+
+    let db_url = format!("sqlite://{}", db_path.display());
+    let options = SqliteConnectOptions::from_str(&db_url)
+        .expect("Failed to parse DB URL")
+        .create_if_missing(true);
+    let db = SqlitePool::connect_with(options).await.unwrap();
+
+    init_db(&db).await.expect("Failed to initialize player database");
 
     // Player stats are read from $SERVER_PATH/0b0t/players/stats/. Say exactly where, and what to set if it's
     // missing, instead of failing with a bare "No such file or directory".
@@ -829,33 +567,18 @@ async fn main() {
 
     let state = AppState {
         db,
-        cache: Arc::new(RwLock::new(HashMap::new())),
         server_path: server_path.clone(),
-        block_hashes: Arc::new(RwLock::new(HashMap::new())),
-        file_hashes: Arc::new(RwLock::new(HashMap::new())),
     };
 
-    let state_for_sync = state.clone();
-    tokio::spawn(async move {
-        let result = sync_blocks_on_startup(&state_for_sync).await;
-        println!("Startup sync complete: {}", result);
-    });
-
     let state_clone = state.clone();
-    let watch_dir = stats_dir.clone();
+    let watch_dir = format!("{}/0b0t/players", server_path);
     std::thread::spawn(move || {
-        // Wait for the stats folder instead of crashing when it doesn't exist (yet).
-        let mut waited = false;
+        // Watch the parent so metadata and newly created stats folders are included.
         while !std::path::Path::new(&watch_dir).is_dir() {
-            waited = true;
             std::thread::sleep(Duration::from_secs(30));
         }
         let rt = tokio::runtime::Runtime::new().unwrap();
         rt.block_on(async {
-            if waited {
-                let result = sync_blocks_on_startup(&state_clone).await;
-                println!("Player stats folder found, sync complete: {}", result);
-            }
             let (tx, mut rx) = tokio::sync::mpsc::channel(100);
 
             let watcher = RecommendedWatcher::new(
@@ -863,9 +586,7 @@ async fn main() {
                     if let Ok(event) = res {
                         if event.kind.is_modify() || event.kind.is_create() {
                             for path in event.paths {
-                                if let Some(uuid) = path.file_stem().and_then(|s| s.to_str()) {
-                                    let _ = tx.blocking_send(uuid.to_string());
-                                }
+                                let _ = tx.blocking_send(path);
                             }
                         }
                     }
@@ -876,17 +597,20 @@ async fn main() {
                 Ok(watcher) => watcher,
                 Err(e) => {
                     eprintln!("Could not start the player stats watcher: {}", e);
+                    println!("Startup sync complete: {}", sync_all_players(&state_clone).await);
                     return;
                 }
             };
-            if let Err(e) = watcher.watch(std::path::Path::new(&watch_dir), RecursiveMode::NonRecursive) {
+            if let Err(e) = watcher.watch(std::path::Path::new(&watch_dir), RecursiveMode::Recursive) {
                 eprintln!("Could not watch {}: {}", watch_dir, e);
+                println!("Startup sync complete: {}", sync_all_players(&state_clone).await);
                 return;
             }
-            println!("Watching {} for stat changes", watch_dir);
+            println!("Watching {} for player changes", watch_dir);
+            println!("Startup sync complete: {}", sync_all_players(&state_clone).await);
 
-            while let Some(uuid) = rx.recv().await {
-                sync_single_player(&state_clone, &uuid).await;
+            while let Some(path) = rx.recv().await {
+                sync_changed_path(&state_clone, &path).await;
             }
         });
     });

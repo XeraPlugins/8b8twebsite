@@ -24,9 +24,15 @@ export SERVER_PATH=/path/to/server
 cargo run --release
 ```
 
-Player stats are read from `$SERVER_PATH/0b0t/players/stats/`. On start-up the API prints the full
-path it is using. If that folder doesn't exist it prints what to set, keeps serving the API, and starts
-syncing as soon as the folder appears (checked every 30 seconds).
+Player stats are read from `$SERVER_PATH/0b0t/players/stats/`. Names and dates come from
+`$SERVER_PATH/0b0t/players/data/`. The API watches both folders and refreshes a player when either
+file changes. It waits for the `players` folder if missing, checking every 30 seconds.
+
+Startup creates missing search and leaderboard indexes in the existing database. The first start
+after upgrading can take longer while SQLite builds them. No database reset is needed.
+
+Run the API tests with `cargo test --release --locked`. From the repository root, run the website
+regression tests with `node --test tests/stats.test.cjs`.
 
 ## Endpoints
 

@@ -271,6 +271,7 @@
 <script src="assets/components.js?v=20261214-account"></script>
 <script>
     const API_URL = 'https://api.xera.ca';
+    let searchRequest = 0;
     const SERVER_STATUS_URL = 'https://api.mcstatus.io/v2/status/java/8b8t.me';
 
     const STAT_CATEGORIES = [
@@ -292,16 +293,20 @@
             e.preventDefault();
             const name = document.getElementById('player-search').value.trim();
             if (!name) return;
+            const request = ++searchRequest;
             showLoading();
             try {
                 const res = await fetch(`${API_URL}/player/${encodeURIComponent(name)}`);
+                if (!res.ok && res.status !== 404) throw new Error(`HTTP ${res.status}`);
                 const data = await res.json();
+                if (request !== searchRequest) return;
                 if (data.success && data.data) {
                     showPlayer(data.data);
                 } else {
                     showError(t('Player Not Found'), t('This player has no recorded stats or has never joined 8b8t.'));
                 }
             } catch (err) {
+                if (request !== searchRequest) return;
                 showError(t('Connection Error'), t('Unable to reach the stats server. Try again in a moment.'));
             }
         });
@@ -370,20 +375,23 @@
 
             if (result.status === 'fulfilled' && result.value.success && result.value.data) {
                 const players = result.value.data;
-                list.innerHTML = players.map((p, j) => {
+                list.replaceChildren(...players.map((p, j) => {
                     const rankClass = j === 0 ? 'gold' : j === 1 ? 'silver' : j === 2 ? 'bronze' : '';
-                    const val = cat.format(p[cat.key] ?? 0);
-                    return `
-                        <div class="lb-card-row" onclick="searchPlayer('${p.name}')">
-                            <span class="lb-card-rank ${rankClass}">#${j + 1}</span>
-                            <img class="lb-card-avatar" src="${p.skin_url}" alt="${p.name}" onerror="this.src='/assets/img/default-skin.png'">
-                            <span class="lb-card-player">
-                                <span class="lb-card-name">${p.name}</span>
-                            </span>
-                            <span class="lb-card-val" style="color:${cat.color}">${val}</span>
-                        </div>
+                    const row = document.createElement('button');
+                    row.type = 'button';
+                    row.className = 'lb-card-row';
+                    row.onclick = () => searchPlayer(p.name);
+                    row.innerHTML = `
+                        <span class="lb-card-rank ${rankClass}">#${j + 1}</span>
+                        <img class="lb-card-avatar" alt="">
+                        <span class="lb-card-player"><span class="lb-card-name"></span></span>
+                        <span class="lb-card-val" style="color:${cat.color}"></span>
                     `;
-                }).join('');
+                    row.querySelector('.lb-card-name').textContent = p.name;
+                    row.querySelector('.lb-card-val').textContent = cat.format(p[cat.key] ?? 0);
+                    setSkin(row.querySelector('img'), p.skin_url);
+                    return row;
+                }));
             } else {
                 list.innerHTML = `<div class="lb-card-skeleton" style="height:48px;display:flex;align-items:center;justify-content:center;color:#6e6e73;font-size:13px;">${t('Unavailable')}</div>`;
             }
@@ -396,10 +404,19 @@
     }
 
     function showLeaderboard() {
+        ++searchRequest;
         document.getElementById('leaderboard-section').style.display = 'block';
         document.getElementById('player-result').style.display = 'none';
         document.getElementById('error-section').style.display = 'none';
         document.getElementById('loading-section').style.display = 'none';
+    }
+
+    function setSkin(image, url) {
+        image.onerror = () => {
+            image.onerror = null;
+            image.src = '/assets/img/favicon-32.png';
+        };
+        image.src = url || '/assets/img/favicon-32.png';
     }
 
     function showPlayer(p) {
@@ -408,7 +425,7 @@
         document.getElementById('loading-section').style.display = 'none';
         document.getElementById('player-result').style.display = 'block';
 
-        document.getElementById('player-skin').src = p.skin_url || '/assets/img/default-skin.png';
+        setSkin(document.getElementById('player-skin'), p.skin_url);
         document.getElementById('player-name').textContent = p.name;
         document.getElementById('player-uuid').textContent = p.uuid;
         document.getElementById('join-date').textContent = formatDate(p.join_date);

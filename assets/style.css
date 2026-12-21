@@ -2417,7 +2417,14 @@ body::-webkit-scrollbar {
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+.faq-v3-heading { margin: 0; }
+
 .faq-v3-header {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    font-family: inherit;
+    text-align: start;
     padding: 28px 40px;
     display: flex;
     justify-content: space-between;
@@ -2425,7 +2432,7 @@ body::-webkit-scrollbar {
     cursor: pointer;
 }
 
-.faq-v3-header h3 {
+.faq-v3-header {
     font-size: 19px;
     font-weight: 700;
     color: #fff;
@@ -3419,3 +3426,8 @@ body::-webkit-scrollbar {
 .nav-container .nav-links { margin-left: auto !important; }
 @media (max-width: 1100px) { .nav-account span { display: none !important; } .nav-account.signed-in { padding: 0 5px !important; } }
 @media (max-width: 900px) { .nav-account { display: none !important; } }
+
+.faq-v3-header:focus-visible, .pagination-item:focus-visible {
+    outline: 2px solid #2997ff;
+    outline-offset: -4px;
+}
